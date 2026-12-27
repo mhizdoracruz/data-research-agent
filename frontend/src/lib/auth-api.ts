@@ -96,3 +96,28 @@ export function startGoogleOAuth(redirectTo = "/"): void {
   const query = new URLSearchParams({ redirect_to: redirectTo });
   window.location.assign(`${API_BASE}/auth/google/start?${query.toString()}`);
 }
+export async function requestPasswordReset(email: string): Promise<void> {
+  await authRequest<{ status?: string }>('/auth/forgot-password', {
+    method: 'POST',
+    body: JSON.stringify({ email }),
+  });
+}
+
+export async function confirmPasswordReset(token: string, newPassword: string): Promise<void> {
+  await authRequest<{ status?: string }>('/auth/reset-password', {
+    method: 'POST',
+    body: JSON.stringify({ token, new_password: newPassword }),
+  });
+}
+
+export async function checkServiceHealth(): Promise<boolean> {
+  try {
+    const res = await fetch(`${API_BASE}/health`, {
+      method: 'GET',
+      cache: 'no-store',
+    });
+    return res.ok;
+  } catch {
+    return false;
+  }
+}

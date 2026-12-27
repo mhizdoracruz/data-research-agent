@@ -1,9 +1,8 @@
-﻿'use client';
+'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   BarChart3,
-  CheckCircle2,
   Database,
   FileCheck2,
   GitBranch,
@@ -12,6 +11,7 @@ import {
   ShieldCheck,
   Sparkles,
 } from 'lucide-react';
+import { AuthGate } from '@/components/auth/AuthGate';
 import { CleaningStudio } from '@/components/workbench/CleaningStudio';
 import { DataPreviewTable } from '@/components/workbench/DataPreviewTable';
 import { DescriptivePanel } from '@/components/workbench/DescriptivePanel';
@@ -20,6 +20,13 @@ import { ReportExportCenter } from '@/components/workbench/ReportExportCenter';
 import { SessionIngest } from '@/components/workbench/SessionIngest';
 import { VariableProfileGrid } from '@/components/workbench/VariableProfileGrid';
 import { VersionHistoryPanel } from '@/components/workbench/VersionHistoryPanel';
+import {
+  checkServiceHealth,
+  fetchCurrentUser,
+  getStoredAccessToken,
+  logoutAccount,
+  type AuthUser,
+} from '@/lib/auth-api';
 import type {
   DatasetSession,
   DescriptiveAnalysisResult,
@@ -29,6 +36,10 @@ import type {
 type WorkbenchTab = 'explore' | 'prepare' | 'descriptive' | 'inferential' | 'export';
 
 export default function ResearchWorkbenchPage() {
+  const [user, setUser] = useState<AuthUser | null>(null);
+  const [authChecking, setAuthChecking] = useState(true);
+  const [serviceReady, setServiceReady] = useState(true);
+
   const [session, setSession] = useState<DatasetSession | null>(null);
   const [activeTab, setActiveTab] = useState<WorkbenchTab>('explore');
   const [descriptiveResult, setDescriptiveResult] =
@@ -36,14 +47,73 @@ export default function ResearchWorkbenchPage() {
   const [inferentialResult, setInferentialResult] =
     useState<StatisticalExecutionResponse | null>(null);
 
+  useEffect(() => {
+    let active = true;
+
+    async function hydrateSession() {
+      const token = getStoredAccessToken();
+      if (!token) {
+        if (active) setAuthChecking(false);
+        return;
+      }
+      try {
+        const me = await fetchCurrentUser();
+        if (active) setUser(me);
+      } catch {
+        if (active) setUser(null);
+      } finally {
+        if (active) setAuthChecking(false);
+      }
+    }
+
+    hydrateSession();
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  useEffect(() => {
+    let active = true;
+    const poll = async () => {
+      const ok = await checkServiceHealth();
+      if (active) setServiceReady(ok);
+    };
+    poll();
+    const timer = window.setInterval(poll, 30000);
+    return () => {
+      active = false;
+      window.clearInterval(timer);
+    };
+  }, []);
+
+  async function handleSignOut() {
+    await logoutAccount();
+    setUser(null);
+    setSession(null);
+    setDescriptiveResult(null);
+    setInferentialResult(null);
+    setActiveTab('explore');
+  }
+
+  if (authChecking) {
+    return (
+      <div className="flex min-h-screen items-center justify-center bg-slate-50 text-sm text-slate-600">
+        Restoring your Statyra Research Agent workspace...
+      </div>
+    );
+  }
+
+  if (!user) {
+    return <AuthGate onAuthenticated={(authedUser) => setUser(authedUser)} />;
+  }
+
   const activeVersion =
     session?.version_history.find((v) => v.version_id === session.current_version_id) ??
     session?.version_history[session.version_history.length - 1] ??
     null;
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900">
-      {/* Top Application Header */}
+    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
       <header className="sticky top-0 z-20 border-b border-slate-200 bg-white/95 backdrop-blur">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
           <div className="flex items-center gap-3">
@@ -51,56 +121,60 @@ export default function ResearchWorkbenchPage() {
               <Database className="h-4 w-4" />
             </div>
             <div>
-              <div className="flex items-center gap-2">
-                <h1 className="text-sm font-semibold tracking-tight text-slate-900 sm:text-base">
-                  Data Analysis & Research Agent
-                </h1>
-                <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2 py-0.5 text-[11px] font-medium text-emerald-700 ring-1 ring-emerald-200">
-                  <CheckCircle2 className="h-3 w-3" />
-                  Online
-                </span>
-              </div>
+              <h1 className="text-sm font-semibold tracking-tight text-slate-900 sm:text-base">
+                Statyra Research Agent
+              </h1>
               <p className="text-xs text-slate-500">
-                Intelligent Data Analysis & Research Workbench
+                Autonomous Data Research &amp; Econometric Analysis
               </p>
             </div>
           </div>
 
-          {session && (
-            <div className="flex flex-wrap items-center gap-2.5 text-xs">
-              <span className="rounded-lg bg-slate-100 px-2.5 py-1 font-medium text-slate-800">
-                {session.dataset_title}
-              </span>
-              <span className="rounded-lg bg-indigo-50 px-2.5 py-1 font-mono text-indigo-700">
-                {session.session_id}
-              </span>
-              {activeVersion && (
-                <span
-                  className="inline-flex items-center gap-1 rounded-lg bg-emerald-50 px-2.5 py-1 font-mono text-emerald-700"
-                  title={`SHA-256: ${activeVersion.sha256_checksum}`}
-                >
-                  <ShieldCheck className="h-3.5 w-3.5" />
-                  {activeVersion.version_id} ({activeVersion.sha256_checksum.slice(0, 8)}…)
+          <div className="flex flex-wrap items-center gap-2.5 text-xs">
+            {session && (
+              <>
+                <span className="rounded-lg bg-slate-100 px-2.5 py-1 font-medium text-slate-800">
+                  {session.dataset_title}
                 </span>
-              )}
-              <button
-                type="button"
-                onClick={() => {
-                  setSession(null);
-                  setDescriptiveResult(null);
-                  setInferentialResult(null);
-                  setActiveTab('explore');
-                }}
-                className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-2.5 py-1 font-medium text-slate-600 hover:bg-slate-100"
-              >
-                <LogOut className="h-3.5 w-3.5" />
-                Switch Dataset
-              </button>
-            </div>
-          )}
+                {activeVersion && (
+                  <span
+                    className="inline-flex items-center gap-1 rounded-lg bg-emerald-50 px-2.5 py-1 font-mono text-emerald-700"
+                    title={`Verified version ${activeVersion.version_id}`}
+                  >
+                    <ShieldCheck className="h-3.5 w-3.5" />
+                    {activeVersion.version_id}
+                  </span>
+                )}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSession(null);
+                    setDescriptiveResult(null);
+                    setInferentialResult(null);
+                    setActiveTab('explore');
+                  }}
+                  className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-2.5 py-1 font-medium text-slate-600 hover:bg-slate-100"
+                >
+                  Switch Dataset
+                </button>
+              </>
+            )}
+
+            <span className="hidden rounded-lg bg-slate-100 px-2.5 py-1 font-medium text-slate-700 sm:inline-block">
+              {user.full_name || user.email}
+            </span>
+
+            <button
+              type="button"
+              onClick={handleSignOut}
+              className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-2.5 py-1 font-medium text-slate-700 hover:bg-slate-100"
+            >
+              <LogOut className="h-3.5 w-3.5" />
+              Sign Out
+            </button>
+          </div>
         </div>
 
-        {/* Workspace Navigation Tabs */}
         {session && (
           <nav className="mx-auto flex max-w-7xl gap-1 overflow-x-auto px-4 sm:px-6">
             {(
@@ -135,8 +209,13 @@ export default function ResearchWorkbenchPage() {
         )}
       </header>
 
-      {/* Main Content */}
-      <main className="mx-auto max-w-7xl px-4 py-6 sm:px-6">
+      <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:px-6">
+        {!serviceReady && (
+          <div className="mb-5 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-800">
+            The research service is temporarily unreachable. Please wait a moment and try again.
+          </div>
+        )}
+
         {!session ? (
           <SessionIngest
             onSessionLoaded={(loaded) => {
@@ -212,6 +291,10 @@ export default function ResearchWorkbenchPage() {
           />
         )}
       </main>
+
+      <footer className="border-t border-slate-200 bg-white py-4 text-center text-xs text-slate-500">
+        Statyra Research Agent &middot; Created by Dorathy Dominic
+      </footer>
     </div>
   );
 }
