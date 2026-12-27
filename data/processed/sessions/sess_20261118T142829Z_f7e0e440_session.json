@@ -1,0 +1,323 @@
+{
+  "session_id": "sess_20261118T142829Z_f7e0e440",
+  "created_at_utc": "2026-11-18T14:28:29.895078+00:00",
+  "updated_at_utc": "2026-11-18T14:28:30.003962+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "strategies_test",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261118T142829Z_f7e0e440_strategies_test",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://strategies_test.csv",
+      "original_filename": "strategies_test.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261118T142829Z_f7e0e440_strategies_test.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261118T142829Z_f7e0e440_base.csv",
+      "retrieved_at_utc": "2026-11-18T14:28:29.895078+00:00",
+      "file_size_bytes": 198,
+      "sha256_checksum": "2ddf15dfc385053d00b0adcdddb53078e47a9c984e1d562e1b2fd3db4b76803f",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 5,
+      "column_count": 6,
+      "columns": [
+        "Date",
+        "Category",
+        "Val_FFill",
+        "Val_BFill",
+        "Val_Interp",
+        "Val_Const"
+      ],
+      "column_dtypes": {
+        "Date": "str",
+        "Category": "str",
+        "Val_FFill": "float64",
+        "Val_BFill": "float64",
+        "Val_Interp": "float64",
+        "Val_Const": "float64"
+      },
+      "missing_cell_count": 10,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'strategies_test.csv'.",
+          "timestamp_utc": "2026-11-18T14:28:29.895078+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261118T142829Z_f7e0e440_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261118T142829Z_f7e0e440_working.csv",
+  "current_version_id": "sess_20261118T142829Z_f7e0e440_v0002",
+  "baseline_version_id": "sess_20261118T142829Z_f7e0e440_v0001_baseline",
+  "version_history": [
+    {
+      "version_id": "sess_20261118T142829Z_f7e0e440_v0001_baseline",
+      "parent_version_id": null,
+      "created_at_utc": "2026-11-18T14:28:29.952658+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261118T142829Z_f7e0e440_v0001_baseline.csv",
+      "sha256_checksum": "2ddf15dfc385053d00b0adcdddb53078e47a9c984e1d562e1b2fd3db4b76803f",
+      "row_count": 5,
+      "column_count": 6,
+      "operation_summary": "Immutable post-selection baseline version.",
+      "is_baseline": true
+    },
+    {
+      "version_id": "sess_20261118T142829Z_f7e0e440_v0002",
+      "parent_version_id": "sess_20261118T142829Z_f7e0e440_v0001_baseline",
+      "created_at_utc": "2026-11-18T14:28:29.981583+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261118T142829Z_f7e0e440_v0002.csv",
+      "sha256_checksum": "e45629ae2823fc0f08d880753023594dfddba867725987584374ec9f0fe83f36",
+      "row_count": 5,
+      "column_count": 6,
+      "operation_summary": "[Date] Standardized dates to ISO YYYY-MM-DD (4 cell(s) parsed; 1 invalid date(s) set to NaN).; [Category] Replaced values (2 cell(s) matched; unmatched map keys=['nonexistent']).; [Category] Imputed 2 cell(s) with mode='ALPHA'.; [Val_FFill] Forward-filled 2/2 missing cell(s).; [Val_BFill] Backward-filled 2/2 missing cell(s).; [Val_Interp] Linearly interpolated 2/2 missing cell(s) (approved row order).; [Val_Const] Imputed 2 cell(s) with constant='-99.0'.",
+      "is_baseline": false
+    }
+  ],
+  "row_count": 5,
+  "column_count": 6,
+  "variable_profiles": [
+    {
+      "name": "Date",
+      "pandas_dtype": "str",
+      "semantic_role": "temporal",
+      "total_rows": 5,
+      "non_null_count": 4,
+      "missing_count": 1,
+      "missing_pct": 20.0,
+      "unique_count": 4,
+      "sample_values": [
+        "2023-01-01",
+        "2023-01-02",
+        "2023-01-04",
+        "2023-01-05"
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "2023-01-01",
+      "latest_timestamp": "2023-01-05",
+      "selected": true,
+      "exploration_notes": [
+        "Temporal coverage spans 2023-01-01 to 2023-01-05."
+      ]
+    },
+    {
+      "name": "Category",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 5,
+      "non_null_count": 5,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 2,
+      "sample_values": [
+        "ALPHA",
+        "ALPHA",
+        "beta",
+        "ALPHA",
+        "ALPHA"
+      ],
+      "top_categories": [
+        {
+          "value": "ALPHA",
+          "count": 4,
+          "percentage": 80.0
+        },
+        {
+          "value": "beta",
+          "count": 1,
+          "percentage": 20.0
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Val_FFill",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 5,
+      "non_null_count": 5,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 3,
+      "sample_values": [
+        10.0,
+        10.0,
+        30.0,
+        30.0,
+        50.0
+      ],
+      "top_categories": [],
+      "mean": 26.0,
+      "std": 16.7332,
+      "min_val": 10.0,
+      "q25": 10.0,
+      "median": 30.0,
+      "q75": 30.0,
+      "max_val": 50.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Val_BFill",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 5,
+      "non_null_count": 5,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 3,
+      "sample_values": [
+        20.0,
+        20.0,
+        40.0,
+        40.0,
+        50.0
+      ],
+      "top_categories": [],
+      "mean": 34.0,
+      "std": 13.4164,
+      "min_val": 20.0,
+      "q25": 20.0,
+      "median": 40.0,
+      "q75": 40.0,
+      "max_val": 50.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Val_Interp",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 5,
+      "non_null_count": 5,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 5,
+      "sample_values": [
+        10.0,
+        20.0,
+        30.0,
+        40.0,
+        50.0
+      ],
+      "top_categories": [],
+      "mean": 30.0,
+      "std": 15.8114,
+      "min_val": 10.0,
+      "q25": 20.0,
+      "median": 30.0,
+      "q75": 40.0,
+      "max_val": 50.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Val_Const",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 5,
+      "non_null_count": 5,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 4,
+      "sample_values": [
+        1.0,
+        -99.0,
+        3.0,
+        -99.0,
+        5.0
+      ],
+      "top_categories": [],
+      "mean": -37.8,
+      "std": 55.8856,
+      "min_val": -99.0,
+      "q25": -99.0,
+      "median": 1.0,
+      "q75": 3.0,
+      "max_val": 5.0,
+      "zero_count": 0,
+      "negative_count": 2,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Date",
+      "Category",
+      "Val_FFill",
+      "Val_BFill",
+      "Val_Interp",
+      "Val_Const"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'strategies_test.csv'.",
+      "timestamp_utc": "2026-11-18T14:28:29.895078+00:00"
+    },
+    {
+      "step": "user_approved_data_preparation",
+      "details": "[sess_20261118T142829Z_f7e0e440_v0001_baseline -> sess_20261118T142829Z_f7e0e440_v0002] [Date] Standardized dates to ISO YYYY-MM-DD (4 cell(s) parsed; 1 invalid date(s) set to NaN).; [Category] Replaced values (2 cell(s) matched; unmatched map keys=['nonexistent']).; [Category] Imputed 2 cell(s) with mode='ALPHA'.; [Val_FFill] Forward-filled 2/2 missing cell(s).; [Val_BFill] Backward-filled 2/2 missing cell(s).; [Val_Interp] Linearly interpolated 2/2 missing cell(s) (approved row order).; [Val_Const] Imputed 2 cell(s) with constant='-99.0'.",
+      "timestamp_utc": "2026-11-18T14:28:29.981583+00:00"
+    }
+  ]
+}

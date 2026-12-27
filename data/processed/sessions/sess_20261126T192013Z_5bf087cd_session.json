@@ -1,0 +1,190 @@
+{
+  "session_id": "sess_20261126T192013Z_5bf087cd",
+  "created_at_utc": "2026-11-26T19:20:13.697872+00:00",
+  "updated_at_utc": "2026-11-26T19:20:14.033881+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "b4_reg_vif",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261126T192013Z_5bf087cd_b4_reg_vif",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://b4_reg_vif.csv",
+      "original_filename": "b4_reg_vif.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261126T192013Z_5bf087cd_b4_reg_vif.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261126T192013Z_5bf087cd_base.csv",
+      "retrieved_at_utc": "2026-11-26T19:20:13.697872+00:00",
+      "file_size_bytes": 839,
+      "sha256_checksum": "d14c4e7d012523a44a6bdf74e204b43b2ee455b86824c6fe6aabdfbee920a238",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 20,
+      "column_count": 3,
+      "columns": [
+        "Y",
+        "X1",
+        "X2"
+      ],
+      "column_dtypes": {
+        "Y": "float64",
+        "X1": "float64",
+        "X2": "float64"
+      },
+      "missing_cell_count": 1,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'b4_reg_vif.csv'.",
+          "timestamp_utc": "2026-11-26T19:20:13.697872+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261126T192013Z_5bf087cd_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261126T192013Z_5bf087cd_working.csv",
+  "current_version_id": "sess_20261126T192013Z_5bf087cd_v0001_baseline",
+  "baseline_version_id": "sess_20261126T192013Z_5bf087cd_v0001_baseline",
+  "version_history": [
+    {
+      "version_id": "sess_20261126T192013Z_5bf087cd_v0001_baseline",
+      "parent_version_id": null,
+      "created_at_utc": "2026-11-26T19:20:13.912484+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261126T192013Z_5bf087cd_v0001_baseline.csv",
+      "sha256_checksum": "d14c4e7d012523a44a6bdf74e204b43b2ee455b86824c6fe6aabdfbee920a238",
+      "row_count": 20,
+      "column_count": 3,
+      "operation_summary": "Immutable post-selection baseline version.",
+      "is_baseline": true
+    }
+  ],
+  "row_count": 20,
+  "column_count": 3,
+  "variable_profiles": [
+    {
+      "name": "Y",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 20,
+      "non_null_count": 19,
+      "missing_count": 1,
+      "missing_pct": 5.0,
+      "unique_count": 19,
+      "sample_values": [
+        6.904860349775795,
+        9.845716420125983,
+        14.068837791504054,
+        17.544275234424234,
+        20.83216103606029
+      ],
+      "top_categories": [],
+      "mean": 38.274,
+      "std": 19.7675,
+      "min_val": 6.9049,
+      "q25": 22.0391,
+      "median": 37.7717,
+      "q75": 54.3383,
+      "max_val": 69.8474,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "X1",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 20,
+      "non_null_count": 20,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 20,
+      "sample_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "top_categories": [],
+      "mean": 10.5,
+      "std": 5.9161,
+      "min_val": 1.0,
+      "q25": 5.75,
+      "median": 10.5,
+      "q75": 15.25,
+      "max_val": 20.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "X2",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 20,
+      "non_null_count": 20,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 20,
+      "sample_values": [
+        1.000061507667874,
+        2.0149372768754237,
+        2.986293107231889,
+        3.955470408062136,
+        4.977266460741414
+      ],
+      "top_categories": [],
+      "mean": 10.4842,
+      "std": 5.9031,
+      "min_val": 1.0001,
+      "q25": 5.7071,
+      "median": 10.4967,
+      "q75": 15.2576,
+      "max_val": 19.9355,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Y",
+      "X1",
+      "X2"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'b4_reg_vif.csv'.",
+      "timestamp_utc": "2026-11-26T19:20:13.697872+00:00"
+    }
+  ]
+}

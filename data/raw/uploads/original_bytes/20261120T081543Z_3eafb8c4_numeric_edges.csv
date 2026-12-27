@@ -1,0 +1,5 @@
+Constant_Col,Zero_Mean_Col,Dirty_Numeric
+7.5,-10.0,12.0
+7.5,-5.0,N/A_str
+7.5,5.0,18.0
+7.5,10.0,24.0

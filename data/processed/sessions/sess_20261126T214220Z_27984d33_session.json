@@ -1,0 +1,222 @@
+{
+  "session_id": "sess_20261126T214220Z_27984d33",
+  "created_at_utc": "2026-11-26T21:42:20.049946+00:00",
+  "updated_at_utc": "2026-11-26T21:42:23.506313+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "End-to-End Empirical Study",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261126T214220Z_27984d33_e2e_study",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://e2e_study.csv",
+      "original_filename": "e2e_study.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261126T214220Z_27984d33_e2e_study.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261126T214220Z_27984d33_base.csv",
+      "retrieved_at_utc": "2026-11-26T21:42:20.049946+00:00",
+      "file_size_bytes": 161,
+      "sha256_checksum": "be180acc0215c098475b1bc4c61ec5dfc5f193cb6b2e1766429263a5053a3f78",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 8,
+      "column_count": 3,
+      "columns": [
+        "Region",
+        "Spend",
+        "Revenue"
+      ],
+      "column_dtypes": {
+        "Region": "str",
+        "Spend": "float64",
+        "Revenue": "float64"
+      },
+      "missing_cell_count": 1,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'e2e_study.csv'.",
+          "timestamp_utc": "2026-11-26T21:42:20.049946+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261126T214220Z_27984d33_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261126T214220Z_27984d33_working.csv",
+  "current_version_id": "sess_20261126T214220Z_27984d33_v0001_baseline",
+  "baseline_version_id": "sess_20261126T214220Z_27984d33_v0001_baseline",
+  "version_history": [
+    {
+      "version_id": "sess_20261126T214220Z_27984d33_v0001_baseline",
+      "parent_version_id": null,
+      "created_at_utc": "2026-11-26T21:42:20.119545+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261126T214220Z_27984d33_v0001_baseline.csv",
+      "sha256_checksum": "be180acc0215c098475b1bc4c61ec5dfc5f193cb6b2e1766429263a5053a3f78",
+      "row_count": 8,
+      "column_count": 3,
+      "operation_summary": "Immutable post-selection baseline version.",
+      "is_baseline": true
+    },
+    {
+      "version_id": "sess_20261126T214220Z_27984d33_v0002",
+      "parent_version_id": "sess_20261126T214220Z_27984d33_v0001_baseline",
+      "created_at_utc": "2026-11-26T21:42:20.197901+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261126T214220Z_27984d33_v0002.csv",
+      "sha256_checksum": "86397fe817706bcb4e0aa727fc79647168ba9f2c845b9068ef0ee0075a8d4d27",
+      "row_count": 8,
+      "column_count": 3,
+      "operation_summary": "[Revenue] Imputed 1 cell(s) with mean=167.8571.",
+      "is_baseline": false
+    }
+  ],
+  "row_count": 8,
+  "column_count": 3,
+  "variable_profiles": [
+    {
+      "name": "Region",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 8,
+      "non_null_count": 8,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 2,
+      "sample_values": [
+        "North",
+        "North",
+        "North",
+        "North",
+        "South"
+      ],
+      "top_categories": [
+        {
+          "value": "North",
+          "count": 4,
+          "percentage": 50.0
+        },
+        {
+          "value": "South",
+          "count": 4,
+          "percentage": 50.0
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Spend",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 8,
+      "non_null_count": 8,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 8,
+      "sample_values": [
+        10.0,
+        12.0,
+        14.0,
+        16.0,
+        20.0
+      ],
+      "top_categories": [],
+      "mean": 18.0,
+      "std": 5.8554,
+      "min_val": 10.0,
+      "q25": 13.5,
+      "median": 18.0,
+      "q75": 22.5,
+      "max_val": 26.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Revenue",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 8,
+      "non_null_count": 7,
+      "missing_count": 1,
+      "missing_pct": 12.5,
+      "unique_count": 7,
+      "sample_values": [
+        100.0,
+        130.0,
+        145.0,
+        175.0,
+        190.0
+      ],
+      "top_categories": [],
+      "mean": 167.8571,
+      "std": 44.9868,
+      "min_val": 100.0,
+      "q25": 137.5,
+      "median": 175.0,
+      "q75": 200.0,
+      "max_val": 225.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Region",
+      "Spend",
+      "Revenue"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'e2e_study.csv'.",
+      "timestamp_utc": "2026-11-26T21:42:20.049946+00:00"
+    },
+    {
+      "step": "user_approved_data_preparation",
+      "details": "[sess_20261126T214220Z_27984d33_v0001_baseline -> sess_20261126T214220Z_27984d33_v0002] [Revenue] Imputed 1 cell(s) with mean=167.8571.",
+      "timestamp_utc": "2026-11-26T21:42:20.197901+00:00"
+    },
+    {
+      "step": "rollback_dataset_version",
+      "details": "Rolled back active version from 'sess_20261126T214220Z_27984d33_v0002' to 'sess_20261126T214220Z_27984d33_v0001_baseline' (SHA-256: be180acc0215...).",
+      "timestamp_utc": "2026-11-26T21:42:23.506282+00:00"
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "manifest_version": "1.2.0",
+  "export_id": "export_20261130T132051Z_a5b346cf_empirical_data_analysis_statistical_research_rep",
+  "generated_at_utc": "2026-11-30T13:20:51.870175+00:00",
+  "report_metadata": {
+    "report_title": "Empirical Data Analysis & Statistical Research Report",
+    "author_name": "Data & Research Agent",
+    "research_question": "",
+    "executive_notes": ""
+  },
+  "provenance": {
+    "session_id": "sess_20261130T132051Z_1fe7fd6c",
+    "dataset_title": "b5_nan_sanitize",
+    "source_mode": "local_upload",
+    "active_version_id": "sess_20261130T132051Z_1fe7fd6c_v0002",
+    "active_table_path": "data\\processed\\sessions\\sess_20261130T132051Z_1fe7fd6c_v0002.csv",
+    "active_table_sha256": "2d077af1b8da8a7d3090e4c411bc9854f9ae2274b74e6eaf4331355e1c8dfaa2",
+    "sha256_verified": true,
+    "lineage_versions_verified": 2,
+    "row_count": 5,
+    "column_count": 2,
+    "selected_variables": [
+      "X",
+      "Y"
+    ],
+    "includes_b3_descriptive": true,
+    "includes_b4_inferential": false,
+    "b3_executed_at_utc": "2026-11-26T20:00:00+00:00",
+    "b4_executed_at_utc": null,
+    "exporter_version": "B5.0.0"
+  },
+  "execution_recipe": {
+    "recipe_schema_version": "1.2.0",
+    "runtime_environment": {
+      "python": "3.14.0",
+      "pandas": "3.1.1",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "statsmodels": "0.15.0",
+      "python-docx": "1.2.0",
+      "pydantic": "2.14.3",
+      "fastapi": "0.163.2"
+    },
+    "source_origin": {
+      "source_mode": "local_upload",
+      "dataset_title": "b5_nan_sanitize",
+      "warehouse_artifacts": []
+    },
+    "selection_spec": {
+      "selected_columns": [
+        "X",
+        "Y"
+      ],
+      "category_filters": {},
+      "min_year": null,
+      "max_year": null
+    },
+    "transformation_steps": [
+      {
+        "step_order": 1,
+        "version_id": "sess_20261130T132051Z_1fe7fd6c_v0001_baseline",
+        "parent_version_id": null,
+        "is_baseline": true,
+        "operation_summary": "Immutable post-selection baseline version.",
+        "row_count": 5,
+        "column_count": 2,
+        "sha256_checksum": "2d077af1b8da8a7d3090e4c411bc9854f9ae2274b74e6eaf4331355e1c8dfaa2"
+      },
+      {
+        "step_order": 2,
+        "version_id": "sess_20261130T132051Z_1fe7fd6c_v0002",
+        "parent_version_id": "sess_20261130T132051Z_1fe7fd6c_v0001_baseline",
+        "is_baseline": false,
+        "operation_summary": "No-op preparation snapshot.",
+        "row_count": 5,
+        "column_count": 2,
+        "sha256_checksum": "2d077af1b8da8a7d3090e4c411bc9854f9ae2274b74e6eaf4331355e1c8dfaa2"
+      }
+    ],
+    "target_active_version": {
+      "version_id": "sess_20261130T132051Z_1fe7fd6c_v0002",
+      "sha256_checksum": "2d077af1b8da8a7d3090e4c411bc9854f9ae2274b74e6eaf4331355e1c8dfaa2",
+      "row_count": 5,
+      "column_count": 2
+    },
+    "descriptive_recipe": {
+      "numeric_variables": [
+        "Y"
+      ],
+      "categorical_variables": [],
+      "included_correlations": false
+    },
+    "inferential_recipe": null
+  },
+  "source_context": {
+    "selected_variables": [
+      "X",
+      "Y"
+    ],
+    "filters_applied": null,
+    "source_provenance": null
+  },
+  "warnings": [
+    "Phase B4 inferential analysis payload was not attached; inferential section omitted.",
+    "Scope alignment note: 1 active selected variable(s) (X) were not included in the attached descriptive run."
+  ],
+  "variable_profiles": [
+    {
+      "name": "X",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 5,
+      "non_null_count": 5,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 5,
+      "sample_values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "top_categories": [],
+      "mean": 3.0,
+      "std": 1.5811,
+      "min_val": 1.0,
+      "q25": 2.0,
+      "median": 3.0,
+      "q75": 4.0,
+      "max_val": 5.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Y",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 5,
+      "non_null_count": 5,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 1,
+      "sample_values": [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ],
+      "top_categories": [],
+      "mean": 5.0,
+      "std": 0.0,
+      "min_val": 5.0,
+      "q25": 5.0,
+      "median": 5.0,
+      "q75": 5.0,
+      "max_val": 5.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": [
+        "Zero variance: column contains a single constant value."
+      ]
+    }
+  ],
+  "version_lineage": [
+    {
+      "version_id": "sess_20261130T132051Z_1fe7fd6c_v0001_baseline",
+      "parent_version_id": null,
+      "created_at_utc": "2026-11-30T13:20:51.826527+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261130T132051Z_1fe7fd6c_v0001_baseline.csv",
+      "sha256_checksum": "2d077af1b8da8a7d3090e4c411bc9854f9ae2274b74e6eaf4331355e1c8dfaa2",
+      "row_count": 5,
+      "column_count": 2,
+      "operation_summary": "Immutable post-selection baseline version.",
+      "is_baseline": true
+    },
+    {
+      "version_id": "sess_20261130T132051Z_1fe7fd6c_v0002",
+      "parent_version_id": "sess_20261130T132051Z_1fe7fd6c_v0001_baseline",
+      "created_at_utc": "2026-11-30T13:20:51.841018+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261130T132051Z_1fe7fd6c_v0002.csv",
+      "sha256_checksum": "2d077af1b8da8a7d3090e4c411bc9854f9ae2274b74e6eaf4331355e1c8dfaa2",
+      "row_count": 5,
+      "column_count": 2,
+      "operation_summary": "No-op preparation snapshot.",
+      "is_baseline": false
+    }
+  ],
+  "descriptive_analysis": {
+    "session_id": "sess_20261130T132051Z_1fe7fd6c",
+    "generated_at_utc": "2026-11-26T20:00:00+00:00",
+    "provenance": {
+      "session_id": "sess_20261130T132051Z_1fe7fd6c",
+      "dataset_version_id": "sess_20261130T132051Z_1fe7fd6c_v0002",
+      "dataset_table_path": "data\\processed\\sessions\\sess_20261130T132051Z_1fe7fd6c_v0002.csv",
+      "dataset_sha256": "2d077af1b8da8a7d3090e4c411bc9854f9ae2274b74e6eaf4331355e1c8dfaa2",
+      "sha256_verified": true,
+      "row_count_loaded": 5
+    },
+    "numeric_summaries": [
+      {
+        "variable": "Y",
+        "count": 5,
+        "mean": 5.0,
+        "std": 0.0,
+        "cv": null,
+        "skew": null
+      }
+    ],
+    "categorical_summaries": [],
+    "charts": [],
+    "warnings": []
+  },
+  "inferential_analysis": null
+}

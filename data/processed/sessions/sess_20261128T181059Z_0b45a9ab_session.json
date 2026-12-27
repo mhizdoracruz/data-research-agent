@@ -1,0 +1,143 @@
+{
+  "session_id": "sess_20261128T181059Z_0b45a9ab",
+  "created_at_utc": "2026-11-28T18:10:59.718585+00:00",
+  "updated_at_utc": "2026-11-28T18:10:59.738147+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "numeric_moments",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261128T181059Z_0b45a9ab_numeric_moments",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://numeric_moments.csv",
+      "original_filename": "numeric_moments.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261128T181059Z_0b45a9ab_numeric_moments.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261128T181059Z_0b45a9ab_base.csv",
+      "retrieved_at_utc": "2026-11-28T18:10:59.718585+00:00",
+      "file_size_bytes": 52,
+      "sha256_checksum": "f6df04258614b825d57e6611b5a9a9f4f166ed4e30482c275c8a435898072de2",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 5,
+      "column_count": 2,
+      "columns": [
+        "ID",
+        "Measure"
+      ],
+      "column_dtypes": {
+        "ID": "int64",
+        "Measure": "float64"
+      },
+      "missing_cell_count": 0,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'numeric_moments.csv'.",
+          "timestamp_utc": "2026-11-28T18:10:59.718585+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261128T181059Z_0b45a9ab_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261128T181059Z_0b45a9ab_working.csv",
+  "current_version_id": null,
+  "baseline_version_id": null,
+  "version_history": [],
+  "row_count": 5,
+  "column_count": 2,
+  "variable_profiles": [
+    {
+      "name": "ID",
+      "pandas_dtype": "int64",
+      "semantic_role": "numeric_discrete",
+      "total_rows": 5,
+      "non_null_count": 5,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 5,
+      "sample_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "top_categories": [],
+      "mean": 3.0,
+      "std": 1.5811,
+      "min_val": 1.0,
+      "q25": 2.0,
+      "median": 3.0,
+      "q75": 4.0,
+      "max_val": 5.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Measure",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 5,
+      "non_null_count": 5,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 5,
+      "sample_values": [
+        10.0,
+        20.0,
+        30.0,
+        40.0,
+        50.0
+      ],
+      "top_categories": [],
+      "mean": 30.0,
+      "std": 15.8114,
+      "min_val": 10.0,
+      "q25": 20.0,
+      "median": 30.0,
+      "q75": 40.0,
+      "max_val": 50.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "ID",
+      "Measure"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'numeric_moments.csv'.",
+      "timestamp_utc": "2026-11-28T18:10:59.718585+00:00"
+    }
+  ]
+}

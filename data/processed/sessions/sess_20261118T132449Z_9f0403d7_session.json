@@ -1,0 +1,188 @@
+{
+  "session_id": "sess_20261118T132449Z_9f0403d7",
+  "created_at_utc": "2026-11-18T13:24:49.368015+00:00",
+  "updated_at_utc": "2026-11-18T13:24:50.801947+00:00",
+  "source_mode": "warehouse_single",
+  "dataset_title": "Mortality rate, under-5 (per 1,000 live births) — Kenya",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261118T132449Z_a980662e_worldbank_SH.DYN.MORT_KEN",
+      "provider_key": "world_bank_api",
+      "warehouse_name": "World Bank Open Data (Live Cross-Sector API)",
+      "publisher": "World Bank Group",
+      "source_classification": "official_api",
+      "license_info": "CC BY 4.0 (World Bank Open Data API)",
+      "license_verification": "explicit_api_license",
+      "source_url": "https://api.worldbank.org/v2/country/KEN/indicator/SH.DYN.MORT?format=json&per_page=1000",
+      "original_filename": "worldbank_SH.DYN.MORT_KEN.json",
+      "original_format": "json",
+      "raw_bytes_path": "data\\raw\\warehouses\\original_bytes\\20261118T132449Z_a980662e_worldbank_SH.DYN.MORT_KEN.json",
+      "processed_table_path": "data\\processed\\warehouses\\20261118T132449Z_a980662e_worldbank_SH.DYN.MORT_KEN_parsed.csv",
+      "retrieved_at_utc": "20261118T132449Z",
+      "file_size_bytes": 14629,
+      "sha256_checksum": "2002e5f21a988c0b0f671106d340260131b90b96ecd359186fd37848b94f3771",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "tls_official_api_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [
+        "Verified 65 rows across 3 unique columns (2 numeric).",
+        "Overall cell missingness: 0.00%."
+      ],
+      "row_count": 65,
+      "column_count": 3,
+      "columns": [
+        "Year",
+        "Region",
+        "Mortality_rate_under_5_per_1_000_live_births"
+      ],
+      "column_dtypes": {
+        "Year": "int64",
+        "Region": "str",
+        "Mortality_rate_under_5_per_1_000_live_births": "float64"
+      },
+      "missing_cell_count": 0,
+      "temporal_gap_count": 0,
+      "data_coverage": "Verified 65 non-null annual observations (1960–2024) for Kenya.",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "normalize_world_bank_json",
+          "details": "Extracted 65 non-null annual observations; mapped indicator to 'Mortality_rate_under_5_per_1_000_live_births'.",
+          "timestamp_utc": "2026-11-18T13:24:50.749723+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\warehouses\\20261118T132449Z_a980662e_worldbank_SH.DYN.MORT_KEN_parsed.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261118T132449Z_9f0403d7_working.csv",
+  "row_count": 65,
+  "column_count": 3,
+  "variable_profiles": [
+    {
+      "name": "Year",
+      "pandas_dtype": "int64",
+      "semantic_role": "temporal",
+      "total_rows": 65,
+      "non_null_count": 65,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 65,
+      "sample_values": [
+        1960,
+        1961,
+        1962,
+        1963,
+        1964
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "1960",
+      "latest_timestamp": "2024",
+      "selected": true,
+      "exploration_notes": [
+        "Temporal coverage spans 1960 to 2024."
+      ]
+    },
+    {
+      "name": "Region",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 65,
+      "non_null_count": 65,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 1,
+      "sample_values": [
+        "Kenya",
+        "Kenya",
+        "Kenya",
+        "Kenya",
+        "Kenya"
+      ],
+      "top_categories": [
+        {
+          "value": "Kenya",
+          "count": 65,
+          "percentage": 100.0
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": [
+        "Zero variance: column contains a single constant value."
+      ]
+    },
+    {
+      "name": "Mortality_rate_under_5_per_1_000_live_births",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 65,
+      "non_null_count": 65,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 63,
+      "sample_values": [
+        197.2,
+        189.1,
+        182.0,
+        175.8,
+        170.7
+      ],
+      "top_categories": [],
+      "mean": 100.2492,
+      "std": 43.1646,
+      "min_val": 38.8,
+      "q25": 58.0,
+      "median": 99.8,
+      "q75": 126.6,
+      "max_val": 197.2,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Year",
+      "Region",
+      "Mortality_rate_under_5_per_1_000_live_births"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "normalize_world_bank_json",
+      "details": "Extracted 65 non-null annual observations; mapped indicator to 'Mortality_rate_under_5_per_1_000_live_births'.",
+      "timestamp_utc": "2026-11-18T13:24:50.749723+00:00"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "session_id": "sess_20261123T112537Z_7438d66c",
+  "created_at_utc": "2026-11-23T11:25:37.654404+00:00",
+  "updated_at_utc": "2026-11-23T11:25:37.873873+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "b4_ts_degenerate",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261123T112537Z_7438d66c_b4_ts_degenerate",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://b4_ts_degenerate.csv",
+      "original_filename": "b4_ts_degenerate.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261123T112537Z_7438d66c_b4_ts_degenerate.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261123T112537Z_7438d66c_base.csv",
+      "retrieved_at_utc": "2026-11-23T11:25:37.654404+00:00",
+      "file_size_bytes": 416,
+      "sha256_checksum": "3b2fcdc8d791e77233262265eafd226761c16e7d65226eb639a7c6e6afc5ecb6",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 16,
+      "column_count": 4,
+      "columns": [
+        "Year",
+        "Constant_Series",
+        "Exact_Linear_Series",
+        "Alternating_Diff_Series"
+      ],
+      "column_dtypes": {
+        "Year": "int64",
+        "Constant_Series": "float64",
+        "Exact_Linear_Series": "float64",
+        "Alternating_Diff_Series": "float64"
+      },
+      "missing_cell_count": 0,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'b4_ts_degenerate.csv'.",
+          "timestamp_utc": "2026-11-23T11:25:37.654404+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261123T112537Z_7438d66c_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261123T112537Z_7438d66c_working.csv",
+  "current_version_id": "sess_20261123T112537Z_7438d66c_v0001_baseline",
+  "baseline_version_id": "sess_20261123T112537Z_7438d66c_v0001_baseline",
+  "version_history": [
+    {
+      "version_id": "sess_20261123T112537Z_7438d66c_v0001_baseline",
+      "parent_version_id": null,
+      "created_at_utc": "2026-11-23T11:25:37.851552+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261123T112537Z_7438d66c_v0001_baseline.csv",
+      "sha256_checksum": "3b2fcdc8d791e77233262265eafd226761c16e7d65226eb639a7c6e6afc5ecb6",
+      "row_count": 16,
+      "column_count": 4,
+      "operation_summary": "Immutable post-selection baseline version.",
+      "is_baseline": true
+    }
+  ],
+  "row_count": 16,
+  "column_count": 4,
+  "variable_profiles": [
+    {
+      "name": "Year",
+      "pandas_dtype": "int64",
+      "semantic_role": "temporal",
+      "total_rows": 16,
+      "non_null_count": 16,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 16,
+      "sample_values": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "2010",
+      "latest_timestamp": "2025",
+      "selected": true,
+      "exploration_notes": [
+        "Temporal coverage spans 2010 to 2025."
+      ]
+    },
+    {
+      "name": "Constant_Series",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 16,
+      "non_null_count": 16,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 1,
+      "sample_values": [
+        50.0,
+        50.0,
+        50.0,
+        50.0,
+        50.0
+      ],
+      "top_categories": [],
+      "mean": 50.0,
+      "std": 0.0,
+      "min_val": 50.0,
+      "q25": 50.0,
+      "median": 50.0,
+      "q75": 50.0,
+      "max_val": 50.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": [
+        "Zero variance: column contains a single constant value."
+      ]
+    },
+    {
+      "name": "Exact_Linear_Series",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 16,
+      "non_null_count": 16,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 16,
+      "sample_values": [
+        10.0,
+        12.5,
+        15.0,
+        17.5,
+        20.0
+      ],
+      "top_categories": [],
+      "mean": 28.75,
+      "std": 11.9024,
+      "min_val": 10.0,
+      "q25": 19.375,
+      "median": 28.75,
+      "q75": 38.125,
+      "max_val": 47.5,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Alternating_Diff_Series",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 16,
+      "non_null_count": 16,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 16,
+      "sample_values": [
+        88.0,
+        83.2,
+        84.4,
+        79.6,
+        80.8
+      ],
+      "top_categories": [],
+      "mean": 73.0,
+      "std": 8.8724,
+      "min_val": 58.0,
+      "q25": 66.1,
+      "median": 73.0,
+      "q75": 79.9,
+      "max_val": 88.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Year",
+      "Constant_Series",
+      "Exact_Linear_Series",
+      "Alternating_Diff_Series"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'b4_ts_degenerate.csv'.",
+      "timestamp_utc": "2026-11-23T11:25:37.654404+00:00"
+    }
+  ]
+}

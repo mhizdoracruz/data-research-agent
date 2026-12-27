@@ -1,0 +1,2845 @@
+<!DOCTYPE html>
+<html lang="en_AU">
+  <head>
+
+    <script type="application/javascript">
+      /**
+       * A map holding all the information to be sent to the analytics servers
+       * @type {object}
+       */
+      var analyticsInfo = {
+          'organizationName': 'world-health-organization',
+          'organizationId': 'c021f6be-3598-418e-8f7f-c7a799194dba',
+          'groupNames': ["ken"],
+          'groupIds': ["ken"],
+          'isCod': false,
+          'isIndicator': false,
+          'isArchived': false,
+          'datasetName': 'who-data-for-ken',
+          'datasetId': 'b239ef6c-910d-4347-ba87-2d21a23f03fa',
+          'pageTitle': 'Child mortality Indicators for Kenya | Kenya - Health Indicators | Humanitarian Dataset',
+          'datasetAvailability': 'public',
+          'cameFrom': '',
+          'supportsNotifications': '',
+          'supportsTabularDataEndpoints': '',
+          'authenticated': 'false',
+          'accountType': '',
+      };
+    </script>
+
+    
+        <!-- start Mixpanel -->
+<script type="text/javascript">
+    (function (e, b) {
+        if (!b.__SV) {
+            var a, f, i, g;
+            window.mixpanel = b;
+            b._i = [];
+            b.init = function (a, e, d) {
+                function f(b, h) {
+                    var a = h.split(".");
+                    2 == a.length && (b = b[a[0]], h = a[1]);
+                    b[h] = function () {
+                        b.push([h].concat(Array.prototype.slice.call(arguments, 0)))
+                    }
+                }
+
+                var c = b;
+                "undefined" !== typeof d ? c = b[d] = [] : d = "mixpanel";
+                c.people = c.people || [];
+                c.toString = function (b) {
+                    var a = "mixpanel";
+                    "mixpanel" !== d && (a += "." + d);
+                    b || (a += " (stub)");
+                    return a
+                };
+                c.people.toString = function () {
+                    return c.toString(1) + ".people (stub)"
+                };
+                i = "disable time_event track track_pageview track_links track_forms register register_once alias unregister identify name_tag set_config reset people.set people.set_once people.increment people.append people.union people.track_charge people.clear_charges people.delete_user".split(" ");
+                for (g = 0; g < i.length; g++)f(c, i[g]);
+                b._i.push([a, e, d])
+            };
+            b.__SV = 1.2;
+            a = e.createElement("script");
+            a.type = "text/javascript";
+            a.async = !0;
+            a.src = "undefined" !== typeof MIXPANEL_CUSTOM_LIB_URL ? MIXPANEL_CUSTOM_LIB_URL : "file:" === e.location.protocol && "//cdn.mxpnl.com/libs/mixpanel-2-latest.min.js".match(/^\/\//) ? "https://cdn.mxpnl.com/libs/mixpanel-2-latest.min.js" : "//cdn.mxpnl.com/libs/mixpanel-2-latest.min.js";
+            f = e.getElementsByTagName("script")[0];
+            f.parentNode.insertBefore(a, f)
+        }
+    })(document, window.mixpanel || []);
+    mixpanel.init("5cbf12bc9984628fb2c55a49daf32e74");
+
+    var mixpanelTrackData = {
+      "page title": analyticsInfo.pageTitle,
+      "org name": analyticsInfo.organizationName,
+      "org id": analyticsInfo.organizationId,
+      "group names": analyticsInfo.groupNames,
+      "group ids": analyticsInfo.groupIds,
+      "authenticated": analyticsInfo.authenticated,
+      "dataset availability": analyticsInfo.datasetAvailability,
+      "is cod": analyticsInfo.isCod,
+      "is indicator": analyticsInfo.isIndicator,
+      "is archived": analyticsInfo.isArchived,
+      "dataset id": analyticsInfo.datasetId,
+      "dataset name": analyticsInfo.datasetName,
+      "came from": analyticsInfo.cameFrom,
+      "supports notifications": analyticsInfo.supportsNotifications,
+      "supports tabular data endpoints": analyticsInfo.supportsTabularDataEndpoints,
+    };
+
+    if(analyticsInfo.accountType) {
+      mixpanelTrackData['account type'] = analyticsInfo.accountType;
+    }
+
+    mixpanel.track("page view", mixpanelTrackData);
+</script>
+<!-- end Mixpanel -->
+    
+
+    
+      <!-- Google Tag Manager - DATALAYER -->
+      <script type="application/javascript">
+        window.dataLayer = window.dataLayer || [];
+
+        <!-- Google Analytics - custom properties (dimensions) -->
+        (function() {
+            if (analyticsInfo.organizationName !== 'None') {
+                dataLayer.push({
+                  'org_name': analyticsInfo.organizationName
+                });
+            }
+
+            
+
+            var locationNames = analyticsInfo.groupNames.length < 15 ? analyticsInfo.groupNames.join('~') : 'many';
+            if (locationNames) {
+                dataLayer.push({
+                  'location_names': locationNames
+                });
+            }
+        }());
+        <!-- END - Google Analytics - custom properties (dimensions) -->
+      </script>
+      <!-- Google Tag Manager -->
+      <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-MFNPQ7K');</script>
+      <!-- End Google Tag Manager -->
+
+    
+
+    
+    
+    
+  
+  <meta charset="utf-8" />
+
+      <meta name="csrf_field_name" content="_csrf_token" />
+      <meta name="_csrf_token" content="ImIxYTZhOTg4MjdlMGY5M2EyMGM3ODczMDc1YmVmMjg3ODE4ZjFjMGQi.aw17wg.B1-slCwQXSayriy8mVNk-iYeDfE" />
+
+      <meta name="referrer" content="always">
+      <meta name="generator" content="ckan " />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="hdx-version" content="v3.3.1">
+
+  <meta name="description" content="*Child mortality:*
+[Number of deaths among children 5 to 14 years of age](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/number-of-deaths-among-children-ages-5-to-14-years), [Mortality rate for 5-14 year-olds (probability of dying per 1000 children aged 5-14 years)](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/mortality-rate-for-5-14-year-olds-%28probability-of-dying-per-1000-children-aged-5-14-years%29), [Number of under-five deaths](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/number-of-under-five-deaths), [Number of infant deaths](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/number-of-infant-deaths), [Number of neonatal deaths](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/number-of-neonatal-deaths), [Number of deaths among children ages 5 to 9 years](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/number-of-deaths-among-children-ages-5-to-9-years), [Number of deaths among adolescents (10 to 19 years of age)](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/number-of-deaths-among-adolescents-10-19-years-of-age), [Infant mortality rate (probability of dying between birth and age 1 per 1000 live births)](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/infant-mortality-rate-%28probability-of-dying-between-birth-and-age-1-per-1000-live-births%29), [Under-five mortality rate (probability of dying by age 5 per 1000 live births)](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/under-five-mortality-rate-%28probability-of-dying-by-age-5-per-1000-live-births%29), [Adolescent mortality rate (per 1 000 age specific cohort)](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/adolescent-mortality-rate-per-1000-age-specific-cohort), [Number of deaths in children aged &lt;5 years, by cause](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/number-of-deaths), [Deaths per 1 000 live births](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/deaths-per-1-000-live-births), [Distribution of causes of death among children aged &lt; 5 years (%)](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/proportion-of-causes-of-death-among-children-aged-5-years-%28-%29), [Neonatal mortality rate (per 1000 live births)](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/neonatal-mortality-rate-%28per-1000-live-births%29), [Stillbirth rate (per 1000 total births)](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/stillbirth-rate-%28per-1000-total-births%29), [Mortality rate among children ages 5 to 9 years (per 1000 children aged 5)](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/mortality-rate-among-children-ages-5-to-9-years-%28per-1000-children-aged-5%29)" />
+
+    <title>Child mortality Indicators for Kenya | Kenya - Health Indicators | Humanitarian Dataset  | HDX</title>
+
+    
+
+    <meta property="og:image" content="https://data.humdata.org/images/hdx-social-share.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://data.humdata.org/images/hdx-social-share.png">
+
+    
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+      <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+      <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+      <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+      <link rel="manifest" href="/site.webmanifest">
+      <meta name="theme-color" content="#1862d8">
+      <link rel="search" type="application/opensearchdescription+xml" title="HDX Search" href="/xml/opensearch.xml">
+    
+  
+  
+    
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Merriweather:wght@600;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  
+  
+
+  
+
+
+    
+      
+      
+    
+  
+  <meta property="og:title" content="Kenya - Health Indicators - Child mortality Indicators for Kenya - Humanitarian Data Exchange">
+  <meta property="og:description" content="&lt;em&gt;Child mortality:&lt;/em&gt; &lt;a href=&#34;https://www.who.int/data/gho/data/indicators/indicator-details/GHO/number-of-deaths-among-children-ages-5-to-14-years&#34;&gt;Number of deaths among children 5 to 14...">
+
+
+    <link rel=preconnect href="https://fonts.gstatic.com" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <link href="/webassets/ckanext-hdx_theme/55fbb39e_v2-components-styles.css" rel="stylesheet"/>
+<link href="/webassets/ckanext-hdx_theme/063937de_v2-page-styles.css" rel="stylesheet"/>
+<link href="/webassets/ckanext-hdx_theme/313715ec_v2-resource-page-styles.css" rel="stylesheet"/>
+    
+  </head>
+
+  
+  <body data-site-root="/" data-locale-root="/" data-api-root="" class="hdx-v2">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MFNPQ7K" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <a href="#hdx-v2-main" class="sr-only sr-only--focusable">Skip to main content</a>
+    
+    
+      
+
+
+
+
+
+
+
+
+
+
+<div id="logoutPopup" class="popup popup-onbording" style="display: none;" >
+    <div class="content ">
+        
+            <div class="row">
+                
+                <div class="col-12">
+                    
+    <div class="notification-widget">
+        <div class="notification-title ">
+            
+                You logged out of HDX
+            
+            <i class="close humanitarianicons-Exit-Cancel"></i>
+        </div>
+        <div>
+            <div>
+                
+    <div class="logout-widget">
+        <div class="center">
+            <img class="mTop20 lazyload" data-src="/images/onboarding/logout.png">
+            <div class="mTop30 notification-message">
+                Thank you for using HDX !
+            </div>
+        </div>
+    </div>
+
+            </div>
+        </div>
+    </div>
+
+                </div>
+
+            </div>
+        
+    </div>
+</div>
+
+    
+
+    
+      
+
+
+
+
+
+
+<header class="hdx-v2-header">
+
+  
+  
+  <div class="hdx-v2-top-bar">
+    <div class="hdx-v2-top-bar__inner hdx-v2-container">
+
+      
+      <div class="hdx-v2-top-bar__services">
+        <button class="hdx-v2-top-bar__services-trigger"
+                type="button"
+                data-hdx-v2-panel="services"
+                aria-expanded="false"
+                aria-controls="hdx-v2-panel-services"
+                aria-label="OCHA services">
+          <span class="hdx-v2-top-bar__services-logo" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 21 18" fill="none"><use href="/v2/icons/ocha-logo.svg#i"/></svg></span>
+          <span class="hdx-v2-top-bar__services-text">OCHA Services</span>
+          <span class="hdx-v2-top-bar__services-chevron"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/chevron-down.svg#i"/></svg></span>
+        </button>
+
+        <div class="hdx-v2-top-bar__dropdown" id="hdx-v2-panel-services" role="menu" hidden>
+          <div class="hdx-v2-top-bar__dropdown-grid">
+
+          
+            <div class="hdx-v2-top-bar__dropdown-col">
+              <p class="hdx-v2-top-bar__dropdown-heading">Related Platforms</p>
+              <ul class="hdx-v2-top-bar__dropdown-list">
+                <li>
+                  <a href="https://centre.humdata.org/" target="_blank" rel="noopener noreferrer"
+                     data-module="hdx_click_stopper" data-module-link_type="header">Centre for Humanitarian Data</a>
+                </li>
+              </ul>
+            </div>
+
+          
+            <div class="hdx-v2-top-bar__dropdown-col">
+              <p class="hdx-v2-top-bar__dropdown-heading">Other OCHA Services</p>
+              <ul class="hdx-v2-top-bar__dropdown-list">
+                <li>
+                  <a href="https://cerf.un.org/" target="_blank" rel="noopener noreferrer"
+                     data-module="hdx_click_stopper" data-module-link_type="header">Central Emergency Response Fund</a>
+                </li>
+                <li>
+                  <a href="https://fts.unocha.org/" target="_blank" rel="noopener noreferrer"
+                     data-module="hdx_click_stopper" data-module-link_type="header">Financial Tracking Service</a>
+                </li>
+                <li>
+                  <a href="https://gdacs.org/" target="_blank" rel="noopener noreferrer"
+                     data-module="hdx_click_stopper" data-module-link_type="header">Global Disaster Alert &amp; Coordination System</a>
+                </li>
+                <li>
+                  <a href="https://humanitarianaction.info/" target="_blank" rel="noopener noreferrer"
+                     data-module="hdx_click_stopper" data-module-link_type="header">Humanitarian Action</a>
+                </li>
+                <li>
+                  <a href="https://www.insarag.org/" target="_blank" rel="noopener noreferrer"
+                     data-module="hdx_click_stopper" data-module-link_type="header">International Search and Rescue Advisory</a>
+                </li>
+              </ul>
+            </div>
+
+          
+            <div class="hdx-v2-top-bar__dropdown-col">
+              <p class="hdx-v2-top-bar__dropdown-heading hdx-v2-top-bar__dropdown-heading--empty">&nbsp;</p>
+              <ul class="hdx-v2-top-bar__dropdown-list">
+                <li>
+                  <a href="https://interagencystandingcommittee.org/" target="_blank" rel="noopener noreferrer"
+                     data-module="hdx_click_stopper" data-module-link_type="header">Inter-Agency Standing Committee</a>
+                </li>
+                <li>
+                  <a href="https://pfdata.unocha.org/" target="_blank" rel="noopener noreferrer"
+                     data-module="hdx_click_stopper" data-module-link_type="header">Pooled Funds Data Hub</a>
+                </li>
+                <li>
+                  <a href="https://reliefweb.int/" target="_blank" rel="noopener noreferrer"
+                     data-module="hdx_click_stopper" data-module-link_type="header">ReliefWeb</a>
+                </li>
+                <li>
+                  <a href="https://response.reliefweb.int/" target="_blank" rel="noopener noreferrer"
+                     data-module="hdx_click_stopper" data-module-link_type="header">ReliefWeb Response</a>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      
+      <nav class="hdx-v2-top-bar__nav">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-text-link c-text-link--primary c-text-link--size-s"
+   href="https://docs.humdata.org/"
+   target="_blank"
+   rel="noopener noreferrer"
+   
+    data-module="hdx_click_stopper" data-module-link_type="header" aria-label="documentation link">Documentation</a>
+      </nav>
+
+    </div>
+  </div>
+  
+
+  
+  <nav class="hdx-v2-navbar"
+       aria-label="Main navigation"
+       >
+    <div class="hdx-v2-navbar__inner hdx-v2-container">
+
+      
+      <a class="hdx-v2-navbar__logo" href="/" aria-label="HDX — Humanitarian Data Exchange"
+         data-module="hdx_click_stopper" data-module-link_type="header">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 121 40" fill="none"><use href="/v2/icons/hdx.svg#i"/></svg>
+      </a>
+
+      
+      
+      
+      
+      <div class="hdx-v2-navbar__search">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<form action="/dataset/" method="get" role="search">
+  <input type="hidden" name="ext_search_source" value="main-nav">
+
+<div class="c-autocomplete"
+     role="combobox"
+     aria-haspopup="listbox"
+     aria-expanded="false"
+     data-hdx-v2-search-autocomplete
+     data-search-source="main-nav">
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="c-search-input c-search-input--size-m"
+      data-search-managed="">
+
+  <input type="search"
+         name="q"
+         
+         placeholder="Search for datasets, locations or organisations"
+         value=""
+         autocomplete="off"
+         >
+
+  
+    <button class="c-search-input__clear" type="button" aria-label="Clear search">
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/close.svg#i"/></svg>
+    </button>
+    
+      
+      <button class="c-search-input__icon c-search-input__icon--btn" type="submit" aria-label="Search">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/search.svg#i"/></svg>
+      </button>
+    
+  
+
+</div>
+
+  <div class="c-autocomplete__panel" role="listbox" hidden>
+
+    
+    
+
+    
+    <div class="c-autocomplete__results" data-results-label="Search results">
+      
+    </div>
+
+
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+<button
+  type="submit"
+  class="c-button c-button--tertiary c-button--size-m c-autocomplete__confirm-btn"
+  
+  
+  
+  
+>
+
+
+  
+  
+
+    
+
+    <span class="c-button__label">View all results</span>
+
+    
+
+  
+
+
+</button>
+
+
+  </div>
+
+</div>
+</form>
+      </div>
+      
+
+      
+      <div class="hdx-v2-navbar__nav">
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-nav-item c-nav-item--size-m c-nav-item--active"
+   href="/dataset/"
+   aria-current="true"
+   
+    data-module="hdx_click_stopper" data-module-link_type="main nav">
+
+  <span class="c-nav-item__label">Data</span>
+
+  
+
+</a>
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-nav-item c-nav-item--size-m"
+   href="/group/"
+   
+   
+    data-module="hdx_click_stopper" data-module-link_type="main nav">
+
+  <span class="c-nav-item__label">Locations</span>
+
+  
+
+</a>
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-nav-item c-nav-item--size-m"
+   href="/organization/"
+   
+   
+    data-module="hdx_click_stopper" data-module-link_type="main nav">
+
+  <span class="c-nav-item__label">Organisations</span>
+
+  
+
+</a>
+
+        
+        <div class="hdx-v2-navbar__products">
+          
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-nav-item c-nav-item--size-m"
+   href="#"
+   
+   
+    data-hdx-v2-panel="products" aria-expanded="false" aria-controls="hdx-v2-panel-products">
+
+  <span class="c-nav-item__label">Products</span>
+
+  
+    <span class="c-nav-item__chevron"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/chevron-down.svg#i"/></svg></span>
+  
+
+</a>
+          <ul class="hdx-v2-navbar__products-panel" id="hdx-v2-panel-products" hidden>
+            
+              <li>
+                <a href="/crisis-pages"
+                   
+                   
+                   data-module="hdx_click_stopper" data-module-link_type="main nav">
+                  Crisis Pages
+                </a>
+              </li>
+            
+              <li>
+                <a href="/dashboards/overview-of-data-grids"
+                   
+                   
+                   data-module="hdx_click_stopper" data-module-link_type="main nav">
+                  Data Grids
+                </a>
+              </li>
+            
+              <li>
+                <a href="/dataviz-gallery"
+                   
+                   
+                   data-module="hdx_click_stopper" data-module-link_type="main nav">
+                  Dataviz Gallery
+                </a>
+              </li>
+            
+              <li>
+                <a href="https://docs.humdata.org/build/hdx-apis/hapi"
+                   
+                   
+                   data-module="hdx_click_stopper" data-module-link_type="main nav">
+                  Humanitarian API
+                </a>
+              </li>
+            
+              <li>
+                <a href="/signals"
+                   
+                   
+                   data-module="hdx_click_stopper" data-module-link_type="main nav">
+                  Signals
+                </a>
+              </li>
+            
+              <li>
+                <a href="/dashboards/archived-datasets"
+                   
+                   
+                   data-module="hdx_click_stopper" data-module-link_type="main nav">
+                  Archived Datasets
+                </a>
+              </li>
+            
+          </ul>
+        </div>
+      </div>
+
+      
+      <div class="hdx-v2-navbar__actions">
+        
+        
+        <button class="hdx-v2-navbar__search-icon" type="button"
+                aria-label="Search"
+                aria-expanded="false"
+                aria-controls="hdx-search-autocomplete-overlay"
+                data-action="open-search-overlay">
+          <svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/search.svg#i"/></svg>
+        </button>
+        
+        
+          
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+<a
+  class="c-button c-button--secondary c-button--size-m hdx-v2-navbar__login"
+  href="/sign-in?came_from=/dataset/b239ef6c-910d-4347-ba87-2d21a23f03fa/resource/eec1f1fa-141f-488e-960c-3d8da63ed7a4"
+  
+  
+  
+   data-module="hdx_click_stopper" data-module-link_type="header"
+>
+
+
+  
+  
+
+    
+
+    <span class="c-button__label">Log in</span>
+
+    
+
+  
+
+
+</a>
+
+        
+
+        
+        <button class="hdx-v2-navbar__hamburger" type="button"
+                aria-label="Open menu"
+                aria-label-close="Close menu"
+                aria-expanded="false"
+                aria-controls="hdx-v2-offcanvas"
+                data-hdx-v2-panel="offcanvas">
+          <span class="hdx-v2-navbar__icon-menu"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/menu.svg#i"/></svg></span>
+          <span class="hdx-v2-navbar__icon-close"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/close.svg#i"/></svg></span>
+        </button>
+      </div>
+      
+
+    </div>
+  </nav>
+
+  
+  
+  <div class="hdx-v2-offcanvas" id="hdx-v2-offcanvas" aria-hidden="true">
+    <div class="hdx-v2-offcanvas__body">
+
+      
+      <div class="hdx-v2-offcanvas__primary">
+
+        
+        
+
+        
+        <nav class="hdx-v2-offcanvas__nav" aria-label="Mobile navigation">
+          <a class="hdx-v2-offcanvas__nav-item" href="/"
+             
+             data-module="hdx_click_stopper" data-module-link_type="main nav">
+            Home
+          </a>
+          <a class="hdx-v2-offcanvas__nav-item" href="/dataset/"
+             aria-current="true"
+             data-module="hdx_click_stopper" data-module-link_type="main nav">
+            Data
+          </a>
+          <a class="hdx-v2-offcanvas__nav-item" href="/group/"
+             
+             data-module="hdx_click_stopper" data-module-link_type="main nav">
+            Locations
+          </a>
+          <a class="hdx-v2-offcanvas__nav-item" href="/organization/"
+             
+             data-module="hdx_click_stopper" data-module-link_type="main nav">
+            Organisations
+          </a>
+
+          
+          <button class="hdx-v2-offcanvas__nav-item hdx-v2-offcanvas__nav-item--expandable"
+                  type="button"
+                  aria-expanded="true"
+                  aria-controls="offcanvas-products"
+                  
+                  data-module="hdx_click_stopper" data-module-link_type="main nav">
+            Products
+            <span class="hdx-v2-offcanvas__expand-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/chevron-down.svg#i"/></svg></span>
+          </button>
+          <ul class="hdx-v2-offcanvas__subnav" id="offcanvas-products">
+            
+              <li>
+                <a href="/crisis-pages"
+                   
+                   
+                   data-module="hdx_click_stopper" data-module-link_type="main nav">
+                  Crisis Pages
+                </a>
+              </li>
+            
+              <li>
+                <a href="/dashboards/overview-of-data-grids"
+                   
+                   
+                   data-module="hdx_click_stopper" data-module-link_type="main nav">
+                  Data Grids
+                </a>
+              </li>
+            
+              <li>
+                <a href="/dataviz-gallery"
+                   
+                   
+                   data-module="hdx_click_stopper" data-module-link_type="main nav">
+                  Dataviz Gallery
+                </a>
+              </li>
+            
+              <li>
+                <a href="https://docs.humdata.org/build/hdx-apis/hapi"
+                   
+                   
+                   data-module="hdx_click_stopper" data-module-link_type="main nav">
+                  Humanitarian API
+                </a>
+              </li>
+            
+              <li>
+                <a href="/signals"
+                   
+                   
+                   data-module="hdx_click_stopper" data-module-link_type="main nav">
+                  Signals
+                </a>
+              </li>
+            
+              <li>
+                <a href="/dashboards/archived-datasets"
+                   
+                   
+                   data-module="hdx_click_stopper" data-module-link_type="main nav">
+                  Archived Datasets
+                </a>
+              </li>
+            
+          </ul>
+        </nav>
+
+        
+        <div class="hdx-v2-offcanvas__footer">
+          
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a
+  class="c-button c-button--secondary c-button--size-l"
+  href="/sign-in?came_from=/dataset/b239ef6c-910d-4347-ba87-2d21a23f03fa/resource/eec1f1fa-141f-488e-960c-3d8da63ed7a4"
+  
+  
+  
+   data-module="hdx_click_stopper" data-module-link_type="main nav"
+>
+
+
+  
+  
+
+    
+
+    <span class="c-button__label">Log in</span>
+
+    
+
+  
+
+
+</a>
+
+          
+        </div>
+
+      </div>
+
+      
+      
+
+    </div>
+  </div>
+
+  
+  <div class="hdx-v2-offcanvas__backdrop" hidden data-hdx-v2-close="offcanvas"></div>
+
+  
+  
+  
+  
+  <div class="hdx-v2-search-filter-overlay" id="hdx-search-autocomplete-overlay" role="dialog" aria-modal="true" aria-label="Search">
+    <div class="hdx-v2-search-filter-overlay__header">
+      <span class="hdx-v2-search-filter-overlay__title">Search</span>
+      <button type="button"
+              class="hdx-v2-search-filter-overlay__close"
+              data-action="close-search-overlay"
+              aria-label="Close search">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/close.svg#i"/></svg>
+      </button>
+    </div>
+
+    <div class="hdx-v2-search-filter-overlay__body">
+      <form class="hdx-v2-search-filter-overlay__form"
+            id="hdx-search-overlay-form"
+            action="/dataset/"
+            method="get"
+            role="search">
+        <input type="hidden" name="ext_search_source" value="main-nav">
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="c-search-input c-search-input--size-l"
+      data-search-managed="">
+
+  <input type="search"
+         name="q"
+         id="hdx-search-overlay-input"
+         placeholder="Search for datasets, locations or organisations"
+         value=""
+         autocomplete="off"
+         >
+
+  
+    <button class="c-search-input__clear" type="button" aria-label="Clear search">
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/close.svg#i"/></svg>
+    </button>
+    
+      
+      <button class="c-search-input__icon c-search-input__icon--btn" type="submit" aria-label="Search">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/search.svg#i"/></svg>
+      </button>
+    
+  
+
+</div>
+
+        <div class="hdx-v2-search-filter-overlay__results c-autocomplete__results"
+             role="listbox"
+             aria-label="Search suggestions">
+        </div>
+      </form>
+    </div>
+
+    <div class="hdx-v2-search-filter-overlay__footer">
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+<button
+  type="button"
+  class="c-button c-button--tertiary c-button--size-l is-disabled"
+  
+  disabled aria-disabled="true"
+  
+   data-action="clear-search-overlay"
+>
+
+
+  
+  
+
+    
+
+    <span class="c-button__label">Clear</span>
+
+    
+
+  
+
+
+</button>
+
+
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<button
+  type="submit"
+  class="c-button c-button--primary c-button--size-l"
+  
+  
+  
+   form="hdx-search-overlay-form"
+>
+
+
+  
+  
+
+    
+
+    <span class="c-button__label">View all results</span>
+
+    
+
+  
+
+
+</button>
+
+    </div>
+
+  </div>
+  
+
+</header>
+    
+  
+    <div role="main" id="hdx-v2-main">
+      <div id="content">
+        
+          <div class="hdx-v2-breadcrumb-row">
+            <div class="hdx-v2-container">
+              
+  
+
+
+
+
+
+
+
+<nav class="c-breadcrumb"
+     aria-label="Breadcrumb"
+     vocab="https://schema.org/"
+     typeof="BreadcrumbList">
+
+  
+    
+    
+
+    <span class="c-breadcrumb__item"
+          property="itemListElement"
+          typeof="ListItem">
+
+      
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-text-link c-text-link--tertiary c-text-link--size-xs"
+   href="/"
+   
+   
+   
+    property="item" typeof="WebPage"><span  property="name">Home</span></a>
+      
+
+      <meta property="position" content="1">
+
+      
+        <span class="c-breadcrumb__separator" aria-hidden="true">/</span>
+      
+
+    </span>
+  
+    
+    
+
+    <span class="c-breadcrumb__item"
+          property="itemListElement"
+          typeof="ListItem">
+
+      
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-text-link c-text-link--tertiary c-text-link--size-xs"
+   href="/organization/world-health-organization"
+   
+   
+   
+    property="item" typeof="WebPage"><span  property="name">World Health Organization</span></a>
+      
+
+      <meta property="position" content="2">
+
+      
+        <span class="c-breadcrumb__separator" aria-hidden="true">/</span>
+      
+
+    </span>
+  
+    
+    
+
+    <span class="c-breadcrumb__item"
+          property="itemListElement"
+          typeof="ListItem">
+
+      
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-text-link c-text-link--tertiary c-text-link--size-xs"
+   href="/dataset/who-data-for-ken"
+   
+   
+   
+    property="item" typeof="WebPage"><span  property="name">Kenya - Health Indicators</span></a>
+      
+
+      <meta property="position" content="3">
+
+      
+        <span class="c-breadcrumb__separator" aria-hidden="true">/</span>
+      
+
+    </span>
+  
+    
+    
+
+    <span class="c-breadcrumb__item"
+          property="itemListElement"
+          typeof="ListItem">
+
+      
+        <span class="c-breadcrumb__current"
+              property="name">Child mortality Indicators for Kenya</span>
+      
+
+      <meta property="position" content="4">
+
+      
+
+    </span>
+  
+
+</nav>
+
+            </div>
+          </div>
+        
+
+        
+          <div class="flash-messages">
+            <div class="hdx-v2-container">
+              
+                
+                
+              
+            </div>
+          </div>
+        
+
+        
+          
+          
+          <div class="">
+            
+            
+              
+  <div class="hdx-v2-page-header-section">
+    <div class="hdx-v2-container">
+      
+      
+      
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="c-page-header c-page-header--compact-title">
+
+  
+  <div class="c-page-header__top c-page-header__top--no-card">
+
+    <div class="c-page-header__left">
+      
+      <div class="c-page-header__description">
+
+        
+        
+        <div class="c-page-header__format">
+          
+
+
+
+
+
+
+
+
+
+  
+    
+  
+
+
+
+
+
+<span class="c-file-type c-file-type--tabular c-file-type--size-m"
+      role="img" aria-label="CSV">
+  <span class="c-file-type__icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/view-table.svg#i"/></svg></span>
+</span>
+          
+            <span class="c-page-header__format-label">CSV</span>
+          
+        </div>
+        
+
+        
+        
+
+        
+        
+          
+          
+            
+            <h1 class="c-page-header__title"
+                >Child mortality Indicators for Kenya</h1>
+          
+          
+        
+
+        
+        
+
+        
+        
+
+        
+        
+
+        
+        
+
+        
+        
+        <div class="c-page-header__desc"
+             data-module="clamped-text"
+             >
+          <div class="c-page-header__desc-text" data-clamped-content><p><em>Child mortality:</em>
+<a href="https://www.who.int/data/gho/data/indicators/indicator-details/GHO/number-of-deaths-among-children-ages-5-to-14-years">Number of deaths among children 5 to 14 years of age</a>, <a href="https://www.who.int/data/gho/data/indicators/indicator-details/GHO/mortality-rate-for-5-14-year-olds-%28probability-of-dying-per-1000-children-aged-5-14-years%29">Mortality rate for 5-14 year-olds (probability of dying per 1000 children aged 5-14 years)</a>, <a href="https://www.who.int/data/gho/data/indicators/indicator-details/GHO/number-of-under-five-deaths">Number of under-five deaths</a>, <a href="https://www.who.int/data/gho/data/indicators/indicator-details/GHO/number-of-infant-deaths">Number of infant deaths</a>, <a href="https://www.who.int/data/gho/data/indicators/indicator-details/GHO/number-of-neonatal-deaths">Number of neonatal deaths</a>, <a href="https://www.who.int/data/gho/data/indicators/indicator-details/GHO/number-of-deaths-among-children-ages-5-to-9-years">Number of deaths among children ages 5 to 9 years</a>, <a href="https://www.who.int/data/gho/data/indicators/indicator-details/GHO/number-of-deaths-among-adolescents-10-19-years-of-age">Number of deaths among adolescents (10 to 19 years of age)</a>, <a href="https://www.who.int/data/gho/data/indicators/indicator-details/GHO/infant-mortality-rate-%28probability-of-dying-between-birth-and-age-1-per-1000-live-births%29">Infant mortality rate (probability of dying between birth and age 1 per 1000 live births)</a>, <a href="https://www.who.int/data/gho/data/indicators/indicator-details/GHO/under-five-mortality-rate-%28probability-of-dying-by-age-5-per-1000-live-births%29">Under-five mortality rate (probability of dying by age 5 per 1000 live births)</a>, <a href="https://www.who.int/data/gho/data/indicators/indicator-details/GHO/adolescent-mortality-rate-per-1000-age-specific-cohort">Adolescent mortality rate (per 1 000 age specific cohort)</a>, <a href="https://www.who.int/data/gho/data/indicators/indicator-details/GHO/number-of-deaths">Number of deaths in children aged &lt;5 years, by cause</a>, <a href="https://www.who.int/data/gho/data/indicators/indicator-details/GHO/deaths-per-1-000-live-births">Deaths per 1 000 live births</a>, <a href="https://www.who.int/data/gho/data/indicators/indicator-details/GHO/proportion-of-causes-of-death-among-children-aged-5-years-%28-%29">Distribution of causes of death among children aged &lt; 5 years (%)</a>, <a href="https://www.who.int/data/gho/data/indicators/indicator-details/GHO/neonatal-mortality-rate-%28per-1000-live-births%29">Neonatal mortality rate (per 1000 live births)</a>, <a href="https://www.who.int/data/gho/data/indicators/indicator-details/GHO/stillbirth-rate-%28per-1000-total-births%29">Stillbirth rate (per 1000 total births)</a>, <a href="https://www.who.int/data/gho/data/indicators/indicator-details/GHO/mortality-rate-among-children-ages-5-to-9-years-%28per-1000-children-aged-5%29">Mortality rate among children ages 5 to 9 years (per 1000 children aged 5)</a></p></div>
+          
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+<button
+  type="button"
+  class="c-text-button c-text-button--tertiary c-text-button--size-s"
+  
+   data-clamped-toggle=""
+>
+
+
+  
+
+  <span class="c-text-button__label">Show more</span>
+
+  
+    
+    <span class="c-text-button__icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/chevron-down.svg#i"/></svg></span>
+  
+  
+
+
+</button>
+
+        </div>
+        
+
+        
+        
+
+      </div>
+      
+      
+
+      
+      
+
+    </div>
+    
+
+    
+    
+
+  </div>
+  
+
+  
+  
+  <div class="c-page-header__cta c-page-header__cta--row">
+
+    
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+  
+
+
+
+
+<a
+  class="c-button c-button--primary c-button--size-m ga-download resource-url-analytics resource-type-file.upload"
+  href="/dataset/b239ef6c-910d-4347-ba87-2d21a23f03fa/resource/eec1f1fa-141f-488e-960c-3d8da63ed7a4/download/child_mortality_indicators_ken.csv"
+  
+  
+  
+   data-resource-name="Child mortality Indicators for Kenya" data-resource-id="eec1f1fa-141f-488e-960c-3d8da63ed7a4"
+>
+
+
+  
+  
+
+    
+      
+    <span class="c-button__icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/download.svg#i"/></svg></span>
+  
+    
+
+    <span class="c-button__label">Download (986.4K)</span>
+
+    
+
+  
+
+
+</a>
+
+
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="c-dropdown c-dropdown--size-m"
+     >
+
+  
+
+  <button type="button"
+          class="c-dropdown__trigger"
+          
+          
+          >
+
+    
+
+    <span class="c-dropdown__trigger-value">
+      Export metadata
+    </span>
+
+    
+
+    
+      <span class="c-dropdown__chevron"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/chevron-down.svg#i"/></svg></span>
+    
+  </button>
+
+  
+    
+
+
+
+
+
+
+
+
+
+
+
+  
+  <div class="c-dropdown__panel"
+       
+       role="menu"
+       hidden>
+    <div class="c-dropdown__list-wrap">
+      <div class="c-dropdown__list">
+        
+          
+          
+            
+          
+          
+          
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+
+  
+    <div class="c-list-item c-list-item--type-list c-list-item--size-md"
+         role="menuitem" tabindex="-1" data-nav-value="/dataset/b239ef6c-910d-4347-ba87-2d21a23f03fa/resource/eec1f1fa-141f-488e-960c-3d8da63ed7a4/download_metadata?format=json" 
+         >JSON</div>
+  
+
+
+        
+          
+          
+            
+          
+          
+          
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+
+  
+    <div class="c-list-item c-list-item--type-list c-list-item--size-md"
+         role="menuitem" tabindex="-1" data-nav-value="/dataset/b239ef6c-910d-4347-ba87-2d21a23f03fa/resource/eec1f1fa-141f-488e-960c-3d8da63ed7a4/download_metadata?format=csv" 
+         >CSV</div>
+  
+
+
+        
+      </div>
+    </div>
+  </div>
+
+
+  
+
+</div>
+    
+
+  </div>
+  
+
+  
+  
+  <hr class="c-divider">
+  <div class="c-page-header__metadata c-page-header__metadata--cols-3">
+
+    
+    <div class="c-page-header__meta-item">
+      <div class="c-page-header__meta-label-row">
+        <span class="c-page-header__meta-label">Last modified</span>
+        
+        
+        
+      </div>
+      <div class="c-page-header__meta-value">
+        <span>16 November 2026</span>
+        
+      </div>
+    </div>
+    
+    <div class="c-page-header__meta-item">
+      <div class="c-page-header__meta-label-row">
+        <span class="c-page-header__meta-label">Resource ID</span>
+        
+          
+
+
+
+
+
+
+
+<button type="button"
+        class="c-copy-button c-copy-button--secondary c-copy-button--size-s c-copy-button--icon-left"
+        data-copy-value="eec1f1fa-141f-488e-960c-3d8da63ed7a4"
+        aria-label="Copy">
+  
+    <span class="c-copy-button__icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/copy.svg#i"/></svg></span>
+
+  
+  <span class="c-copy-button__label">Copy</span>
+  <span class="sr-only" aria-live="polite" data-copy-status></span>
+</button>
+        
+        
+        
+      </div>
+      <div class="c-page-header__meta-value">
+        <span>eec1f1fa-141f-488e-960c-3d8da63ed7a4</span>
+        
+      </div>
+    </div>
+    
+    <div class="c-page-header__meta-item">
+      <div class="c-page-header__meta-label-row">
+        <span class="c-page-header__meta-label">Resource URL</span>
+        
+          
+
+
+
+
+
+
+
+<button type="button"
+        class="c-copy-button c-copy-button--secondary c-copy-button--size-s c-copy-button--icon-left"
+        data-copy-value="https://data.humdata.org/dataset/b239ef6c-910d-4347-ba87-2d21a23f03fa/resource/eec1f1fa-141f-488e-960c-3d8da63ed7a4/download/child_mortality_indicators_ken.csv"
+        aria-label="Copy">
+  
+    <span class="c-copy-button__icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/copy.svg#i"/></svg></span>
+
+  
+  <span class="c-copy-button__label">Copy</span>
+  <span class="sr-only" aria-live="polite" data-copy-status></span>
+</button>
+        
+        
+        
+      </div>
+      <div class="c-page-header__meta-value">
+        
+          
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-text-link c-text-link--tertiary c-text-link--size-xs"
+   href="/dataset/b239ef6c-910d-4347-ba87-2d21a23f03fa/resource/eec1f1fa-141f-488e-960c-3d8da63ed7a4/download/child_mortality_indicators_ken.csv"
+   
+   
+   
+   >https://data.humdata.org/dataset/b239ef6c-910d-4347-ba87-2d21a23f03fa/resource/eec1f1fa-141f-488e-960c-3d8da63ed7a4/download/child_mortality_indicators_ken.csv</a>
+        
+        
+      </div>
+    </div>
+    
+
+  </div>
+  
+
+</section>
+
+
+
+    </div>
+  </div>
+
+            
+
+            <div class="hdx-v2-page-row hdx-v2-resource-row">
+              <div class="hdx-v2-container">
+                <div class="hdx-v2-content-columns hdx-v2-content-columns--gap-xl hdx-v2-resource-columns">
+                  
+                    <div class="hdx-v2-content-columns__sidebar hdx-v2-content-columns__sidebar--xl-only hdx-v2-resource-sidebar">
+                      
+  
+  
+    
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="c-anchor-links-wrapper">
+  
+    <p class="c-anchor-links__heading">Resource details</p>
+  
+
+  <nav class="c-anchor-links"
+       aria-label="Page sections">
+    
+      
+      <a class="c-anchor-links__item c-anchor-links__item--active"
+         href="#resource-preview"
+         aria-current="true"
+         >
+        <span class="c-anchor-links__border" aria-hidden="true"></span>
+        <div class="c-anchor-links__content">
+          <span class="c-anchor-links__label">Resource preview</span>
+          
+        </div>
+      </a>
+    
+  </nav>
+</div>
+
+
+
+
+
+
+                    </div>
+                  
+                  <div class="hdx-v2-content-columns__content hdx-v2-resource-content">
+                    
+
+  
+  
+  
+    
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  <div class="c-anchor-links-mobile"
+       data-module="anchor-dropdown">
+    <button class="c-anchor-links-mobile__toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="anchor-dropdown-panel">
+      <span class="c-anchor-links-mobile__label">Resource preview</span>
+      <span class="c-anchor-links-mobile__chevron" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/chevron-down.svg#i"/></svg></span>
+    </button>
+    <ul class="c-anchor-links-mobile__panel"
+        id="anchor-dropdown-panel"
+        hidden>
+      
+        <li>
+          <a class="c-anchor-links-mobile__item is-active"
+             href="#resource-preview"
+             >Resource preview</a>
+        </li>
+      
+    </ul>
+  </div>
+
+
+  
+  
+  <section class="hdx-v2-resource-section" id="resource-preview">
+    <div class="hdx-v2-resource-section__header">
+      <h2 class="hdx-v2-resource-section__title">Resource preview</h2>
+    </div>
+    <div class="hdx-v2-resource-section__body">
+      <div class="resource-view">
+        
+
+<div id="view-ad922428-d39c-4a7e-97f2-00b9d81b2950" class="resource-view" data-id="ad922428-d39c-4a7e-97f2-00b9d81b2950" data-title="Data Explorer" data-description="">
+  
+  <p class="desc clearfix"></p>
+  <div class="m-top ckanext-datapreview">
+
+
+
+    
+      
+      
+        
+        
+          
+        
+      
+      <iframe src="//data.humdata.org/dataset/who-data-for-ken/resource/eec1f1fa-141f-488e-960c-3d8da63ed7a4/view/ad922428-d39c-4a7e-97f2-00b9d81b2950" frameborder="0" width="100%" data-module="data-viewer">
+        <p>Your browser does not support iframes.</p>
+      </iframe>
+    
+  </div>
+  <div id="embed-ad922428-d39c-4a7e-97f2-00b9d81b2950" class="modal resource-view-embed">
+      <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h3 class="modal-title">Embed resource view</h3>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <p class="embed-content">You can copy and paste the embed code into a CMS or blog software that supports raw HTML</p>
+              <div class="row-fluid">
+                <div class="span6">
+                  
+  <div class=" ">
+    
+      
+        <label class="control-label" for="width" >Width</label>
+      
+    
+    <div class="controls ">
+      <input id="width" type="text" class="form-control" name="width" value="700" placeholder=""  />
+  
+      <span class="error-block"></span>
+      
+    </div>
+  </div>
+
+
+                </div>
+                <div class="span6">
+                  
+  <div class=" ">
+    
+      
+        <label class="control-label" for="height" >Height</label>
+      
+    
+    <div class="controls ">
+      <input id="height" type="text" class="form-control" name="height" value="400" placeholder=""  />
+  
+      <span class="error-block"></span>
+      
+    </div>
+  </div>
+
+
+                </div>
+              </div>
+              
+  
+  
+  <div class=" pre ">
+    
+      
+        <label class="control-label" for="code" >Code</label>
+      
+    
+    <div class="controls ">
+      
+    <textarea id="code" class="form-control" name="code" cols="20" rows="3" placeholder="" ></textarea>
+  
+      <span class="error-block"></span>
+      
+    </div>
+  </div>
+
+
+            </div>
+          </div>
+      </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+      </div>
+    </div>
+  </section>
+  
+
+  
+
+  
+  
+
+  
+  
+
+
+                  </div>
+                  
+                </div>
+              </div>
+            </div>
+
+            
+
+          </div>
+        
+      </div>
+    </div>
+  
+    
+
+
+
+
+
+<footer class="hdx-v2-footer">
+  <div class="hdx-v2-container">
+
+  
+  <div class="hdx-v2-footer__top">
+
+    
+    <div class="hdx-v2-footer__branding">
+
+      <div class="hdx-v2-footer__logo-wrap">
+        <span class="hdx-v2-footer__logo" aria-label="HDX"><svg aria-hidden="true" focusable="false" viewBox="0 0 121 40" fill="none"><use href="/v2/icons/hdx.svg#i"/></svg></span>
+        <p class="hdx-v2-footer__tagline">Find, share and use humanitarian data all in one place</p>
+      </div>
+
+      
+      <div class="hdx-v2-footer__actions">
+        <div class="hdx-v2-footer__newsletter">
+          <p class="hdx-v2-footer__newsletter-label">Subscribe to our mailing list</p>
+          <div id="mc_embed_signup">
+            <form action="//humdata.us14.list-manage.com/subscribe/post?u=ea3f905d50ea939780139789d&amp;id=99796325d1" method="post"
+                  id="mc-embedded-subscribe-form"
+                  name="mc-embedded-subscribe-form"
+                  class="validate" target="_blank" novalidate>
+              <div class="hdx-v2-footer__newsletter-row">
+                
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="c-search-input c-search-input--size-m"
+     
+     >
+
+  
+    <input type="email"
+           name="EMAIL"
+           id="mce-EMAIL"
+           placeholder="Enter your email"
+           value=""
+           autocomplete="off"
+           
+           >
+
+    
+  
+
+</div>
+
+
+<span class="c-search-input__error"></span>
+<ul class="c-form-validator__live-feedback" hidden></ul>
+                
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+<button
+  type="submit"
+  class="c-button c-button--secondary c-button--size-m hdx-v2-footer__subscribe-btn"
+  
+  
+  
+   name="subscribe" id="mc-embedded-subscribe"
+>
+
+
+  
+  
+
+    
+
+    <span class="c-button__label">Subscribe</span>
+
+    
+
+  
+
+
+</button>
+
+              </div>
+              <div id="mce-responses" class="clear">
+                <div class="response" id="mce-error-response" style="display:none"></div>
+                <div class="response" id="mce-success-response" style="display:none"></div>
+              </div>
+              
+            </form>
+          </div>
+        </div>
+
+        <div class="hdx-v2-footer__social">
+          <a href="https://github.com/OCHA-DAP"
+             target="_blank" rel="noopener noreferrer"
+             class="hdx-v2-footer__social-link"
+             data-module="hdx_click_stopper"
+             data-module-link_type="footer">
+            <span class="hdx-v2-footer__social-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 20 19" fill="none"><use href="/v2/icons/github.svg#i"/></svg></span>
+            <span class="c-text-link c-text-link--primary c-text-link--size-s">GitHub</span>
+          </a>
+          <a href="https://linkedin.com/company/ocha-centre-for-humanitarian-data"
+             target="_blank" rel="noopener noreferrer"
+             class="hdx-v2-footer__social-link"
+             data-module="hdx_click_stopper"
+             data-module-link_type="footer">
+            <span class="hdx-v2-footer__social-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 18 18" fill="none"><use href="/v2/icons/linkedin.svg#i"/></svg></span>
+            <span class="c-text-link c-text-link--primary c-text-link--size-s">LinkedIn</span>
+          </a>
+        </div>
+      </div>
+
+      
+
+    </div>
+
+    
+    <nav class="hdx-v2-footer__nav" aria-label="Footer navigation">
+
+        
+        <div class="hdx-v2-footer__nav-col">
+          <p class="hdx-v2-footer__nav-heading">Data</p>
+          <ul class="hdx-v2-footer__nav-list">
+            <li>
+              
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-text-link c-text-link--primary c-text-link--size-s"
+   href="/dataset/"
+   
+   
+   
+    data-module="hdx_click_stopper" data-module-link_type="footer">Explore data</a>
+            </li>
+            <li>
+              
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-text-link c-text-link--primary c-text-link--size-s"
+   href="/group/"
+   
+   
+   
+    data-module="hdx_click_stopper" data-module-link_type="footer">Locations</a>
+            </li>
+            <li>
+              
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-text-link c-text-link--primary c-text-link--size-s"
+   href="/organization/"
+   
+   
+   
+    data-module="hdx_click_stopper" data-module-link_type="footer">Organisations</a>
+            </li>
+          </ul>
+        </div>
+
+        
+        <div class="hdx-v2-footer__nav-col">
+          <p class="hdx-v2-footer__nav-heading">Products</p>
+          <ul class="hdx-v2-footer__nav-list">
+            
+            <li>
+              
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-text-link c-text-link--primary c-text-link--size-s"
+   href="/crisis-pages"
+   
+   
+   
+    data-module="hdx_click_stopper" data-module-link_type="footer" target="_self">Crisis Pages</a>
+            </li>
+            
+            <li>
+              
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-text-link c-text-link--primary c-text-link--size-s"
+   href="/dashboards/overview-of-data-grids"
+   
+   
+   
+    data-module="hdx_click_stopper" data-module-link_type="footer" target="_self">Data Grids</a>
+            </li>
+            
+            <li>
+              
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-text-link c-text-link--primary c-text-link--size-s"
+   href="/dataviz-gallery"
+   
+   
+   
+    data-module="hdx_click_stopper" data-module-link_type="footer" target="_self">Dataviz Gallery</a>
+            </li>
+            
+            <li>
+              
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-text-link c-text-link--primary c-text-link--size-s"
+   href="https://docs.humdata.org/build/hdx-apis/hapi"
+   
+   
+   
+    data-module="hdx_click_stopper" data-module-link_type="footer" target="_self">Humanitarian API</a>
+            </li>
+            
+            <li>
+              
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-text-link c-text-link--primary c-text-link--size-s"
+   href="/signals"
+   
+   
+   
+    data-module="hdx_click_stopper" data-module-link_type="footer" target="_self">Signals</a>
+            </li>
+            
+            <li>
+              
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a class="c-text-link c-text-link--primary c-text-link--size-s"
+   href="/dashboards/archived-datasets"
+   
+   
+   
+    data-module="hdx_click_stopper" data-module-link_type="footer" target="_self">Archived Datasets</a>
+            </li>
+            
+          </ul>
+        </div>
+
+        
+        <div class="hdx-v2-footer__nav-col">
+          <p class="hdx-v2-footer__nav-heading">Resources</p>
+          <ul class="hdx-v2-footer__nav-list">
+            <li>
+              <a href="https://docs.humdata.org/"
+                 target="_blank" rel="noopener noreferrer"
+                 class="c-text-link c-text-link--primary c-text-link--size-s hdx-v2-footer__ext-link"
+                 data-module="hdx_click_stopper"
+                 data-module-link_type="footer">
+                <span class="hdx-v2-footer__ext-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/link-external.svg#i"/></svg></span>Documentation
+              </a>
+            </li>
+            <li>
+              <a href="https://docs.humdata.org/publish"
+                 target="_blank" rel="noopener noreferrer"
+                 class="c-text-link c-text-link--primary c-text-link--size-s hdx-v2-footer__ext-link"
+                 data-module="hdx_click_stopper"
+                 data-module-link_type="footer">
+                <span class="hdx-v2-footer__ext-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/link-external.svg#i"/></svg></span>QA Process
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/OCHA-DAP"
+                 target="_blank" rel="noopener noreferrer"
+                 class="c-text-link c-text-link--primary c-text-link--size-s hdx-v2-footer__ext-link"
+                 data-module="hdx_click_stopper"
+                 data-module-link_type="footer">
+                <span class="hdx-v2-footer__ext-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/link-external.svg#i"/></svg></span>Open source
+              </a>
+            </li>
+            <li>
+              <a href="https://docs.humdata.org/build"
+                 target="_blank" rel="noopener noreferrer"
+                 class="c-text-link c-text-link--primary c-text-link--size-s hdx-v2-footer__ext-link"
+                 data-module="hdx_click_stopper"
+                 data-module-link_type="footer">
+                <span class="hdx-v2-footer__ext-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/link-external.svg#i"/></svg></span>Build with HDX
+              </a>
+            </li>
+            <li>
+              <a href="https://docs.humdata.org/about/data-licenses"
+                 target="_blank" rel="noopener noreferrer"
+                 class="c-text-link c-text-link--primary c-text-link--size-s hdx-v2-footer__ext-link"
+                 data-module="hdx_click_stopper"
+                 data-module-link_type="footer">
+                <span class="hdx-v2-footer__ext-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/link-external.svg#i"/></svg></span>Data Licenses
+              </a>
+            </li>
+            <li>
+              <a href="https://centre.humdata.org/category/blog/"
+                 target="_blank" rel="noopener noreferrer"
+                 class="c-text-link c-text-link--primary c-text-link--size-s hdx-v2-footer__ext-link"
+                 data-module="hdx_click_stopper"
+                 data-module-link_type="footer">
+                <span class="hdx-v2-footer__ext-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/link-external.svg#i"/></svg></span>Blog
+              </a>
+            </li>
+            <li>
+              <a href="https://centre.humdata.org/contact-us/"
+                 target="_blank" rel="noopener noreferrer"
+                 class="c-text-link c-text-link--primary c-text-link--size-s hdx-v2-footer__ext-link"
+                 data-module="hdx_click_stopper"
+                 data-module-link_type="footer">
+                <span class="hdx-v2-footer__ext-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/link-external.svg#i"/></svg></span>Contact
+              </a>
+            </li>
+          </ul>
+        </div>
+
+    </nav>
+
+  </div>
+
+  <hr class="c-divider hdx-v2-footer__divider">
+
+  
+  <div class="hdx-v2-footer__bottom">
+
+    <div class="hdx-v2-footer__service">
+      <p class="hdx-v2-footer__service-label">Service provided by</p>
+      <div class="hdx-v2-footer__service-detail">
+        <span class="hdx-v2-footer__ocha-logo" aria-label="OCHA"><svg aria-hidden="true" focusable="false" viewBox="0 0 149 37" fill="none"><use href="/v2/icons/ocha.svg#i"/></svg></span>
+        <p class="hdx-v2-footer__ocha-text">
+          OCHA coordinates the global emergency response to save lives and protect people in humanitarian
+          crises. We advocate for effective and principled humanitarian action by all, for all.
+        </p>
+      </div>
+    </div>
+
+    <div class="hdx-v2-footer__license">
+      <span class="hdx-v2-footer__license-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 20 20" fill="none"><use href="/v2/icons/creative-commons.svg#i"/></svg></span>
+      <p class="hdx-v2-footer__license-text">
+        Except where otherwise noted, content on this site is licensed under a
+        Creative Commons BY 4.0 International license.
+      </p>
+    </div>
+
+    <div class="hdx-v2-footer__legal">
+      <a href="https://docs.humdata.org/about/hdx-terms-of-service"
+         target="_blank" rel="noopener noreferrer"
+         class="c-text-link c-text-link--primary c-text-link--size-s hdx-v2-footer__ext-link"
+         data-module="hdx_click_stopper"
+         data-module-link_type="footer">
+        <span class="hdx-v2-footer__ext-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/link-external.svg#i"/></svg></span>Terms of Service
+      </a>
+      <a href="https://docs.humdata.org/about/hdx-terms-of-service#privacy-notice"
+         target="_blank" rel="noopener noreferrer"
+         class="c-text-link c-text-link--primary c-text-link--size-s hdx-v2-footer__ext-link"
+         data-module="hdx_click_stopper"
+         data-module-link_type="footer">
+        <span class="hdx-v2-footer__ext-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" viewBox="0 0 16 16" fill="none"><use href="/v2/icons/link-external.svg#i"/></svg></span>Privacy Policy
+      </a>
+    </div>
+
+  </div>
+
+  </div>
+</footer>
+  
+    
+  
+  
+  
+      
+      
+
+    
+  
+  
+
+  
+
+      
+
+    
+    
+    <link href="/webassets/vendor/53df638c_fontawesome.css" rel="stylesheet"/>
+    <script src="/base/vendor/jed.js" type="text/javascript"></script>
+<script src="/base/vendor/moment-with-locales.js" type="text/javascript"></script>
+<script src="/base/vendor/popperjs.js" type="text/javascript"></script>
+<script src="/base/vendor/purify.js" type="text/javascript"></script>
+<script src="/base/vendor/jquery.js" type="text/javascript"></script>
+<script src="/webassets/vendor/240e5086_jquery.js" type="text/javascript"></script>
+<script src="/webassets/vendor/6d1ad7e6_bootstrap.js" type="text/javascript"></script>
+<script src="/webassets/base/88c359cd_main.js" type="text/javascript"></script>
+<script src="/webassets/ckanext-hdx_theme/3e40bb01_ckan.js" type="text/javascript"></script>
+<script src="/webassets/ckanext-hdx_theme/d0c984e4_v2-components-scripts.js" type="text/javascript"></script>
+<script src="/webassets/ckanext-hdx_theme/1e1fbc2b_v2-search-scripts.js" type="text/javascript"></script>
+<script src="/webassets/ckanext-hdx_theme/c2cf2273_v2-page-scripts.js" type="text/javascript"></script>
+  </body>
+  
+  
+</html>

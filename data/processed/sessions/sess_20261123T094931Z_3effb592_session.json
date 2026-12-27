@@ -1,0 +1,213 @@
+{
+  "session_id": "sess_20261123T094931Z_3effb592",
+  "created_at_utc": "2026-11-23T09:49:31.174175+00:00",
+  "updated_at_utc": "2026-11-23T09:49:31.243460+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "dup_headers",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261123T094931Z_3effb592_dup_headers",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://dup_headers.csv",
+      "original_filename": "dup_headers.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261123T094931Z_3effb592_dup_headers.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261123T094931Z_3effb592_base.csv",
+      "retrieved_at_utc": "2026-11-23T09:49:31.174175+00:00",
+      "file_size_bytes": 66,
+      "sha256_checksum": "9de7896d4684fbb8148d0cda7b62a0030dbb192b8bf2e61a25e09a836894b747",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 2,
+      "column_count": 4,
+      "columns": [
+        "Year",
+        "Revenue",
+        "Revenue_2",
+        "Revenue_3"
+      ],
+      "column_dtypes": {
+        "Year": "int64",
+        "Revenue": "int64",
+        "Revenue_2": "int64",
+        "Revenue_3": "int64"
+      },
+      "missing_cell_count": 0,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'dup_headers.csv'.",
+          "timestamp_utc": "2026-11-23T09:49:31.174175+00:00"
+        },
+        {
+          "step": "deduplicate_column_headers",
+          "details": "Normalized duplicate column headers with '_2', '_3' suffixes.",
+          "timestamp_utc": "2026-11-23T09:49:31.174175+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261123T094931Z_3effb592_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261123T094931Z_3effb592_working.csv",
+  "current_version_id": null,
+  "baseline_version_id": null,
+  "version_history": [],
+  "row_count": 2,
+  "column_count": 4,
+  "variable_profiles": [
+    {
+      "name": "Year",
+      "pandas_dtype": "int64",
+      "semantic_role": "temporal",
+      "total_rows": 2,
+      "non_null_count": 2,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 2,
+      "sample_values": [
+        2021,
+        2022
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "2021",
+      "latest_timestamp": "2022",
+      "selected": true,
+      "exploration_notes": [
+        "Temporal coverage spans 2021 to 2022."
+      ]
+    },
+    {
+      "name": "Revenue",
+      "pandas_dtype": "int64",
+      "semantic_role": "numeric_discrete",
+      "total_rows": 2,
+      "non_null_count": 2,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 2,
+      "sample_values": [
+        100,
+        130
+      ],
+      "top_categories": [],
+      "mean": 115.0,
+      "std": 21.2132,
+      "min_val": 100.0,
+      "q25": 107.5,
+      "median": 115.0,
+      "q75": 122.5,
+      "max_val": 130.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Revenue_2",
+      "pandas_dtype": "int64",
+      "semantic_role": "numeric_discrete",
+      "total_rows": 2,
+      "non_null_count": 2,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 2,
+      "sample_values": [
+        110,
+        140
+      ],
+      "top_categories": [],
+      "mean": 125.0,
+      "std": 21.2132,
+      "min_val": 110.0,
+      "q25": 117.5,
+      "median": 125.0,
+      "q75": 132.5,
+      "max_val": 140.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Revenue_3",
+      "pandas_dtype": "int64",
+      "semantic_role": "numeric_discrete",
+      "total_rows": 2,
+      "non_null_count": 2,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 2,
+      "sample_values": [
+        120,
+        150
+      ],
+      "top_categories": [],
+      "mean": 135.0,
+      "std": 21.2132,
+      "min_val": 120.0,
+      "q25": 127.5,
+      "median": 135.0,
+      "q75": 142.5,
+      "max_val": 150.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Year",
+      "Revenue",
+      "Revenue_2",
+      "Revenue_3"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'dup_headers.csv'.",
+      "timestamp_utc": "2026-11-23T09:49:31.174175+00:00"
+    },
+    {
+      "step": "deduplicate_column_headers",
+      "details": "Normalized duplicate column headers with '_2', '_3' suffixes.",
+      "timestamp_utc": "2026-11-23T09:49:31.174175+00:00"
+    }
+  ]
+}

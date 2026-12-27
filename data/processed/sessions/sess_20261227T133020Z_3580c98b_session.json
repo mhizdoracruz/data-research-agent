@@ -1,0 +1,139 @@
+{
+  "session_id": "sess_20261227T133020Z_3580c98b",
+  "created_at_utc": "2026-12-27T13:30:20.605300+00:00",
+  "updated_at_utc": "2026-12-27T13:30:20.650208+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "metrics",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261227T133020Z_3580c98b_metrics",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://metrics.xlsx",
+      "original_filename": "metrics.xlsx",
+      "original_format": "excel",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261227T133020Z_3580c98b_metrics.xlsx",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261227T133020Z_3580c98b_base.csv",
+      "retrieved_at_utc": "2026-12-27T13:30:20.605300+00:00",
+      "file_size_bytes": 4895,
+      "sha256_checksum": "60cc19e6dadbb479d5104ee87c29a5de129c276b216c6bc9035fd720b2e9ae9b",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 3,
+      "column_count": 2,
+      "columns": [
+        "X",
+        "Y"
+      ],
+      "column_dtypes": {
+        "X": "int64",
+        "Y": "int64"
+      },
+      "missing_cell_count": 0,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_excel",
+          "details": "Parsed sheet '0' from 'metrics.xlsx'.",
+          "timestamp_utc": "2026-12-27T13:30:20.605300+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261227T133020Z_3580c98b_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261227T133020Z_3580c98b_working.csv",
+  "current_version_id": null,
+  "baseline_version_id": null,
+  "version_history": [],
+  "row_count": 3,
+  "column_count": 2,
+  "variable_profiles": [
+    {
+      "name": "X",
+      "pandas_dtype": "int64",
+      "semantic_role": "numeric_discrete",
+      "total_rows": 3,
+      "non_null_count": 3,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 3,
+      "sample_values": [
+        1,
+        2,
+        3
+      ],
+      "top_categories": [],
+      "mean": 2.0,
+      "std": 1.0,
+      "min_val": 1.0,
+      "q25": 1.5,
+      "median": 2.0,
+      "q75": 2.5,
+      "max_val": 3.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Y",
+      "pandas_dtype": "int64",
+      "semantic_role": "numeric_discrete",
+      "total_rows": 3,
+      "non_null_count": 3,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 3,
+      "sample_values": [
+        4,
+        5,
+        6
+      ],
+      "top_categories": [],
+      "mean": 5.0,
+      "std": 1.0,
+      "min_val": 4.0,
+      "q25": 4.5,
+      "median": 5.0,
+      "q75": 5.5,
+      "max_val": 6.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "X",
+      "Y"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_excel",
+      "details": "Parsed sheet '0' from 'metrics.xlsx'.",
+      "timestamp_utc": "2026-12-27T13:30:20.605300+00:00"
+    }
+  ]
+}

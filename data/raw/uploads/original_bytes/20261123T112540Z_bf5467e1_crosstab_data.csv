@@ -1,0 +1,7 @@
+Region,Outcome,Score
+North,Pass,80.0
+North,Pass,90.0
+North,Fail,50.0
+South,Pass,85.0
+South,Fail,45.0
+East,Pass,75.0

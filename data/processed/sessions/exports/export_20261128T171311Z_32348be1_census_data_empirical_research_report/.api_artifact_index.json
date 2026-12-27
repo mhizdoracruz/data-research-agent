@@ -1,0 +1,31 @@
+{
+  "session_id": "sess_20261128T170708Z_41c7fa95",
+  "export_id": "export_20261128T171311Z_32348be1_census_data_empirical_research_report",
+  "generated_at_utc": "2026-11-28T17:13:11.803552+00:00",
+  "artifacts": {
+    "export_20261128T171311Z_32348be1_census_data_empirical_research_report__markdown": {
+      "format": "markdown",
+      "filename": "research_report.md",
+      "size_bytes": 6071,
+      "sha256_checksum": "22a2d661ba7146b8a0c3f1544a6ca1d7c07b96977dc7009a7274450be930c8eb"
+    },
+    "export_20261128T171311Z_32348be1_census_data_empirical_research_report__html": {
+      "format": "html",
+      "filename": "research_report.html",
+      "size_bytes": 4838715,
+      "sha256_checksum": "8d2a9127b10ca0df024d58616f55b87ded72420ade10d9b5032f17bd67709930"
+    },
+    "export_20261128T171311Z_32348be1_census_data_empirical_research_report__json": {
+      "format": "json",
+      "filename": "audit_manifest.json",
+      "size_bytes": 75524,
+      "sha256_checksum": "03512460c507539817a201b930349cafba40b5acc624ff82b97a332b07489add"
+    },
+    "export_20261128T171311Z_32348be1_census_data_empirical_research_report__zip": {
+      "format": "zip",
+      "filename": "reproducible_research_bundle.zip",
+      "size_bytes": 1515167,
+      "sha256_checksum": "b4b036337c0ca10e618c21f4ca2e6cfdc3f7cd0247b6e69a7a375ea56370434a"
+    }
+  }
+}

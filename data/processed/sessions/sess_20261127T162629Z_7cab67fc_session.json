@@ -1,0 +1,475 @@
+{
+  "session_id": "sess_20261127T162629Z_7cab67fc",
+  "created_at_utc": "2026-11-27T16:26:29.145045+00:00",
+  "updated_at_utc": "2026-11-27T16:27:21.235105+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "Bigfoot",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261127T162629Z_7cab67fc_Bigfoot",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://Bigfoot.csv",
+      "original_filename": "Bigfoot.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261127T162629Z_7cab67fc_Bigfoot.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261127T162629Z_7cab67fc_base.csv",
+      "retrieved_at_utc": "2026-11-27T16:26:29.145045+00:00",
+      "file_size_bytes": 195206,
+      "sha256_checksum": "07b011cc59280d866662f76ed87c3cdfc58ba3e55626095d23d7de5de0604e4b",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 4642,
+      "column_count": 6,
+      "columns": [
+        "Report Type",
+        "Class",
+        "Year",
+        "Season",
+        "Month",
+        "State"
+      ],
+      "column_dtypes": {
+        "Report Type": "str",
+        "Class": "str",
+        "Year": "int64",
+        "Season": "str",
+        "Month": "str",
+        "State": "str"
+      },
+      "missing_cell_count": 458,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'Bigfoot.csv'.",
+          "timestamp_utc": "2026-11-27T16:26:29.145045+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261127T162629Z_7cab67fc_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261127T162629Z_7cab67fc_working.csv",
+  "current_version_id": "sess_20261127T162629Z_7cab67fc_v0001_baseline",
+  "baseline_version_id": "sess_20261127T162629Z_7cab67fc_v0001_baseline",
+  "version_history": [
+    {
+      "version_id": "sess_20261127T162629Z_7cab67fc_v0001_baseline",
+      "parent_version_id": null,
+      "created_at_utc": "2026-11-27T16:27:21.156745+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261127T162629Z_7cab67fc_v0001_baseline.csv",
+      "sha256_checksum": "f46095af9015eb0d3f1262f9cdb132d11eddb23ab14777ab36b317e1f6e7dc00",
+      "row_count": 4642,
+      "column_count": 6,
+      "operation_summary": "Immutable post-selection baseline version.",
+      "is_baseline": true
+    }
+  ],
+  "row_count": 4642,
+  "column_count": 6,
+  "variable_profiles": [
+    {
+      "name": "Report Type",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 4642,
+      "non_null_count": 4642,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 1,
+      "sample_values": [
+        "Report",
+        "Report",
+        "Report",
+        "Report",
+        "Report"
+      ],
+      "top_categories": [
+        {
+          "value": "Report",
+          "count": 4642,
+          "percentage": 100.0
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": [
+        "Zero variance: column contains a single constant value."
+      ]
+    },
+    {
+      "name": "Class",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 4642,
+      "non_null_count": 4642,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 3,
+      "sample_values": [
+        "Class A",
+        "Class B",
+        "Class B",
+        "Class B",
+        "Class B"
+      ],
+      "top_categories": [
+        {
+          "value": "Class B",
+          "count": 2328,
+          "percentage": 50.15
+        },
+        {
+          "value": "Class A",
+          "count": 2286,
+          "percentage": 49.25
+        },
+        {
+          "value": "Class C",
+          "count": 28,
+          "percentage": 0.6
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Year",
+      "pandas_dtype": "int64",
+      "semantic_role": "temporal",
+      "total_rows": 4642,
+      "non_null_count": 4642,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 90,
+      "sample_values": [
+        2021,
+        2021,
+        2021,
+        2021,
+        2021
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "1870",
+      "latest_timestamp": "2021",
+      "selected": true,
+      "exploration_notes": [
+        "Temporal coverage spans 1870 to 2021."
+      ]
+    },
+    {
+      "name": "Season",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 4642,
+      "non_null_count": 4642,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 5,
+      "sample_values": [
+        "Fall",
+        "Fall",
+        "Fall",
+        "Fall",
+        "Fall"
+      ],
+      "top_categories": [
+        {
+          "value": "Summer",
+          "count": 1726,
+          "percentage": 37.18
+        },
+        {
+          "value": "Fall",
+          "count": 1388,
+          "percentage": 29.9
+        },
+        {
+          "value": "Spring",
+          "count": 775,
+          "percentage": 16.7
+        },
+        {
+          "value": "Winter",
+          "count": 688,
+          "percentage": 14.82
+        },
+        {
+          "value": "Unknown",
+          "count": 65,
+          "percentage": 1.4
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Month",
+      "pandas_dtype": "str",
+      "semantic_role": "temporal",
+      "total_rows": 4642,
+      "non_null_count": 4184,
+      "missing_count": 458,
+      "missing_pct": 9.87,
+      "unique_count": 12,
+      "sample_values": [
+        "October",
+        "October",
+        "September",
+        "September",
+        "October"
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "0001-01-01",
+      "latest_timestamp": "0001-12-01",
+      "selected": true,
+      "exploration_notes": [
+        "Temporal coverage spans 0001-01-01 to 0001-12-01."
+      ]
+    },
+    {
+      "name": "State",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 4642,
+      "non_null_count": 4642,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 49,
+      "sample_values": [
+        "Washington",
+        "Utah",
+        "Texas",
+        "Texas",
+        "Oklahoma"
+      ],
+      "top_categories": [
+        {
+          "value": "Washington",
+          "count": 572,
+          "percentage": 12.32
+        },
+        {
+          "value": "California",
+          "count": 391,
+          "percentage": 8.42
+        },
+        {
+          "value": "Ohio",
+          "count": 274,
+          "percentage": 5.9
+        },
+        {
+          "value": "Florida",
+          "count": 267,
+          "percentage": 5.75
+        },
+        {
+          "value": "Oregon",
+          "count": 229,
+          "percentage": 4.93
+        },
+        {
+          "value": "Illinois",
+          "count": 226,
+          "percentage": 4.87
+        },
+        {
+          "value": "Texas",
+          "count": 217,
+          "percentage": 4.67
+        },
+        {
+          "value": "Michigan",
+          "count": 191,
+          "percentage": 4.11
+        },
+        {
+          "value": "Missouri",
+          "count": 152,
+          "percentage": 3.27
+        },
+        {
+          "value": "Colorado",
+          "count": 121,
+          "percentage": 2.61
+        },
+        {
+          "value": "Georgia",
+          "count": 114,
+          "percentage": 2.46
+        },
+        {
+          "value": "Kentucky",
+          "count": 99,
+          "percentage": 2.13
+        },
+        {
+          "value": "New York",
+          "count": 96,
+          "percentage": 2.07
+        },
+        {
+          "value": "Arkansas",
+          "count": 96,
+          "percentage": 2.07
+        },
+        {
+          "value": "Oklahoma",
+          "count": 94,
+          "percentage": 2.02
+        },
+        {
+          "value": "Pennsylvania",
+          "count": 94,
+          "percentage": 2.02
+        },
+        {
+          "value": "West Virginia",
+          "count": 92,
+          "percentage": 1.98
+        },
+        {
+          "value": "Idaho",
+          "count": 91,
+          "percentage": 1.96
+        },
+        {
+          "value": "Alabama",
+          "count": 89,
+          "percentage": 1.92
+        },
+        {
+          "value": "Tennessee",
+          "count": 85,
+          "percentage": 1.83
+        },
+        {
+          "value": "North Carolina",
+          "count": 83,
+          "percentage": 1.79
+        },
+        {
+          "value": "Wisconsin",
+          "count": 81,
+          "percentage": 1.74
+        },
+        {
+          "value": "Virginia",
+          "count": 77,
+          "percentage": 1.66
+        },
+        {
+          "value": "Arizona",
+          "count": 77,
+          "percentage": 1.66
+        },
+        {
+          "value": "Indiana",
+          "count": 75,
+          "percentage": 1.62
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Report Type",
+      "Class",
+      "Year",
+      "Season",
+      "Month",
+      "State"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'Bigfoot.csv'.",
+      "timestamp_utc": "2026-11-27T16:26:29.145045+00:00"
+    }
+  ]
+}

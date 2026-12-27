@@ -1,0 +1,248 @@
+{
+  "session_id": "sess_20261118T145233Z_430dff22",
+  "created_at_utc": "2026-11-18T14:52:33.334789+00:00",
+  "updated_at_utc": "2026-11-18T14:52:33.515280+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "Regional Health Survey",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261118T145233Z_430dff22_regional_health_survey",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://regional_health_survey.csv",
+      "original_filename": "regional_health_survey.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261118T145233Z_430dff22_regional_health_survey.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261118T145233Z_430dff22_base.csv",
+      "retrieved_at_utc": "2026-11-18T14:52:33.334789+00:00",
+      "file_size_bytes": 183,
+      "sha256_checksum": "3cd21a3b1716d337818a147e98556e3644bbcfcd7678c0e7c7cee47c50c76da8",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 7,
+      "column_count": 4,
+      "columns": [
+        "Year",
+        "Region",
+        "Mortality_Rate",
+        "Clinic_Visits"
+      ],
+      "column_dtypes": {
+        "Year": "int64",
+        "Region": "str",
+        "Mortality_Rate": "float64",
+        "Clinic_Visits": "int64"
+      },
+      "missing_cell_count": 1,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'regional_health_survey.csv'.",
+          "timestamp_utc": "2026-11-18T14:52:33.334789+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261118T145233Z_430dff22_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261118T145233Z_430dff22_working.csv",
+  "current_version_id": null,
+  "baseline_version_id": null,
+  "version_history": [],
+  "row_count": 7,
+  "column_count": 4,
+  "variable_profiles": [
+    {
+      "name": "Year",
+      "pandas_dtype": "int64",
+      "semantic_role": "temporal",
+      "total_rows": 7,
+      "non_null_count": 7,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 6,
+      "sample_values": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "2019",
+      "latest_timestamp": "2024",
+      "selected": true,
+      "exploration_notes": [
+        "Temporal coverage spans 2019 to 2024."
+      ]
+    },
+    {
+      "name": "Region",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 7,
+      "non_null_count": 7,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 4,
+      "sample_values": [
+        "North",
+        "North",
+        "South",
+        "South",
+        "East"
+      ],
+      "top_categories": [
+        {
+          "value": "North",
+          "count": 2,
+          "percentage": 28.57
+        },
+        {
+          "value": "South",
+          "count": 2,
+          "percentage": 28.57
+        },
+        {
+          "value": "East",
+          "count": 2,
+          "percentage": 28.57
+        },
+        {
+          "value": "West",
+          "count": 1,
+          "percentage": 14.29
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Mortality_Rate",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 7,
+      "non_null_count": 6,
+      "missing_count": 1,
+      "missing_pct": 14.29,
+      "unique_count": 6,
+      "sample_values": [
+        68.2,
+        65.4,
+        52.1,
+        49.8,
+        58.0
+      ],
+      "top_categories": [],
+      "mean": 84.0,
+      "std": 62.3877,
+      "min_val": 49.8,
+      "q25": 53.575,
+      "median": 61.7,
+      "q75": 67.5,
+      "max_val": 210.5,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 1,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": [
+        "1 potential IQR outlier(s) outside [32.69, 88.39]."
+      ]
+    },
+    {
+      "name": "Clinic_Visits",
+      "pandas_dtype": "int64",
+      "semantic_role": "numeric_discrete",
+      "total_rows": 7,
+      "non_null_count": 7,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 7,
+      "sample_values": [
+        120,
+        135,
+        210,
+        225,
+        180
+      ],
+      "top_categories": [],
+      "mean": 175.0,
+      "std": 38.7298,
+      "min_val": 120.0,
+      "q25": 147.5,
+      "median": 180.0,
+      "q75": 202.5,
+      "max_val": 225.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Year",
+      "Region",
+      "Mortality_Rate",
+      "Clinic_Visits"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'regional_health_survey.csv'.",
+      "timestamp_utc": "2026-11-18T14:52:33.334789+00:00"
+    },
+    {
+      "step": "user_variable_and_category_selection",
+      "details": "Filtered 'Region' to ['North', 'South'] (7 -> 4 rows). | Filtered Year range [2020..2023] (4 -> 3 rows). | Selected 3 column(s): ['Year', 'Region', 'Mortality_Rate'].",
+      "timestamp_utc": "2026-11-18T14:52:33.432804+00:00"
+    },
+    {
+      "step": "user_variable_and_category_selection",
+      "details": "Selected 4 column(s): ['Year', 'Region', 'Mortality_Rate', 'Clinic_Visits'].",
+      "timestamp_utc": "2026-11-18T14:52:33.495036+00:00"
+    }
+  ]
+}

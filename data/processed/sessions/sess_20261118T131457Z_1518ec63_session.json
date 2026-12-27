@@ -1,0 +1,187 @@
+{
+  "session_id": "sess_20261118T131457Z_1518ec63",
+  "created_at_utc": "2026-11-18T13:14:57.199729+00:00",
+  "updated_at_utc": "2026-11-18T13:14:57.220983+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "selection_edge",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261118T131457Z_1518ec63_selection_edge",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://selection_edge.csv",
+      "original_filename": "selection_edge.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261118T131457Z_1518ec63_selection_edge.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261118T131457Z_1518ec63_base.csv",
+      "retrieved_at_utc": "2026-11-18T13:14:57.199729+00:00",
+      "file_size_bytes": 79,
+      "sha256_checksum": "e3c930d4d2e74334dcc510130a87fbe34721c7576941258107de0bb5d81563f3",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 3,
+      "column_count": 3,
+      "columns": [
+        "Year",
+        "Sector",
+        "Output"
+      ],
+      "column_dtypes": {
+        "Year": "int64",
+        "Sector": "str",
+        "Output": "float64"
+      },
+      "missing_cell_count": 0,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'selection_edge.csv'.",
+          "timestamp_utc": "2026-11-18T13:14:57.199729+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261118T131457Z_1518ec63_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261118T131457Z_1518ec63_working.csv",
+  "row_count": 3,
+  "column_count": 3,
+  "variable_profiles": [
+    {
+      "name": "Year",
+      "pandas_dtype": "int64",
+      "semantic_role": "temporal",
+      "total_rows": 3,
+      "non_null_count": 3,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 3,
+      "sample_values": [
+        2021,
+        2022,
+        2023
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "2021",
+      "latest_timestamp": "2023",
+      "selected": true,
+      "exploration_notes": [
+        "Temporal coverage spans 2021 to 2023."
+      ]
+    },
+    {
+      "name": "Sector",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 3,
+      "non_null_count": 3,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 3,
+      "sample_values": [
+        "Agriculture",
+        "Health",
+        "Energy"
+      ],
+      "top_categories": [
+        {
+          "value": "Agriculture",
+          "count": 1,
+          "percentage": 33.33
+        },
+        {
+          "value": "Health",
+          "count": 1,
+          "percentage": 33.33
+        },
+        {
+          "value": "Energy",
+          "count": 1,
+          "percentage": 33.33
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Output",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 3,
+      "non_null_count": 3,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 3,
+      "sample_values": [
+        50.0,
+        60.0,
+        70.0
+      ],
+      "top_categories": [],
+      "mean": 60.0,
+      "std": 10.0,
+      "min_val": 50.0,
+      "q25": 55.0,
+      "median": 60.0,
+      "q75": 65.0,
+      "max_val": 70.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Year",
+      "Sector",
+      "Output"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'selection_edge.csv'.",
+      "timestamp_utc": "2026-11-18T13:14:57.199729+00:00"
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "session_id": "sess_20261123T094653Z_b77aa57b",
+  "created_at_utc": "2026-11-23T09:46:53.205529+00:00",
+  "updated_at_utc": "2026-11-23T09:46:53.421681+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "multi_domain_panel",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261123T094653Z_b77aa57b_multi_domain_panel",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://multi_domain_panel.csv",
+      "original_filename": "multi_domain_panel.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261123T094653Z_b77aa57b_multi_domain_panel.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261123T094653Z_b77aa57b_base.csv",
+      "retrieved_at_utc": "2026-11-23T09:46:53.205529+00:00",
+      "file_size_bytes": 991,
+      "sha256_checksum": "52477fd4117058d880aac49e92834a739a179aa404719598551a4d42564dbe99",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 24,
+      "column_count": 6,
+      "columns": [
+        "Year",
+        "Region",
+        "Intervention",
+        "Mortality_Rate",
+        "Clinic_Density",
+        "Staff_Ratio"
+      ],
+      "column_dtypes": {
+        "Year": "int64",
+        "Region": "str",
+        "Intervention": "str",
+        "Mortality_Rate": "float64",
+        "Clinic_Density": "float64",
+        "Staff_Ratio": "float64"
+      },
+      "missing_cell_count": 0,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'multi_domain_panel.csv'.",
+          "timestamp_utc": "2026-11-23T09:46:53.205529+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261123T094653Z_b77aa57b_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261123T094653Z_b77aa57b_working.csv",
+  "current_version_id": "sess_20261123T094653Z_b77aa57b_v0001_baseline",
+  "baseline_version_id": "sess_20261123T094653Z_b77aa57b_v0001_baseline",
+  "version_history": [
+    {
+      "version_id": "sess_20261123T094653Z_b77aa57b_v0001_baseline",
+      "parent_version_id": null,
+      "created_at_utc": "2026-11-23T09:46:53.399814+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261123T094653Z_b77aa57b_v0001_baseline.csv",
+      "sha256_checksum": "52477fd4117058d880aac49e92834a739a179aa404719598551a4d42564dbe99",
+      "row_count": 24,
+      "column_count": 6,
+      "operation_summary": "Immutable post-selection baseline version.",
+      "is_baseline": true
+    }
+  ],
+  "row_count": 24,
+  "column_count": 6,
+  "variable_profiles": [
+    {
+      "name": "Year",
+      "pandas_dtype": "int64",
+      "semantic_role": "temporal",
+      "total_rows": 24,
+      "non_null_count": 24,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 24,
+      "sample_values": [
+        2002,
+        2003,
+        2004,
+        2005,
+        2006
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "2002",
+      "latest_timestamp": "2025",
+      "selected": true,
+      "exploration_notes": [
+        "Temporal coverage spans 2002 to 2025."
+      ]
+    },
+    {
+      "name": "Region",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 24,
+      "non_null_count": 24,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 2,
+      "sample_values": [
+        "North",
+        "South",
+        "North",
+        "South",
+        "North"
+      ],
+      "top_categories": [
+        {
+          "value": "North",
+          "count": 12,
+          "percentage": 50.0
+        },
+        {
+          "value": "South",
+          "count": 12,
+          "percentage": 50.0
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Intervention",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 24,
+      "non_null_count": 24,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 2,
+      "sample_values": [
+        "Control",
+        "Treated",
+        "Control",
+        "Treated",
+        "Control"
+      ],
+      "top_categories": [
+        {
+          "value": "Control",
+          "count": 12,
+          "percentage": 50.0
+        },
+        {
+          "value": "Treated",
+          "count": 12,
+          "percentage": 50.0
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Mortality_Rate",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 24,
+      "non_null_count": 24,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 24,
+      "sample_values": [
+        81.938,
+        81.35,
+        77.95,
+        76.705,
+        76.452
+      ],
+      "top_categories": [],
+      "mean": 65.1698,
+      "std": 10.2642,
+      "min_val": 47.829,
+      "q25": 57.9733,
+      "median": 64.3385,
+      "q75": 72.581,
+      "max_val": 81.938,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Clinic_Density",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 24,
+      "non_null_count": 24,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 24,
+      "sample_values": [
+        1.037,
+        1.014,
+        1.368,
+        1.53,
+        1.322
+      ],
+      "top_categories": [],
+      "mean": 2.5976,
+      "std": 1.0045,
+      "min_val": 1.014,
+      "q25": 1.7723,
+      "median": 2.6505,
+      "q75": 3.355,
+      "max_val": 4.208,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Staff_Ratio",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 24,
+      "non_null_count": 24,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 24,
+      "sample_values": [
+        0.457,
+        0.521,
+        0.666,
+        0.706,
+        0.767
+      ],
+      "top_categories": [],
+      "mean": 1.1678,
+      "std": 0.4087,
+      "min_val": 0.457,
+      "q25": 0.8478,
+      "median": 1.159,
+      "q75": 1.488,
+      "max_val": 1.831,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Year",
+      "Region",
+      "Intervention",
+      "Mortality_Rate",
+      "Clinic_Density",
+      "Staff_Ratio"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'multi_domain_panel.csv'.",
+      "timestamp_utc": "2026-11-23T09:46:53.205529+00:00"
+    }
+  ]
+}

@@ -1,0 +1,559 @@
+{
+  "session_id": "sess_20261128T170708Z_41c7fa95",
+  "created_at_utc": "2026-11-28T17:07:08.166616+00:00",
+  "updated_at_utc": "2026-11-28T17:11:52.587253+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "Census Data",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261128T170708Z_41c7fa95_Census_Data",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://Census_Data.xlsx",
+      "original_filename": "Census_Data.xlsx",
+      "original_format": "excel",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261128T170708Z_41c7fa95_Census_Data.xlsx",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261128T170708Z_41c7fa95_base.csv",
+      "retrieved_at_utc": "2026-11-28T17:07:08.166616+00:00",
+      "file_size_bytes": 30166,
+      "sha256_checksum": "3ef71892ac56618aa3bd82a4e352e7802fb80225900c597b6695b3e683f11b00",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 500,
+      "column_count": 11,
+      "columns": [
+        "census_year",
+        "state_fips_code",
+        "total_personal_income",
+        "age",
+        "sex",
+        "race_general",
+        "marital_status",
+        "total_family_income",
+        "Unnamed: 8",
+        "Unnamed: 9",
+        "Unnamed: 10"
+      ],
+      "column_dtypes": {
+        "census_year": "int64",
+        "state_fips_code": "str",
+        "total_personal_income": "float64",
+        "age": "int64",
+        "sex": "str",
+        "race_general": "str",
+        "marital_status": "str",
+        "total_family_income": "float64",
+        "Unnamed: 8": "float64",
+        "Unnamed: 9": "str",
+        "Unnamed: 10": "float64"
+      },
+      "missing_cell_count": 1617,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_excel",
+          "details": "Parsed sheet '0' from 'Census_Data.xlsx'.",
+          "timestamp_utc": "2026-11-28T17:07:08.166616+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261128T170708Z_41c7fa95_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261128T170708Z_41c7fa95_working.csv",
+  "current_version_id": "sess_20261128T170708Z_41c7fa95_v0003",
+  "baseline_version_id": "sess_20261128T170708Z_41c7fa95_v0001_baseline",
+  "version_history": [
+    {
+      "version_id": "sess_20261128T170708Z_41c7fa95_v0001_baseline",
+      "parent_version_id": null,
+      "created_at_utc": "2026-11-28T17:08:28.638787+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261128T170708Z_41c7fa95_v0001_baseline.csv",
+      "sha256_checksum": "0d6e7f5fcbd1c9535e152a0d48d76c62ee281da07afa441826956db2d864e7e0",
+      "row_count": 500,
+      "column_count": 6,
+      "operation_summary": "Immutable post-selection baseline version.",
+      "is_baseline": true
+    },
+    {
+      "version_id": "sess_20261128T170708Z_41c7fa95_v0002",
+      "parent_version_id": "sess_20261128T170708Z_41c7fa95_v0001_baseline",
+      "created_at_utc": "2026-11-28T17:11:46.397306+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261128T170708Z_41c7fa95_v0002.csv",
+      "sha256_checksum": "0d6e7f5fcbd1c9535e152a0d48d76c62ee281da07afa441826956db2d864e7e0",
+      "row_count": 500,
+      "column_count": 6,
+      "operation_summary": "[census_year] Trimmed whitespace (0 cell(s) converted).; [age] Capped 0 outlier value(s) to bounds [-34.0000, 102.0000].",
+      "is_baseline": false
+    },
+    {
+      "version_id": "sess_20261128T170708Z_41c7fa95_v0003",
+      "parent_version_id": "sess_20261128T170708Z_41c7fa95_v0002",
+      "created_at_utc": "2026-11-28T17:11:52.548926+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261128T170708Z_41c7fa95_v0003.csv",
+      "sha256_checksum": "3c56a90cb0507622e78102d3a391375d5b28110e7e0486a5174e8632f9b04f2a",
+      "row_count": 487,
+      "column_count": 6,
+      "operation_summary": "Deduplicated rows (subset=all, keep='first'): removed 13 duplicate(s).",
+      "is_baseline": false
+    }
+  ],
+  "row_count": 487,
+  "column_count": 6,
+  "variable_profiles": [
+    {
+      "name": "census_year",
+      "pandas_dtype": "int64",
+      "semantic_role": "temporal",
+      "total_rows": 487,
+      "non_null_count": 487,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 1,
+      "sample_values": [
+        2000,
+        2000,
+        2000,
+        2000,
+        2000
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "2000",
+      "latest_timestamp": "2000",
+      "selected": true,
+      "exploration_notes": [
+        "Zero variance: column contains a single constant value.",
+        "Temporal coverage spans 2000 to 2000."
+      ]
+    },
+    {
+      "name": "state_fips_code",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 487,
+      "non_null_count": 487,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 47,
+      "sample_values": [
+        "Texas",
+        "Florida",
+        "Florida",
+        "New York",
+        "New York"
+      ],
+      "top_categories": [
+        {
+          "value": "California",
+          "count": 57,
+          "percentage": 11.7
+        },
+        {
+          "value": "New York",
+          "count": 41,
+          "percentage": 8.42
+        },
+        {
+          "value": "Texas",
+          "count": 37,
+          "percentage": 7.6
+        },
+        {
+          "value": "Florida",
+          "count": 36,
+          "percentage": 7.39
+        },
+        {
+          "value": "Pennsylvania",
+          "count": 24,
+          "percentage": 4.93
+        },
+        {
+          "value": "Ohio",
+          "count": 23,
+          "percentage": 4.72
+        },
+        {
+          "value": "Illinois",
+          "count": 21,
+          "percentage": 4.31
+        },
+        {
+          "value": "Georgia",
+          "count": 18,
+          "percentage": 3.7
+        },
+        {
+          "value": "Indiana",
+          "count": 17,
+          "percentage": 3.49
+        },
+        {
+          "value": "New Jersey",
+          "count": 15,
+          "percentage": 3.08
+        },
+        {
+          "value": "Michigan",
+          "count": 14,
+          "percentage": 2.87
+        },
+        {
+          "value": "Louisiana",
+          "count": 12,
+          "percentage": 2.46
+        },
+        {
+          "value": "Massachusetts",
+          "count": 11,
+          "percentage": 2.26
+        },
+        {
+          "value": "Washington",
+          "count": 11,
+          "percentage": 2.26
+        },
+        {
+          "value": "Minnesota",
+          "count": 10,
+          "percentage": 2.05
+        },
+        {
+          "value": "Missouri",
+          "count": 10,
+          "percentage": 2.05
+        },
+        {
+          "value": "Maryland",
+          "count": 10,
+          "percentage": 2.05
+        },
+        {
+          "value": "South Carolina",
+          "count": 10,
+          "percentage": 2.05
+        },
+        {
+          "value": "Wisconsin",
+          "count": 10,
+          "percentage": 2.05
+        },
+        {
+          "value": "North Carolina",
+          "count": 8,
+          "percentage": 1.64
+        },
+        {
+          "value": "Arizona",
+          "count": 7,
+          "percentage": 1.44
+        },
+        {
+          "value": "Virginia",
+          "count": 7,
+          "percentage": 1.44
+        },
+        {
+          "value": "Tennessee",
+          "count": 7,
+          "percentage": 1.44
+        },
+        {
+          "value": "Oklahoma",
+          "count": 6,
+          "percentage": 1.23
+        },
+        {
+          "value": "Oregon",
+          "count": 6,
+          "percentage": 1.23
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "age",
+      "pandas_dtype": "int64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 487,
+      "non_null_count": 487,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 87,
+      "sample_values": [
+        54,
+        44,
+        58,
+        28,
+        37
+      ],
+      "top_categories": [],
+      "mean": 35.6448,
+      "std": 21.7109,
+      "min_val": 0.0,
+      "q25": 18.0,
+      "median": 35.0,
+      "q75": 51.0,
+      "max_val": 93.0,
+      "zero_count": 1,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "sex",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 487,
+      "non_null_count": 487,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 2,
+      "sample_values": [
+        "Male",
+        "Male",
+        "Female",
+        "Male",
+        "Male"
+      ],
+      "top_categories": [
+        {
+          "value": "Male",
+          "count": 257,
+          "percentage": 52.77
+        },
+        {
+          "value": "Female",
+          "count": 230,
+          "percentage": 47.23
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "race_general",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 487,
+      "non_null_count": 487,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 8,
+      "sample_values": [
+        "White",
+        "Two major races",
+        "White",
+        "White",
+        "Black"
+      ],
+      "top_categories": [
+        {
+          "value": "White",
+          "count": 351,
+          "percentage": 72.07
+        },
+        {
+          "value": "Black",
+          "count": 71,
+          "percentage": 14.58
+        },
+        {
+          "value": "Other",
+          "count": 25,
+          "percentage": 5.13
+        },
+        {
+          "value": "Two major races",
+          "count": 15,
+          "percentage": 3.08
+        },
+        {
+          "value": "Other Asian or Pacific Islander",
+          "count": 13,
+          "percentage": 2.67
+        },
+        {
+          "value": "Chinese",
+          "count": 8,
+          "percentage": 1.64
+        },
+        {
+          "value": "American Indian or Alaska Native",
+          "count": 3,
+          "percentage": 0.62
+        },
+        {
+          "value": "Japanese",
+          "count": 1,
+          "percentage": 0.21
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "marital_status",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 487,
+      "non_null_count": 487,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 6,
+      "sample_values": [
+        "Married/spouse present",
+        "Married/spouse present",
+        "Married/spouse present",
+        "Separated",
+        "Never married/single"
+      ],
+      "top_categories": [
+        {
+          "value": "Never married/single",
+          "count": 214,
+          "percentage": 43.94
+        },
+        {
+          "value": "Married/spouse present",
+          "count": 187,
+          "percentage": 38.4
+        },
+        {
+          "value": "Divorced",
+          "count": 38,
+          "percentage": 7.8
+        },
+        {
+          "value": "Widowed",
+          "count": 31,
+          "percentage": 6.37
+        },
+        {
+          "value": "Married/spouse absent",
+          "count": 14,
+          "percentage": 2.87
+        },
+        {
+          "value": "Separated",
+          "count": 3,
+          "percentage": 0.62
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "census_year",
+      "state_fips_code",
+      "age",
+      "sex",
+      "race_general",
+      "marital_status"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_excel",
+      "details": "Parsed sheet '0' from 'Census_Data.xlsx'.",
+      "timestamp_utc": "2026-11-28T17:07:08.166616+00:00"
+    },
+    {
+      "step": "user_variable_and_category_selection",
+      "details": "Selected 8 column(s): ['census_year', 'state_fips_code', 'total_personal_income', 'age', 'sex', 'race_general', 'marital_status', 'total_family_income'].",
+      "timestamp_utc": "2026-11-28T17:08:06.170732+00:00"
+    },
+    {
+      "step": "user_variable_and_category_selection",
+      "details": "Selected 6 column(s): ['census_year', 'state_fips_code', 'age', 'sex', 'race_general', 'marital_status'].",
+      "timestamp_utc": "2026-11-28T17:08:16.005653+00:00"
+    },
+    {
+      "step": "user_approved_data_preparation",
+      "details": "[sess_20261128T170708Z_41c7fa95_v0001_baseline -> sess_20261128T170708Z_41c7fa95_v0002] [census_year] Trimmed whitespace (0 cell(s) converted).; [age] Capped 0 outlier value(s) to bounds [-34.0000, 102.0000].",
+      "timestamp_utc": "2026-11-28T17:11:46.397306+00:00"
+    },
+    {
+      "step": "user_approved_data_preparation",
+      "details": "[sess_20261128T170708Z_41c7fa95_v0002 -> sess_20261128T170708Z_41c7fa95_v0003] Deduplicated rows (subset=all, keep='first'): removed 13 duplicate(s).",
+      "timestamp_utc": "2026-11-28T17:11:52.548926+00:00"
+    }
+  ]
+}

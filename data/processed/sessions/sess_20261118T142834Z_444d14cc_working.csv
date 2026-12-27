@@ -1,0 +1,8 @@
+Year,Region,Mortality_Rate,Clinic_Visits
+2019,North,68.2,120
+2020,North,65.4,135
+2021,South,52.1,210
+2022,South,49.8,225
+2023,East,58.0,180
+2024,East,,195
+2024,West,210.5,160

@@ -1,0 +1,191 @@
+{
+  "session_id": "sess_20261128T183118Z_229afeb8",
+  "created_at_utc": "2026-11-28T18:31:18.626787+00:00",
+  "updated_at_utc": "2026-11-28T18:31:20.367116+00:00",
+  "source_mode": "warehouse_single",
+  "dataset_title": "Youth unemployment rate, aged 15-24, total (% of total youth labor force) — United States",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261128T183118Z_09a91987_worldbank_JI.UEM.1524.ZS_USA",
+      "provider_key": "world_bank_api",
+      "warehouse_name": "World Bank Open Data (Live Cross-Sector API)",
+      "publisher": "World Bank Group",
+      "source_classification": "official_api",
+      "license_info": "CC BY 4.0 (World Bank Open Data API)",
+      "license_verification": "explicit_api_license",
+      "source_url": "https://api.worldbank.org/v2/country/USA/indicator/JI.UEM.1524.ZS?format=json&per_page=1000",
+      "original_filename": "worldbank_JI.UEM.1524.ZS_USA.json",
+      "original_format": "json",
+      "raw_bytes_path": "data\\raw\\warehouses\\original_bytes\\20261128T183118Z_09a91987_worldbank_JI.UEM.1524.ZS_USA.json",
+      "processed_table_path": "data\\processed\\warehouses\\20261128T183118Z_09a91987_worldbank_JI.UEM.1524.ZS_USA_parsed.csv",
+      "retrieved_at_utc": "20261128T183118Z",
+      "file_size_bytes": 13538,
+      "sha256_checksum": "6f516818d8e6ea33e3d721ac5ef4a39f4372ad813aeff89df2f73594317c00eb",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "tls_official_api_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [
+        "Verified 14 rows across 3 unique columns (2 numeric).",
+        "Overall cell missingness: 0.00%."
+      ],
+      "row_count": 14,
+      "column_count": 3,
+      "columns": [
+        "Year",
+        "Region",
+        "Youth_unemployment_rate_aged_15_24_total_of_total_youth_labor_force"
+      ],
+      "column_dtypes": {
+        "Year": "int64",
+        "Region": "str",
+        "Youth_unemployment_rate_aged_15_24_total_of_total_youth_labor_force": "float64"
+      },
+      "missing_cell_count": 0,
+      "temporal_gap_count": 0,
+      "data_coverage": "Verified 14 non-null annual observations (1970–2018) for United States.",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "normalize_world_bank_json",
+          "details": "Extracted 14 non-null annual observations; mapped indicator to 'Youth_unemployment_rate_aged_15_24_total_of_total_youth_labor_force'.",
+          "timestamp_utc": "2026-11-28T18:31:20.077011+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\warehouses\\20261128T183118Z_09a91987_worldbank_JI.UEM.1524.ZS_USA_parsed.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261128T183118Z_229afeb8_working.csv",
+  "current_version_id": null,
+  "baseline_version_id": null,
+  "version_history": [],
+  "row_count": 14,
+  "column_count": 3,
+  "variable_profiles": [
+    {
+      "name": "Year",
+      "pandas_dtype": "int64",
+      "semantic_role": "temporal",
+      "total_rows": 14,
+      "non_null_count": 14,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 14,
+      "sample_values": [
+        1970,
+        1980,
+        1990,
+        2000,
+        2005
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "1970",
+      "latest_timestamp": "2018",
+      "selected": true,
+      "exploration_notes": [
+        "Temporal coverage spans 1970 to 2018."
+      ]
+    },
+    {
+      "name": "Region",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 14,
+      "non_null_count": 14,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 1,
+      "sample_values": [
+        "United States",
+        "United States",
+        "United States",
+        "United States",
+        "United States"
+      ],
+      "top_categories": [
+        {
+          "value": "United States",
+          "count": 14,
+          "percentage": 100.0
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": [
+        "Zero variance: column contains a single constant value."
+      ]
+    },
+    {
+      "name": "Youth_unemployment_rate_aged_15_24_total_of_total_youth_labor_force",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 14,
+      "non_null_count": 14,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 14,
+      "sample_values": [
+        0.0836862325668335,
+        0.116737142205238,
+        0.124032787978649,
+        0.119213029742241,
+        0.153950735926628
+      ],
+      "top_categories": [],
+      "mean": 0.1358,
+      "std": 0.037,
+      "min_val": 0.0837,
+      "q25": 0.1165,
+      "median": 0.1228,
+      "q75": 0.1627,
+      "max_val": 0.2071,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Year",
+      "Region",
+      "Youth_unemployment_rate_aged_15_24_total_of_total_youth_labor_force"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "normalize_world_bank_json",
+      "details": "Extracted 14 non-null annual observations; mapped indicator to 'Youth_unemployment_rate_aged_15_24_total_of_total_youth_labor_force'.",
+      "timestamp_utc": "2026-11-28T18:31:20.077011+00:00"
+    }
+  ]
+}

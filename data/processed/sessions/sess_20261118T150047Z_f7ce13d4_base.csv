@@ -1,0 +1,9 @@
+Year,Region,Program,Recovery_Rate,Cost_Per_Patient
+2020,North,A,62.0,120.0
+2020,South,B,74.0,145.0
+2021,North,A,65.5,125.0
+2021,South,B,78.0,150.0
+2022,North,B,70.0,138.0
+2022,South,A,81.5,158.0
+2023,North,A,73.0,132.0
+2023,South,B,85.0,165.0

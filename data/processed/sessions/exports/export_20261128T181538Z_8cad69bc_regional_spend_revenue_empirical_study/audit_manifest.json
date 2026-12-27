@@ -1,0 +1,425 @@
+{
+  "manifest_version": "B5.0.0",
+  "export_id": "export_20261128T181538Z_8cad69bc_regional_spend_revenue_empirical_study",
+  "generated_at_utc": "2026-11-28T18:15:38.685731+00:00",
+  "report_metadata": {
+    "report_title": "Regional Spend & Revenue Empirical Study",
+    "author_name": "Dorathy Dominic",
+    "research_question": "Does marketing spend correlate with regional revenue?",
+    "executive_notes": "Includes <script>alert('xss')</script> sanitization check."
+  },
+  "provenance": {
+    "session_id": "sess_20261128T181534Z_7e7db014",
+    "dataset_title": "b5_e2e",
+    "source_mode": "local_upload",
+    "active_version_id": "sess_20261128T181534Z_7e7db014_v0002",
+    "active_table_path": "data\\processed\\sessions\\sess_20261128T181534Z_7e7db014_v0002.csv",
+    "active_table_sha256": "86397fe817706bcb4e0aa727fc79647168ba9f2c845b9068ef0ee0075a8d4d27",
+    "sha256_verified": true,
+    "lineage_versions_verified": 2,
+    "row_count": 8,
+    "column_count": 3,
+    "selected_variables": [
+      "Region",
+      "Spend",
+      "Revenue"
+    ],
+    "includes_b3_descriptive": true,
+    "includes_b4_inferential": true,
+    "b3_executed_at_utc": "2026-11-26T20:00:00+00:00",
+    "b4_executed_at_utc": "2026-11-28T18:15:34.718134+00:00",
+    "exporter_version": "B5.0.0"
+  },
+  "source_context": {
+    "selected_variables": [
+      "Region",
+      "Spend",
+      "Revenue"
+    ],
+    "filters_applied": null,
+    "source_provenance": null
+  },
+  "warnings": [],
+  "variable_profiles": [
+    {
+      "name": "Region",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 8,
+      "non_null_count": 8,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 2,
+      "sample_values": [
+        "North",
+        "North",
+        "North",
+        "North",
+        "South"
+      ],
+      "top_categories": [
+        {
+          "value": "North",
+          "count": 4,
+          "percentage": 50.0
+        },
+        {
+          "value": "South",
+          "count": 4,
+          "percentage": 50.0
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Spend",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 8,
+      "non_null_count": 8,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 8,
+      "sample_values": [
+        10.0,
+        12.0,
+        14.0,
+        16.0,
+        20.0
+      ],
+      "top_categories": [],
+      "mean": 18.0,
+      "std": 5.8554,
+      "min_val": 10.0,
+      "q25": 13.5,
+      "median": 18.0,
+      "q75": 22.5,
+      "max_val": 26.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Revenue",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 8,
+      "non_null_count": 8,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 8,
+      "sample_values": [
+        100.0,
+        167.85714285714286,
+        130.0,
+        145.0,
+        175.0
+      ],
+      "top_categories": [],
+      "mean": 167.8571,
+      "std": 41.6497,
+      "min_val": 100.0,
+      "q25": 141.25,
+      "median": 171.4286,
+      "q75": 195.0,
+      "max_val": 225.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "version_lineage": [
+    {
+      "version_id": "sess_20261128T181534Z_7e7db014_v0001_baseline",
+      "parent_version_id": null,
+      "created_at_utc": "2026-11-28T18:15:34.599266+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261128T181534Z_7e7db014_v0001_baseline.csv",
+      "sha256_checksum": "be180acc0215c098475b1bc4c61ec5dfc5f193cb6b2e1766429263a5053a3f78",
+      "row_count": 8,
+      "column_count": 3,
+      "operation_summary": "Immutable post-selection baseline version.",
+      "is_baseline": true
+    },
+    {
+      "version_id": "sess_20261128T181534Z_7e7db014_v0002",
+      "parent_version_id": "sess_20261128T181534Z_7e7db014_v0001_baseline",
+      "created_at_utc": "2026-11-28T18:15:34.629508+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261128T181534Z_7e7db014_v0002.csv",
+      "sha256_checksum": "86397fe817706bcb4e0aa727fc79647168ba9f2c845b9068ef0ee0075a8d4d27",
+      "row_count": 8,
+      "column_count": 3,
+      "operation_summary": "[Revenue] Imputed 1 cell(s) with mean=167.8571.",
+      "is_baseline": false
+    }
+  ],
+  "descriptive_analysis": {
+    "session_id": "sess_20261128T181534Z_7e7db014",
+    "generated_at_utc": "2026-11-26T20:00:00+00:00",
+    "provenance": {
+      "session_id": "sess_20261128T181534Z_7e7db014",
+      "dataset_version_id": "sess_20261128T181534Z_7e7db014_v0002",
+      "dataset_table_path": "data\\processed\\sessions\\sess_20261128T181534Z_7e7db014_v0002.csv",
+      "dataset_sha256": "86397fe817706bcb4e0aa727fc79647168ba9f2c845b9068ef0ee0075a8d4d27",
+      "sha256_verified": true,
+      "row_count_loaded": 8
+    },
+    "numeric_summaries": [
+      {
+        "variable": "Revenue",
+        "count": 8,
+        "mean": 150.0,
+        "std": 45.2,
+        "median": 148.0
+      }
+    ],
+    "categorical_summaries": [
+      {
+        "variable": "Region",
+        "frequencies": [
+          {
+            "Category": "North",
+            "Count": 4,
+            "Pct": 50.0
+          },
+          {
+            "Category": "South",
+            "Count": 4,
+            "Pct": 50.0
+          }
+        ]
+      }
+    ],
+    "charts": [
+      {
+        "chart_id": "b3_rev_dist",
+        "chart_type": "bar_frequency",
+        "title": "Revenue by Observation",
+        "subtitle": "Descriptive baseline distribution",
+        "variables_used": [
+          "Region",
+          "Revenue"
+        ],
+        "downsampled": false,
+        "original_point_count": 8,
+        "plotted_point_count": 8,
+        "data": [
+          {
+            "type": "bar",
+            "x": [
+              "North",
+              "South"
+            ],
+            "y": [
+              140.0,
+              160.0
+            ]
+          }
+        ],
+        "layout": {
+          "title": "Revenue Overview"
+        }
+      }
+    ],
+    "warnings": []
+  },
+  "inferential_analysis": {
+    "session_id": "sess_20261128T181534Z_7e7db014",
+    "provenance": {
+      "session_id": "sess_20261128T181534Z_7e7db014",
+      "dataset_title": "b5_e2e",
+      "source_mode": "local_upload",
+      "dataset_version_id": "sess_20261128T181534Z_7e7db014_v0002",
+      "dataset_table_path": "data\\processed\\sessions\\sess_20261128T181534Z_7e7db014_v0002.csv",
+      "dataset_sha256": "86397fe817706bcb4e0aa727fc79647168ba9f2c845b9068ef0ee0075a8d4d27",
+      "sha256_verified": true,
+      "row_count_loaded": 8,
+      "engine_version": "B4.1.0-hardened"
+    },
+    "executed_at_utc": "2026-11-28T18:15:34.718134+00:00",
+    "alpha": 0.05,
+    "results": [
+      {
+        "method_id": "correlation_analysis",
+        "title": "Bivariate Correlation Analysis (Pearson r & Spearman rho)",
+        "parameters_used": {
+          "variables": [
+            "Spend",
+            "Revenue"
+          ]
+        },
+        "sample_size_used": 8,
+        "alpha": 0.05,
+        "headline_finding": "Strongest linear correlation: Spend vs Revenue (r=+0.910, p=0.0017).",
+        "summary_metrics": {
+          "pairs_evaluated": 1,
+          "pairs_defined": 1,
+          "coerced_non_numeric_by_col": {}
+        },
+        "result_table": [
+          {
+            "Variable_1": "Spend",
+            "Variable_2": "Revenue",
+            "n": 8,
+            "Pearson_r": 0.9096,
+            "Pearson_p": 0.0017,
+            "Spearman_rho": 0.9286,
+            "Spearman_p": 0.0009,
+            "Significant_at_alpha": true
+          }
+        ],
+        "assumption_warnings": [],
+        "interpretation": "Evaluated 1 variable pair(s) (1 defined). Comparing Pearson r and Spearman rho verifies whether associations are linear or monotonic.",
+        "chart": {
+          "chart_id": "inferential_corr_heatmap",
+          "chart_type": "heatmap",
+          "title": "Pairwise Pearson Correlation Heatmap",
+          "subtitle": "Variables analyzed: Spend, Revenue",
+          "variables_used": [
+            "Spend",
+            "Revenue"
+          ],
+          "downsampled": false,
+          "original_point_count": 4,
+          "plotted_point_count": 4,
+          "data": [
+            {
+              "type": "heatmap",
+              "z": [
+                [
+                  1.0,
+                  0.9096
+                ],
+                [
+                  0.9096,
+                  1.0
+                ]
+              ],
+              "x": [
+                "Spend",
+                "Revenue"
+              ],
+              "y": [
+                "Spend",
+                "Revenue"
+              ],
+              "zmin": -1.0,
+              "zmax": 1.0,
+              "colorscale": "RdBu",
+              "reversescale": true
+            }
+          ],
+          "layout": {
+            "yaxis": {
+              "autorange": "reversed"
+            },
+            "template": "plotly_white"
+          }
+        }
+      },
+      {
+        "method_id": "group_comparison_parametric",
+        "title": "Parametric Group Comparison (Welch's Two-Sample t-Test)",
+        "parameters_used": {
+          "group_variable": "Region",
+          "outcome_variable": "Revenue"
+        },
+        "sample_size_used": 8,
+        "alpha": 0.05,
+        "headline_finding": "Welch's Two-Sample t-Test shows statistically significant difference in Revenue across Region (stat=-3.576, p=0.0130).",
+        "summary_metrics": {
+          "test_used": "Welch's Two-Sample t-Test",
+          "test_statistic": -3.5762,
+          "p_value": 0.013,
+          "levene_p_value": 0.7302,
+          "unequal_variance_detected": false,
+          "excluded_singleton_groups": [],
+          "dropped_missing_or_invalid_rows": 0,
+          "cohens_d": -2.5288
+        },
+        "result_table": [
+          {
+            "Group": "North",
+            "n": 4,
+            "Mean": 135.7143,
+            "SD": 28.4462,
+            "SE": 14.2231
+          },
+          {
+            "Group": "South",
+            "n": 4,
+            "Mean": 200.0,
+            "SD": 21.9848,
+            "SE": 10.9924
+          }
+        ],
+        "assumption_warnings": [],
+        "interpretation": "Compared 2 groups of 'Region' on 'Revenue' using Welch's Two-Sample t-Test (p=0.0130).",
+        "chart": {
+          "chart_id": "parametric_group_Revenue_by_Region",
+          "chart_type": "bar_frequency",
+          "title": "Group Means: Revenue by Region",
+          "subtitle": "Welch's Two-Sample t-Test: stat = -3.576, p = 0.0130",
+          "variables_used": [
+            "Region",
+            "Revenue"
+          ],
+          "downsampled": false,
+          "original_point_count": 2,
+          "plotted_point_count": 2,
+          "data": [
+            {
+              "type": "bar",
+              "x": [
+                "North",
+                "South"
+              ],
+              "y": [
+                135.7143,
+                200.0
+              ],
+              "error_y": {
+                "type": "data",
+                "array": [
+                  14.2231,
+                  10.9924
+                ],
+                "visible": true
+              },
+              "name": "Mean Revenue"
+            }
+          ],
+          "layout": {
+            "xaxis": {
+              "title": "Region"
+            },
+            "yaxis": {
+              "title": "Mean Revenue (\u00b11 SE)"
+            },
+            "template": "plotly_white"
+          }
+        }
+      }
+    ]
+  }
+}

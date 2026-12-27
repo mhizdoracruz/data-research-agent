@@ -1,0 +1,157 @@
+{
+  "session_id": "sess_20261128T181101Z_cfd8018f",
+  "created_at_utc": "2026-11-28T18:11:01.915758+00:00",
+  "updated_at_utc": "2026-11-28T18:11:02.003333+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "b4_ts_valid_adf",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261128T181101Z_cfd8018f_b4_ts_valid_adf",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://b4_ts_valid_adf.csv",
+      "original_filename": "b4_ts_valid_adf.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261128T181101Z_cfd8018f_b4_ts_valid_adf.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261128T181101Z_cfd8018f_base.csv",
+      "retrieved_at_utc": "2026-11-28T18:11:01.915758+00:00",
+      "file_size_bytes": 639,
+      "sha256_checksum": "96b756f9498cea03fa2bdc2e71b78b92320fa83c33cd02c8e157028f16ebd567",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 30,
+      "column_count": 2,
+      "columns": [
+        "Date",
+        "Index_Val"
+      ],
+      "column_dtypes": {
+        "Date": "str",
+        "Index_Val": "float64"
+      },
+      "missing_cell_count": 0,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'b4_ts_valid_adf.csv'.",
+          "timestamp_utc": "2026-11-28T18:11:01.915758+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261128T181101Z_cfd8018f_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261128T181101Z_cfd8018f_working.csv",
+  "current_version_id": "sess_20261128T181101Z_cfd8018f_v0001_baseline",
+  "baseline_version_id": "sess_20261128T181101Z_cfd8018f_v0001_baseline",
+  "version_history": [
+    {
+      "version_id": "sess_20261128T181101Z_cfd8018f_v0001_baseline",
+      "parent_version_id": null,
+      "created_at_utc": "2026-11-28T18:11:01.984030+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261128T181101Z_cfd8018f_v0001_baseline.csv",
+      "sha256_checksum": "96b756f9498cea03fa2bdc2e71b78b92320fa83c33cd02c8e157028f16ebd567",
+      "row_count": 30,
+      "column_count": 2,
+      "operation_summary": "Immutable post-selection baseline version.",
+      "is_baseline": true
+    }
+  ],
+  "row_count": 30,
+  "column_count": 2,
+  "variable_profiles": [
+    {
+      "name": "Date",
+      "pandas_dtype": "str",
+      "semantic_role": "temporal",
+      "total_rows": 30,
+      "non_null_count": 30,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 30,
+      "sample_values": [
+        "2020-01-31",
+        "2020-02-29",
+        "2020-03-31",
+        "2020-04-30",
+        "2020-05-31"
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "2020-01-31",
+      "latest_timestamp": "2022-06-30",
+      "selected": true,
+      "exploration_notes": [
+        "Temporal coverage spans 2020-01-31 to 2022-06-30."
+      ]
+    },
+    {
+      "name": "Index_Val",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 30,
+      "non_null_count": 30,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 30,
+      "sample_values": [
+        99.3131,
+        99.3717,
+        101.4172,
+        102.15,
+        103.7543
+      ],
+      "top_categories": [],
+      "mean": 109.9579,
+      "std": 6.671,
+      "min_val": 99.3131,
+      "q25": 105.4724,
+      "median": 109.0095,
+      "q75": 113.6898,
+      "max_val": 123.0005,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Date",
+      "Index_Val"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'b4_ts_valid_adf.csv'.",
+      "timestamp_utc": "2026-11-28T18:11:01.915758+00:00"
+    }
+  ]
+}

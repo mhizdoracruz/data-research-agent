@@ -1,0 +1,675 @@
+{
+  "manifest_version": "1.2.0",
+  "export_id": "export_20261130T133220Z_dc4b69a2_cross-format_fidelity_audit",
+  "generated_at_utc": "2026-11-30T13:32:20.274073+00:00",
+  "report_metadata": {
+    "report_title": "Cross-Format Fidelity Audit",
+    "author_name": "Empirical Quality Gate",
+    "research_question": "",
+    "executive_notes": ""
+  },
+  "provenance": {
+    "session_id": "sess_20261130T133220Z_c44dc0ec",
+    "dataset_title": "fidelity_study",
+    "source_mode": "local_upload",
+    "active_version_id": "sess_20261130T133220Z_c44dc0ec_v0002",
+    "active_table_path": "data\\processed\\sessions\\sess_20261130T133220Z_c44dc0ec_v0002.csv",
+    "active_table_sha256": "4a653fd4516fb9f6783ffdfc968d9b3108faacbe6a84a5d3f8474760c05a0fc4",
+    "sha256_verified": true,
+    "lineage_versions_verified": 2,
+    "row_count": 6,
+    "column_count": 3,
+    "selected_variables": [
+      "Sector",
+      "RD_Spend",
+      "Revenue"
+    ],
+    "includes_b3_descriptive": true,
+    "includes_b4_inferential": true,
+    "b3_executed_at_utc": "2026-11-30T13:32:20.229373+00:00",
+    "b4_executed_at_utc": "2026-11-30T13:32:20.259925+00:00",
+    "exporter_version": "B5.0.0"
+  },
+  "execution_recipe": {
+    "recipe_schema_version": "1.2.0",
+    "runtime_environment": {
+      "python": "3.14.0",
+      "pandas": "3.1.1",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "statsmodels": "0.15.0",
+      "python-docx": "1.2.0",
+      "pydantic": "2.14.3",
+      "fastapi": "0.163.2"
+    },
+    "source_origin": {
+      "source_mode": "local_upload",
+      "dataset_title": "fidelity_study",
+      "warehouse_artifacts": []
+    },
+    "selection_spec": {
+      "selected_columns": [
+        "Sector",
+        "RD_Spend",
+        "Revenue"
+      ],
+      "category_filters": {},
+      "min_year": null,
+      "max_year": null
+    },
+    "transformation_steps": [
+      {
+        "step_order": 1,
+        "version_id": "sess_20261130T133220Z_c44dc0ec_v0001_baseline",
+        "parent_version_id": null,
+        "is_baseline": true,
+        "operation_summary": "Immutable post-selection baseline version.",
+        "row_count": 6,
+        "column_count": 3,
+        "sha256_checksum": "4a653fd4516fb9f6783ffdfc968d9b3108faacbe6a84a5d3f8474760c05a0fc4"
+      },
+      {
+        "step_order": 2,
+        "version_id": "sess_20261130T133220Z_c44dc0ec_v0002",
+        "parent_version_id": "sess_20261130T133220Z_c44dc0ec_v0001_baseline",
+        "is_baseline": false,
+        "operation_summary": "No-op preparation snapshot.",
+        "row_count": 6,
+        "column_count": 3,
+        "sha256_checksum": "4a653fd4516fb9f6783ffdfc968d9b3108faacbe6a84a5d3f8474760c05a0fc4"
+      }
+    ],
+    "target_active_version": {
+      "version_id": "sess_20261130T133220Z_c44dc0ec_v0002",
+      "sha256_checksum": "4a653fd4516fb9f6783ffdfc968d9b3108faacbe6a84a5d3f8474760c05a0fc4",
+      "row_count": 6,
+      "column_count": 3
+    },
+    "descriptive_recipe": {
+      "numeric_variables": [
+        "RD_Spend",
+        "Revenue"
+      ],
+      "categorical_variables": [],
+      "included_correlations": false
+    },
+    "inferential_recipe": {
+      "alpha": 0.05,
+      "methods": [
+        {
+          "method_id": "ols_multiple_regression",
+          "parameters": {
+            "dependent_variable": "Revenue",
+            "independent_variables": [
+              "RD_Spend"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "source_context": {
+    "selected_variables": [
+      "Sector",
+      "RD_Spend",
+      "Revenue"
+    ],
+    "filters_applied": null,
+    "source_provenance": null
+  },
+  "warnings": [
+    "Scope alignment note: 1 active selected variable(s) (Sector) were not included in the attached descriptive run."
+  ],
+  "variable_profiles": [
+    {
+      "name": "Sector",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 6,
+      "non_null_count": 6,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 2,
+      "sample_values": [
+        "Tech",
+        "Tech",
+        "Tech",
+        "Energy",
+        "Energy"
+      ],
+      "top_categories": [
+        {
+          "value": "Tech",
+          "count": 3,
+          "percentage": 50.0
+        },
+        {
+          "value": "Energy",
+          "count": 3,
+          "percentage": 50.0
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "RD_Spend",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 6,
+      "non_null_count": 6,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 6,
+      "sample_values": [
+        10.0,
+        20.0,
+        30.0,
+        15.0,
+        25.0
+      ],
+      "top_categories": [],
+      "mean": 22.5,
+      "std": 9.3541,
+      "min_val": 10.0,
+      "q25": 16.25,
+      "median": 22.5,
+      "q75": 28.75,
+      "max_val": 35.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Revenue",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 6,
+      "non_null_count": 6,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 6,
+      "sample_values": [
+        105.0,
+        202.0,
+        298.0,
+        148.0,
+        252.0
+      ],
+      "top_categories": [],
+      "mean": 225.6667,
+      "std": 91.9667,
+      "min_val": 105.0,
+      "q25": 161.5,
+      "median": 227.0,
+      "q75": 286.5,
+      "max_val": 349.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "version_lineage": [
+    {
+      "version_id": "sess_20261130T133220Z_c44dc0ec_v0001_baseline",
+      "parent_version_id": null,
+      "created_at_utc": "2026-11-30T13:32:20.137694+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261130T133220Z_c44dc0ec_v0001_baseline.csv",
+      "sha256_checksum": "4a653fd4516fb9f6783ffdfc968d9b3108faacbe6a84a5d3f8474760c05a0fc4",
+      "row_count": 6,
+      "column_count": 3,
+      "operation_summary": "Immutable post-selection baseline version.",
+      "is_baseline": true
+    },
+    {
+      "version_id": "sess_20261130T133220Z_c44dc0ec_v0002",
+      "parent_version_id": "sess_20261130T133220Z_c44dc0ec_v0001_baseline",
+      "created_at_utc": "2026-11-30T13:32:20.160013+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261130T133220Z_c44dc0ec_v0002.csv",
+      "sha256_checksum": "4a653fd4516fb9f6783ffdfc968d9b3108faacbe6a84a5d3f8474760c05a0fc4",
+      "row_count": 6,
+      "column_count": 3,
+      "operation_summary": "No-op preparation snapshot.",
+      "is_baseline": false
+    }
+  ],
+  "descriptive_analysis": {
+    "session_id": "sess_20261130T133220Z_c44dc0ec",
+    "generated_at_utc": "2026-11-30T13:32:20.229373+00:00",
+    "provenance": {
+      "session_id": "sess_20261130T133220Z_c44dc0ec",
+      "dataset_title": "fidelity_study",
+      "source_mode": "local_upload",
+      "dataset_version_id": "sess_20261130T133220Z_c44dc0ec_v0002",
+      "dataset_table_path": "data\\processed\\sessions\\sess_20261130T133220Z_c44dc0ec_v0002.csv",
+      "dataset_sha256": "4a653fd4516fb9f6783ffdfc968d9b3108faacbe6a84a5d3f8474760c05a0fc4",
+      "sha256_verified": true,
+      "row_count_analyzed": 6,
+      "column_count_analyzed": 3,
+      "engine_version": "B3.1.0-hardened"
+    },
+    "row_count": 6,
+    "analyzed_columns": [
+      "Sector",
+      "RD_Spend",
+      "Revenue"
+    ],
+    "numeric_summaries": [
+      {
+        "column": "RD_Spend",
+        "total_rows": 6,
+        "count": 6,
+        "missing": 0,
+        "non_numeric_coerced": 0,
+        "mean": 22.5,
+        "std": 9.3541,
+        "variance": 87.5,
+        "std_error": 3.8188,
+        "min_val": 10.0,
+        "q25": 16.25,
+        "median": 22.5,
+        "q75": 28.75,
+        "max_val": 35.0,
+        "iqr": 12.5,
+        "skewness": 0.0,
+        "kurtosis": -1.2,
+        "cv_pct": 41.57
+      },
+      {
+        "column": "Revenue",
+        "total_rows": 6,
+        "count": 6,
+        "missing": 0,
+        "non_numeric_coerced": 0,
+        "mean": 225.6667,
+        "std": 91.9667,
+        "variance": 8457.8667,
+        "std_error": 37.5452,
+        "min_val": 105.0,
+        "q25": 161.5,
+        "median": 227.0,
+        "q75": 286.5,
+        "max_val": 349.0,
+        "iqr": 125.0,
+        "skewness": 0.0131,
+        "kurtosis": -1.2796,
+        "cv_pct": 40.75
+      }
+    ],
+    "frequency_tables": [
+      {
+        "column": "Sector",
+        "total_rows": 6,
+        "total_valid": 6,
+        "missing": 0,
+        "unique_categories": 2,
+        "displayed_categories": 2,
+        "truncated_categories": 0,
+        "mode_value": "Tech",
+        "rows": [
+          {
+            "category": "Tech",
+            "count": 3,
+            "pct": 50.0,
+            "total_pct": 50.0,
+            "cumulative_pct": 50.0
+          },
+          {
+            "category": "Energy",
+            "count": 3,
+            "pct": 50.0,
+            "total_pct": 50.0,
+            "cumulative_pct": 100.0
+          }
+        ]
+      }
+    ],
+    "crosstab": null,
+    "pearson_correlation": {
+      "method": "pearson",
+      "variables": [
+        "RD_Spend",
+        "Revenue"
+      ],
+      "matrix": [
+        [
+          1.0,
+          0.9997
+        ],
+        [
+          0.9997,
+          1.0
+        ]
+      ],
+      "pairwise_n_matrix": [
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          6
+        ]
+      ]
+    },
+    "spearman_correlation": {
+      "method": "spearman",
+      "variables": [
+        "RD_Spend",
+        "Revenue"
+      ],
+      "matrix": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "pairwise_n_matrix": [
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          6
+        ]
+      ]
+    },
+    "charts": [
+      {
+        "chart_id": "chart_dist_RD_Spend",
+        "chart_type": "histogram",
+        "title": "Distribution of RD_Spend",
+        "subtitle": "n = 6 valid observations",
+        "variables_used": [
+          "RD_Spend"
+        ],
+        "downsampled": false,
+        "original_point_count": 6,
+        "plotted_point_count": 6,
+        "data": [
+          {
+            "type": "histogram",
+            "x": [
+              10.0,
+              20.0,
+              30.0,
+              15.0,
+              25.0,
+              35.0
+            ],
+            "name": "RD_Spend",
+            "opacity": 0.85
+          }
+        ],
+        "layout": {
+          "xaxis": {
+            "title": "RD_Spend"
+          },
+          "yaxis": {
+            "title": "Frequency"
+          },
+          "bargap": 0.05,
+          "template": "plotly_white"
+        }
+      },
+      {
+        "chart_id": "chart_dist_Revenue",
+        "chart_type": "histogram",
+        "title": "Distribution of Revenue",
+        "subtitle": "n = 6 valid observations",
+        "variables_used": [
+          "Revenue"
+        ],
+        "downsampled": false,
+        "original_point_count": 6,
+        "plotted_point_count": 6,
+        "data": [
+          {
+            "type": "histogram",
+            "x": [
+              105.0,
+              202.0,
+              298.0,
+              148.0,
+              252.0,
+              349.0
+            ],
+            "name": "Revenue",
+            "opacity": 0.85
+          }
+        ],
+        "layout": {
+          "xaxis": {
+            "title": "Revenue"
+          },
+          "yaxis": {
+            "title": "Frequency"
+          },
+          "bargap": 0.05,
+          "template": "plotly_white"
+        }
+      },
+      {
+        "chart_id": "chart_freq_Sector",
+        "chart_type": "bar_frequency",
+        "title": "Category Distribution: Sector",
+        "subtitle": "Top 2 categories",
+        "variables_used": [
+          "Sector"
+        ],
+        "downsampled": false,
+        "original_point_count": 2,
+        "plotted_point_count": 2,
+        "data": [
+          {
+            "type": "bar",
+            "x": [
+              "Tech",
+              "Energy"
+            ],
+            "y": [
+              3,
+              3
+            ],
+            "name": "Sector"
+          }
+        ],
+        "layout": {
+          "xaxis": {
+            "title": "Sector"
+          },
+          "yaxis": {
+            "title": "Count"
+          },
+          "template": "plotly_white"
+        }
+      },
+      {
+        "chart_id": "chart_pearson_heatmap",
+        "chart_type": "heatmap",
+        "title": "Pearson Correlation Matrix",
+        "subtitle": "Pairwise linear correlation coefficients (r)",
+        "variables_used": [
+          "RD_Spend",
+          "Revenue"
+        ],
+        "downsampled": false,
+        "original_point_count": 4,
+        "plotted_point_count": 4,
+        "data": [
+          {
+            "type": "heatmap",
+            "z": [
+              [
+                1.0,
+                0.9997
+              ],
+              [
+                0.9997,
+                1.0
+              ]
+            ],
+            "x": [
+              "RD_Spend",
+              "Revenue"
+            ],
+            "y": [
+              "RD_Spend",
+              "Revenue"
+            ],
+            "zmin": -1.0,
+            "zmax": 1.0,
+            "colorscale": "RdBu",
+            "reversescale": true
+          }
+        ],
+        "layout": {
+          "xaxis": {
+            "title": "Variable"
+          },
+          "yaxis": {
+            "title": "Variable",
+            "autorange": "reversed"
+          },
+          "template": "plotly_white"
+        }
+      }
+    ],
+    "warnings": []
+  },
+  "inferential_analysis": {
+    "session_id": "sess_20261130T133220Z_c44dc0ec",
+    "provenance": {
+      "session_id": "sess_20261130T133220Z_c44dc0ec",
+      "dataset_title": "fidelity_study",
+      "source_mode": "local_upload",
+      "dataset_version_id": "sess_20261130T133220Z_c44dc0ec_v0002",
+      "dataset_table_path": "data\\processed\\sessions\\sess_20261130T133220Z_c44dc0ec_v0002.csv",
+      "dataset_sha256": "4a653fd4516fb9f6783ffdfc968d9b3108faacbe6a84a5d3f8474760c05a0fc4",
+      "sha256_verified": true,
+      "row_count_loaded": 6,
+      "engine_version": "B4.1.0-hardened"
+    },
+    "executed_at_utc": "2026-11-30T13:32:20.259925+00:00",
+    "alpha": 0.05,
+    "results": [
+      {
+        "method_id": "ols_multiple_regression",
+        "title": "Multivariable OLS Regression (HC3 Robust Standard Errors)",
+        "parameters_used": {
+          "dependent_variable": "Revenue",
+          "independent_variables": [
+            "RD_Spend"
+          ]
+        },
+        "sample_size_used": 6,
+        "alpha": 0.05,
+        "headline_finding": "OLS model explains 99.9% of variance in Revenue (Adj. R\u00b2=0.999, F p=0.0000).",
+        "summary_metrics": {
+          "r_squared": 0.9994,
+          "adjusted_r_squared": 0.9992,
+          "f_statistic": 3371.5459,
+          "f_p_value": 0.0,
+          "aic": 29.93,
+          "bic": 29.52,
+          "dropped_incomplete_rows": 0,
+          "coerced_non_numeric_by_col": {}
+        },
+        "result_table": [
+          {
+            "Term": "Intercept",
+            "Coefficient": 4.5238,
+            "Robust_SE_HC3": 4.8977,
+            "t_stat": 0.9237,
+            "p_value": 0.3557,
+            "CI_Lower": -5.0755,
+            "CI_Upper": 14.1231,
+            "VIF": null
+          },
+          {
+            "Term": "RD_Spend",
+            "Coefficient": 9.8286,
+            "Robust_SE_HC3": 0.1693,
+            "t_stat": 58.065,
+            "p_value": 0.0,
+            "CI_Lower": 9.4968,
+            "CI_Upper": 10.1603,
+            "VIF": null
+          }
+        ],
+        "assumption_warnings": [],
+        "interpretation": "Estimated multivariable OLS with HC3 heteroscedasticity-robust standard errors across n=6 complete observations. Overall model fit is R\u00b2=0.999 (Adjusted R\u00b2=0.999).",
+        "chart": {
+          "chart_id": "ols_actual_vs_fitted_Revenue",
+          "chart_type": "time_series",
+          "title": "Observed vs. Fitted: Revenue",
+          "subtitle": "R\u00b2 = 0.999 | Adjusted R\u00b2 = 0.999",
+          "variables_used": [
+            "Revenue",
+            "RD_Spend"
+          ],
+          "downsampled": false,
+          "original_point_count": 6,
+          "plotted_point_count": 6,
+          "data": [
+            {
+              "type": "scatter",
+              "mode": "markers",
+              "name": "Observed vs Fitted",
+              "x": [
+                102.8095,
+                201.0952,
+                299.381,
+                151.9524,
+                250.2381,
+                348.5238
+              ],
+              "y": [
+                105.0,
+                202.0,
+                298.0,
+                148.0,
+                252.0,
+                349.0
+              ]
+            }
+          ],
+          "layout": {
+            "xaxis": {
+              "title": "Fitted Revenue"
+            },
+            "yaxis": {
+              "title": "Observed Revenue"
+            },
+            "template": "plotly_white"
+          }
+        }
+      }
+    ]
+  }
+}

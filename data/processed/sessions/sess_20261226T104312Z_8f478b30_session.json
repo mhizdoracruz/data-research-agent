@@ -1,0 +1,137 @@
+{
+  "session_id": "sess_20261226T104312Z_8f478b30",
+  "created_at_utc": "2026-12-26T10:43:12.594923+00:00",
+  "updated_at_utc": "2026-12-26T10:43:12.615973+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "other",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261226T104312Z_8f478b30_other",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://other.csv",
+      "original_filename": "other.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261226T104312Z_8f478b30_other.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261226T104312Z_8f478b30_base.csv",
+      "retrieved_at_utc": "2026-12-26T10:43:12.594923+00:00",
+      "file_size_bytes": 12,
+      "sha256_checksum": "b9485148546419a0f6a85e8d708c923557c15d7f3c7d078ef1fa7f7c0f57d5a5",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 2,
+      "column_count": 2,
+      "columns": [
+        "a",
+        "b"
+      ],
+      "column_dtypes": {
+        "a": "int64",
+        "b": "int64"
+      },
+      "missing_cell_count": 0,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'other.csv'.",
+          "timestamp_utc": "2026-12-26T10:43:12.594923+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261226T104312Z_8f478b30_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261226T104312Z_8f478b30_working.csv",
+  "current_version_id": null,
+  "baseline_version_id": null,
+  "version_history": [],
+  "row_count": 2,
+  "column_count": 2,
+  "variable_profiles": [
+    {
+      "name": "a",
+      "pandas_dtype": "int64",
+      "semantic_role": "numeric_discrete",
+      "total_rows": 2,
+      "non_null_count": 2,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 2,
+      "sample_values": [
+        1,
+        3
+      ],
+      "top_categories": [],
+      "mean": 2.0,
+      "std": 1.4142,
+      "min_val": 1.0,
+      "q25": 1.5,
+      "median": 2.0,
+      "q75": 2.5,
+      "max_val": 3.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "b",
+      "pandas_dtype": "int64",
+      "semantic_role": "numeric_discrete",
+      "total_rows": 2,
+      "non_null_count": 2,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 2,
+      "sample_values": [
+        2,
+        4
+      ],
+      "top_categories": [],
+      "mean": 3.0,
+      "std": 1.4142,
+      "min_val": 2.0,
+      "q25": 2.5,
+      "median": 3.0,
+      "q75": 3.5,
+      "max_val": 4.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "a",
+      "b"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'other.csv'.",
+      "timestamp_utc": "2026-12-26T10:43:12.594923+00:00"
+    }
+  ]
+}

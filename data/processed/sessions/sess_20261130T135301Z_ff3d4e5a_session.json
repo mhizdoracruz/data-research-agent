@@ -1,0 +1,188 @@
+{
+  "session_id": "sess_20261130T135301Z_ff3d4e5a",
+  "created_at_utc": "2026-11-30T13:53:01.273820+00:00",
+  "updated_at_utc": "2026-11-30T13:53:01.335317+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "port_cargo",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261130T135301Z_ff3d4e5a_port_cargo",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://port_cargo.xlsx",
+      "original_filename": "port_cargo.xlsx",
+      "original_format": "excel",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261130T135301Z_ff3d4e5a_port_cargo.xlsx",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261130T135301Z_ff3d4e5a_base.csv",
+      "retrieved_at_utc": "2026-11-30T13:53:01.273820+00:00",
+      "file_size_bytes": 4968,
+      "sha256_checksum": "b904f24534cecc23640fcbad600ee78ed99893adb8308960ead7be1bcc6e9c1a",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 4,
+      "column_count": 3,
+      "columns": [
+        "Year",
+        "Port",
+        "TEU_Volume"
+      ],
+      "column_dtypes": {
+        "Year": "int64",
+        "Port": "str",
+        "TEU_Volume": "int64"
+      },
+      "missing_cell_count": 0,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_excel",
+          "details": "Parsed sheet '0' from 'port_cargo.xlsx'.",
+          "timestamp_utc": "2026-11-30T13:53:01.273820+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261130T135301Z_ff3d4e5a_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261130T135301Z_ff3d4e5a_working.csv",
+  "current_version_id": null,
+  "baseline_version_id": null,
+  "version_history": [],
+  "row_count": 4,
+  "column_count": 3,
+  "variable_profiles": [
+    {
+      "name": "Year",
+      "pandas_dtype": "int64",
+      "semantic_role": "temporal",
+      "total_rows": 4,
+      "non_null_count": 4,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 4,
+      "sample_values": [
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "2020",
+      "latest_timestamp": "2023",
+      "selected": true,
+      "exploration_notes": [
+        "Temporal coverage spans 2020 to 2023."
+      ]
+    },
+    {
+      "name": "Port",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 4,
+      "non_null_count": 4,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 2,
+      "sample_values": [
+        "Apapa",
+        "Onne",
+        "Apapa",
+        "Onne"
+      ],
+      "top_categories": [
+        {
+          "value": "Apapa",
+          "count": 2,
+          "percentage": 50.0
+        },
+        {
+          "value": "Onne",
+          "count": 2,
+          "percentage": 50.0
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "TEU_Volume",
+      "pandas_dtype": "int64",
+      "semantic_role": "numeric_discrete",
+      "total_rows": 4,
+      "non_null_count": 4,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 4,
+      "sample_values": [
+        950000,
+        410000,
+        1020000,
+        455000
+      ],
+      "top_categories": [],
+      "mean": 708750.0,
+      "std": 320790.0404,
+      "min_val": 410000.0,
+      "q25": 443750.0,
+      "median": 702500.0,
+      "q75": 967500.0,
+      "max_val": 1020000.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Year",
+      "Port",
+      "TEU_Volume"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_excel",
+      "details": "Parsed sheet '0' from 'port_cargo.xlsx'.",
+      "timestamp_utc": "2026-11-30T13:53:01.273820+00:00"
+    }
+  ]
+}

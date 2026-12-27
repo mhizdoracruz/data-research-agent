@@ -1,0 +1,307 @@
+{
+  "session_id": "sess_20261120T142325Z_6594e54a",
+  "created_at_utc": "2026-11-20T14:23:25.133018+00:00",
+  "updated_at_utc": "2026-11-20T14:23:25.289342+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "multi_domain_panel",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261120T142325Z_6594e54a_multi_domain_panel",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://multi_domain_panel.csv",
+      "original_filename": "multi_domain_panel.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261120T142325Z_6594e54a_multi_domain_panel.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261120T142325Z_6594e54a_base.csv",
+      "retrieved_at_utc": "2026-11-20T14:23:25.133018+00:00",
+      "file_size_bytes": 761,
+      "sha256_checksum": "c57b2b0a964bfb1dfa4e82b4bf5ea422aafa022936f5b5fdb19aa039f7a79a95",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 16,
+      "column_count": 6,
+      "columns": [
+        "Year",
+        "Region",
+        "Intervention",
+        "Mortality_Rate",
+        "Clinic_Density",
+        "Staff_Ratio"
+      ],
+      "column_dtypes": {
+        "Year": "int64",
+        "Region": "str",
+        "Intervention": "str",
+        "Mortality_Rate": "float64",
+        "Clinic_Density": "float64",
+        "Staff_Ratio": "float64"
+      },
+      "missing_cell_count": 0,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'multi_domain_panel.csv'.",
+          "timestamp_utc": "2026-11-20T14:23:25.133018+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261120T142325Z_6594e54a_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261120T142325Z_6594e54a_working.csv",
+  "current_version_id": null,
+  "baseline_version_id": null,
+  "version_history": [],
+  "row_count": 16,
+  "column_count": 6,
+  "variable_profiles": [
+    {
+      "name": "Year",
+      "pandas_dtype": "int64",
+      "semantic_role": "temporal",
+      "total_rows": 16,
+      "non_null_count": 16,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 16,
+      "sample_values": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "2010",
+      "latest_timestamp": "2025",
+      "selected": true,
+      "exploration_notes": [
+        "Temporal coverage spans 2010 to 2025."
+      ]
+    },
+    {
+      "name": "Region",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 16,
+      "non_null_count": 16,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 2,
+      "sample_values": [
+        "North",
+        "South",
+        "North",
+        "South",
+        "North"
+      ],
+      "top_categories": [
+        {
+          "value": "North",
+          "count": 8,
+          "percentage": 50.0
+        },
+        {
+          "value": "South",
+          "count": 8,
+          "percentage": 50.0
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Intervention",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 16,
+      "non_null_count": 16,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 2,
+      "sample_values": [
+        "Control",
+        "Treated",
+        "Control",
+        "Treated",
+        "Control"
+      ],
+      "top_categories": [
+        {
+          "value": "Control",
+          "count": 8,
+          "percentage": 50.0
+        },
+        {
+          "value": "Treated",
+          "count": 8,
+          "percentage": 50.0
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Mortality_Rate",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 16,
+      "non_null_count": 16,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 16,
+      "sample_values": [
+        88.0,
+        83.2,
+        84.4,
+        79.6,
+        80.8
+      ],
+      "top_categories": [],
+      "mean": 73.0,
+      "std": 8.8724,
+      "min_val": 58.0,
+      "q25": 66.1,
+      "median": 73.0,
+      "q75": 79.9,
+      "max_val": 88.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Clinic_Density",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 16,
+      "non_null_count": 16,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 16,
+      "sample_values": [
+        1.0,
+        1.34,
+        1.28,
+        1.6199999999999999,
+        1.56
+      ],
+      "top_categories": [],
+      "mean": 2.15,
+      "std": 0.6855,
+      "min_val": 1.0,
+      "q25": 1.605,
+      "median": 2.15,
+      "q75": 2.695,
+      "max_val": 3.3,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Staff_Ratio",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 16,
+      "non_null_count": 16,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 11,
+      "sample_values": [
+        0.6,
+        0.55,
+        0.6,
+        0.75,
+        0.7
+      ],
+      "top_categories": [],
+      "mean": 0.9125,
+      "std": 0.2432,
+      "min_val": 0.55,
+      "q25": 0.7375,
+      "median": 0.9,
+      "q75": 1.075,
+      "max_val": 1.35,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Year",
+      "Region",
+      "Intervention",
+      "Mortality_Rate",
+      "Clinic_Density",
+      "Staff_Ratio"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'multi_domain_panel.csv'.",
+      "timestamp_utc": "2026-11-20T14:23:25.133018+00:00"
+    }
+  ]
+}

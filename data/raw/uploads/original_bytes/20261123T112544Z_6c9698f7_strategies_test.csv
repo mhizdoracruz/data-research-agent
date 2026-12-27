@@ -1,0 +1,6 @@
+Date,Category,Val_FFill,Val_BFill,Val_Interp,Val_Const
+2023/01/01,alpha,10.0,,10.0,1.0
+2023-01-02,,,20.0,,
+bad_date,beta,30.0,,30.0,3.0
+2023-01-04,alpha,,40.0,,
+2023-01-05,,50.0,50.0,50.0,5.0

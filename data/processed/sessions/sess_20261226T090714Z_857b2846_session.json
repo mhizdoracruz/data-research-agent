@@ -1,0 +1,153 @@
+{
+  "session_id": "sess_20261226T090714Z_857b2846",
+  "created_at_utc": "2026-12-26T09:07:14.909439+00:00",
+  "updated_at_utc": "2026-12-26T09:07:14.956746+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "tamper_check",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261226T090714Z_857b2846_tamper_check",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://tamper_check.csv",
+      "original_filename": "tamper_check.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261226T090714Z_857b2846_tamper_check.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261226T090714Z_857b2846_base.csv",
+      "retrieved_at_utc": "2026-12-26T09:07:14.909439+00:00",
+      "file_size_bytes": 49,
+      "sha256_checksum": "54a77f19fedb2f3a1af99077cde862c01172a22cfb3146cfa85fc8c267dca6da",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 3,
+      "column_count": 2,
+      "columns": [
+        "Year",
+        "Metric"
+      ],
+      "column_dtypes": {
+        "Year": "int64",
+        "Metric": "float64"
+      },
+      "missing_cell_count": 0,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'tamper_check.csv'.",
+          "timestamp_utc": "2026-12-26T09:07:14.909439+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261226T090714Z_857b2846_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261226T090714Z_857b2846_working.csv",
+  "current_version_id": "sess_20261226T090714Z_857b2846_v0001_baseline",
+  "baseline_version_id": "sess_20261226T090714Z_857b2846_v0001_baseline",
+  "version_history": [
+    {
+      "version_id": "sess_20261226T090714Z_857b2846_v0001_baseline",
+      "parent_version_id": null,
+      "created_at_utc": "2026-12-26T09:07:14.944818+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261226T090714Z_857b2846_v0001_baseline.csv",
+      "sha256_checksum": "54a77f19fedb2f3a1af99077cde862c01172a22cfb3146cfa85fc8c267dca6da",
+      "row_count": 3,
+      "column_count": 2,
+      "operation_summary": "Immutable post-selection baseline version.",
+      "is_baseline": true
+    }
+  ],
+  "row_count": 3,
+  "column_count": 2,
+  "variable_profiles": [
+    {
+      "name": "Year",
+      "pandas_dtype": "int64",
+      "semantic_role": "temporal",
+      "total_rows": 3,
+      "non_null_count": 3,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 3,
+      "sample_values": [
+        2021,
+        2022,
+        2023
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "2021",
+      "latest_timestamp": "2023",
+      "selected": true,
+      "exploration_notes": [
+        "Temporal coverage spans 2021 to 2023."
+      ]
+    },
+    {
+      "name": "Metric",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 3,
+      "non_null_count": 3,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 3,
+      "sample_values": [
+        100.0,
+        200.0,
+        300.0
+      ],
+      "top_categories": [],
+      "mean": 200.0,
+      "std": 100.0,
+      "min_val": 100.0,
+      "q25": 150.0,
+      "median": 200.0,
+      "q75": 250.0,
+      "max_val": 300.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Year",
+      "Metric"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'tamper_check.csv'.",
+      "timestamp_utc": "2026-12-26T09:07:14.909439+00:00"
+    }
+  ]
+}

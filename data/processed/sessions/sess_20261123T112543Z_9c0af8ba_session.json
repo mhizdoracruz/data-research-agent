@@ -1,0 +1,220 @@
+{
+  "session_id": "sess_20261123T112543Z_9c0af8ba",
+  "created_at_utc": "2026-11-23T11:25:43.101559+00:00",
+  "updated_at_utc": "2026-11-23T11:25:43.304429+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "rec_test",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261123T112543Z_9c0af8ba_rec_test",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://rec_test.csv",
+      "original_filename": "rec_test.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261123T112543Z_9c0af8ba_rec_test.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261123T112543Z_9c0af8ba_base.csv",
+      "retrieved_at_utc": "2026-11-23T11:25:43.101559+00:00",
+      "file_size_bytes": 119,
+      "sha256_checksum": "a088d7050a878b6fccf37ad5dfe2d8391be88ce4ae29b69c87b7e7ecf3c14ea2",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 6,
+      "column_count": 3,
+      "columns": [
+        "Year",
+        "Region",
+        "Rate"
+      ],
+      "column_dtypes": {
+        "Year": "int64",
+        "Region": "str",
+        "Rate": "float64"
+      },
+      "missing_cell_count": 1,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'rec_test.csv'.",
+          "timestamp_utc": "2026-11-23T11:25:43.101559+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261123T112543Z_9c0af8ba_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261123T112543Z_9c0af8ba_working.csv",
+  "current_version_id": "sess_20261123T112543Z_9c0af8ba_v0001_baseline",
+  "baseline_version_id": "sess_20261123T112543Z_9c0af8ba_v0001_baseline",
+  "version_history": [
+    {
+      "version_id": "sess_20261123T112543Z_9c0af8ba_v0001_baseline",
+      "parent_version_id": null,
+      "created_at_utc": "2026-11-23T11:25:43.229697+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261123T112543Z_9c0af8ba_v0001_baseline.csv",
+      "sha256_checksum": "a088d7050a878b6fccf37ad5dfe2d8391be88ce4ae29b69c87b7e7ecf3c14ea2",
+      "row_count": 6,
+      "column_count": 3,
+      "operation_summary": "Immutable post-selection baseline version.",
+      "is_baseline": true
+    }
+  ],
+  "row_count": 6,
+  "column_count": 3,
+  "variable_profiles": [
+    {
+      "name": "Year",
+      "pandas_dtype": "int64",
+      "semantic_role": "temporal",
+      "total_rows": 6,
+      "non_null_count": 6,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 5,
+      "sample_values": [
+        2020,
+        2021,
+        2021,
+        2022,
+        2023
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "2020",
+      "latest_timestamp": "2024",
+      "selected": true,
+      "exploration_notes": [
+        "Temporal coverage spans 2020 to 2024."
+      ]
+    },
+    {
+      "name": "Region",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 6,
+      "non_null_count": 6,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 5,
+      "sample_values": [
+        " North ",
+        "South",
+        "South",
+        "East",
+        "West"
+      ],
+      "top_categories": [
+        {
+          "value": "South",
+          "count": 2,
+          "percentage": 33.33
+        },
+        {
+          "value": " North ",
+          "count": 1,
+          "percentage": 16.67
+        },
+        {
+          "value": "East",
+          "count": 1,
+          "percentage": 16.67
+        },
+        {
+          "value": "West",
+          "count": 1,
+          "percentage": 16.67
+        },
+        {
+          "value": "Central",
+          "count": 1,
+          "percentage": 16.67
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Rate",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 6,
+      "non_null_count": 5,
+      "missing_count": 1,
+      "missing_pct": 16.67,
+      "unique_count": 4,
+      "sample_values": [
+        12.0,
+        14.0,
+        14.0,
+        16.5,
+        250.0
+      ],
+      "top_categories": [],
+      "mean": 61.3,
+      "std": 105.4986,
+      "min_val": 12.0,
+      "q25": 14.0,
+      "median": 14.0,
+      "q75": 16.5,
+      "max_val": 250.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 1,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": [
+        "1 potential IQR outlier(s) outside [10.25, 20.25]."
+      ]
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Year",
+      "Region",
+      "Rate"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'rec_test.csv'.",
+      "timestamp_utc": "2026-11-23T11:25:43.101559+00:00"
+    }
+  ]
+}

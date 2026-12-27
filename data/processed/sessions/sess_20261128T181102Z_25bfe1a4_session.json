@@ -1,0 +1,282 @@
+{
+  "session_id": "sess_20261128T181102Z_25bfe1a4",
+  "created_at_utc": "2026-11-28T18:11:02.309979+00:00",
+  "updated_at_utc": "2026-11-28T18:11:02.526541+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "versioning_test",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261128T181102Z_25bfe1a4_versioning_test",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://versioning_test.csv",
+      "original_filename": "versioning_test.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261128T181102Z_25bfe1a4_versioning_test.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261128T181102Z_25bfe1a4_base.csv",
+      "retrieved_at_utc": "2026-11-28T18:11:02.309979+00:00",
+      "file_size_bytes": 211,
+      "sha256_checksum": "67db64c86998a54786fd90de509601576416a723f97b4e77c3d2ed6d224ccc64",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 7,
+      "column_count": 4,
+      "columns": [
+        "Year",
+        "Sector",
+        "Inflation_Pct",
+        "Output_Index"
+      ],
+      "column_dtypes": {
+        "Year": "int64",
+        "Sector": "str",
+        "Inflation_Pct": "str",
+        "Output_Index": "float64"
+      },
+      "missing_cell_count": 1,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'versioning_test.csv'.",
+          "timestamp_utc": "2026-11-28T18:11:02.309979+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261128T181102Z_25bfe1a4_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261128T181102Z_25bfe1a4_working.csv",
+  "current_version_id": "sess_20261128T181102Z_25bfe1a4_v0002",
+  "baseline_version_id": "sess_20261128T181102Z_25bfe1a4_v0001_baseline",
+  "version_history": [
+    {
+      "version_id": "sess_20261128T181102Z_25bfe1a4_v0001_baseline",
+      "parent_version_id": null,
+      "created_at_utc": "2026-11-28T18:11:02.353558+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261128T181102Z_25bfe1a4_v0001_baseline.csv",
+      "sha256_checksum": "67db64c86998a54786fd90de509601576416a723f97b4e77c3d2ed6d224ccc64",
+      "row_count": 7,
+      "column_count": 4,
+      "operation_summary": "Immutable post-selection baseline version.",
+      "is_baseline": true
+    },
+    {
+      "version_id": "sess_20261128T181102Z_25bfe1a4_v0002",
+      "parent_version_id": "sess_20261128T181102Z_25bfe1a4_v0001_baseline",
+      "created_at_utc": "2026-11-28T18:11:02.392718+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261128T181102Z_25bfe1a4_v0002.csv",
+      "sha256_checksum": "bf5148abcad1d9567de6d7612d982ce0c8bf9c93f9908ead233806c9be4cc736",
+      "row_count": 6,
+      "column_count": 4,
+      "operation_summary": "Deduplicated rows (subset=all, keep='first'): removed 1 duplicate(s).; [Sector] Trimmed whitespace (2 cell(s) converted).; [Inflation_Pct] Converted to numeric (5 cell(s) parsed; 0 unparseable value(s) invalidated to NaN).",
+      "is_baseline": false
+    },
+    {
+      "version_id": "sess_20261128T181102Z_25bfe1a4_v0003",
+      "parent_version_id": "sess_20261128T181102Z_25bfe1a4_v0002",
+      "created_at_utc": "2026-11-28T18:11:02.453783+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261128T181102Z_25bfe1a4_v0003.csv",
+      "sha256_checksum": "d71ece64f22fd402192ab5359142de673b6211aaf52a01efcb8ea1173c097cb4",
+      "row_count": 6,
+      "column_count": 4,
+      "operation_summary": "[Inflation_Pct] Imputed 1 cell(s) with median=16.9000.; [Inflation_Pct] Capped 1 outlier value(s) to bounds [1.4125, 35.3125].",
+      "is_baseline": false
+    }
+  ],
+  "row_count": 6,
+  "column_count": 4,
+  "variable_profiles": [
+    {
+      "name": "Year",
+      "pandas_dtype": "int64",
+      "semantic_role": "temporal",
+      "total_rows": 6,
+      "non_null_count": 6,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 6,
+      "sample_values": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "2019",
+      "latest_timestamp": "2024",
+      "selected": true,
+      "exploration_notes": [
+        "Temporal coverage spans 2019 to 2024."
+      ]
+    },
+    {
+      "name": "Sector",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 6,
+      "non_null_count": 6,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 3,
+      "sample_values": [
+        "Energy",
+        "Energy",
+        "Health",
+        "Health",
+        "Trade"
+      ],
+      "top_categories": [
+        {
+          "value": "Energy",
+          "count": 2,
+          "percentage": 33.33
+        },
+        {
+          "value": "Health",
+          "count": 2,
+          "percentage": 33.33
+        },
+        {
+          "value": "Trade",
+          "count": 2,
+          "percentage": 33.33
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Inflation_Pct",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 6,
+      "non_null_count": 5,
+      "missing_count": 1,
+      "missing_pct": 16.67,
+      "unique_count": 5,
+      "sample_values": [
+        11.4,
+        13.2,
+        16.9,
+        24.5,
+        198.0
+      ],
+      "top_categories": [],
+      "mean": 52.8,
+      "std": 81.3248,
+      "min_val": 11.4,
+      "q25": 13.2,
+      "median": 16.9,
+      "q75": 24.5,
+      "max_val": 198.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 1,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": [
+        "1 potential IQR outlier(s) outside [-3.75, 41.45]."
+      ]
+    },
+    {
+      "name": "Output_Index",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 6,
+      "non_null_count": 6,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 6,
+      "sample_values": [
+        102.0,
+        98.5,
+        105.0,
+        110.2,
+        114.8
+      ],
+      "top_categories": [],
+      "mean": 108.25,
+      "std": 7.8352,
+      "min_val": 98.5,
+      "q25": 102.75,
+      "median": 107.6,
+      "q75": 113.65,
+      "max_val": 119.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Year",
+      "Sector",
+      "Inflation_Pct",
+      "Output_Index"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'versioning_test.csv'.",
+      "timestamp_utc": "2026-11-28T18:11:02.309979+00:00"
+    },
+    {
+      "step": "user_approved_data_preparation",
+      "details": "[sess_20261128T181102Z_25bfe1a4_v0001_baseline -> sess_20261128T181102Z_25bfe1a4_v0002] Deduplicated rows (subset=all, keep='first'): removed 1 duplicate(s).; [Sector] Trimmed whitespace (2 cell(s) converted).; [Inflation_Pct] Converted to numeric (5 cell(s) parsed; 0 unparseable value(s) invalidated to NaN).",
+      "timestamp_utc": "2026-11-28T18:11:02.392718+00:00"
+    },
+    {
+      "step": "user_approved_data_preparation",
+      "details": "[sess_20261128T181102Z_25bfe1a4_v0002 -> sess_20261128T181102Z_25bfe1a4_v0003] [Inflation_Pct] Imputed 1 cell(s) with median=16.9000.; [Inflation_Pct] Capped 1 outlier value(s) to bounds [1.4125, 35.3125].",
+      "timestamp_utc": "2026-11-28T18:11:02.453783+00:00"
+    },
+    {
+      "step": "rollback_dataset_version",
+      "details": "Rolled back active version from 'sess_20261128T181102Z_25bfe1a4_v0003' to 'sess_20261128T181102Z_25bfe1a4_v0002' (SHA-256: bf5148abcad1...).",
+      "timestamp_utc": "2026-11-28T18:11:02.526512+00:00"
+    }
+  ]
+}

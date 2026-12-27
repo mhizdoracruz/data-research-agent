@@ -1,0 +1,31 @@
+{
+  "session_id": "sess_20261130T133719Z_40c436a8",
+  "export_id": "export_20261130T133719Z_5e295aba_http_end-to-end_empirical_report",
+  "generated_at_utc": "2026-11-30T13:37:19.835637+00:00",
+  "artifacts": {
+    "export_20261130T133719Z_5e295aba_http_end-to-end_empirical_report__markdown": {
+      "format": "markdown",
+      "filename": "research_report.md",
+      "size_bytes": 4946,
+      "sha256_checksum": "8ad1cdaaae3734bd7a79efc6b1fc0cb67b644f7dfd7dc130ac3855c7bac40eba"
+    },
+    "export_20261130T133719Z_5e295aba_http_end-to-end_empirical_report__html": {
+      "format": "html",
+      "filename": "research_report.html",
+      "size_bytes": 4826797,
+      "sha256_checksum": "5c68791b3c5c25dd84dadcb16c20dd5ccd63c8fd389e4625621c19804af31134"
+    },
+    "export_20261130T133719Z_5e295aba_http_end-to-end_empirical_report__json": {
+      "format": "json",
+      "filename": "audit_manifest.json",
+      "size_bytes": 20723,
+      "sha256_checksum": "1b9881ce68757949798405dacab0cb5d7035c64f635644fa195b01964b8533aa"
+    },
+    "export_20261130T133719Z_5e295aba_http_end-to-end_empirical_report__zip": {
+      "format": "zip",
+      "filename": "reproducible_research_bundle.zip",
+      "size_bytes": 1506621,
+      "sha256_checksum": "21c723f791c4e53bccad4fb47ff1a9d1cc3ca2a09c06409275bea7d836c09b6d"
+    }
+  }
+}

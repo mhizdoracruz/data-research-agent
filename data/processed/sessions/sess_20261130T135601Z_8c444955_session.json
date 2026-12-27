@@ -1,0 +1,171 @@
+{
+  "session_id": "sess_20261130T135601Z_8c444955",
+  "created_at_utc": "2026-11-30T13:56:01.199779+00:00",
+  "updated_at_utc": "2026-11-30T13:56:01.285849+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "replay_source",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261130T135601Z_8c444955_replay_source",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://replay_source.csv",
+      "original_filename": "replay_source.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261130T135601Z_8c444955_replay_source.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261130T135601Z_8c444955_base.csv",
+      "retrieved_at_utc": "2026-11-30T13:56:01.199779+00:00",
+      "file_size_bytes": 88,
+      "sha256_checksum": "24a21efb03e7f0d96cd942749363d62d4c2ce18321c615d529c1e76d63c802d8",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 6,
+      "column_count": 2,
+      "columns": [
+        "Advertising",
+        "Sales"
+      ],
+      "column_dtypes": {
+        "Advertising": "float64",
+        "Sales": "float64"
+      },
+      "missing_cell_count": 0,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'replay_source.csv'.",
+          "timestamp_utc": "2026-11-30T13:56:01.199779+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261130T135601Z_8c444955_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261130T135601Z_8c444955_working.csv",
+  "current_version_id": "sess_20261130T135601Z_8c444955_v0002",
+  "baseline_version_id": "sess_20261130T135601Z_8c444955_v0001_baseline",
+  "version_history": [
+    {
+      "version_id": "sess_20261130T135601Z_8c444955_v0001_baseline",
+      "parent_version_id": null,
+      "created_at_utc": "2026-11-30T13:56:01.247424+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261130T135601Z_8c444955_v0001_baseline.csv",
+      "sha256_checksum": "24a21efb03e7f0d96cd942749363d62d4c2ce18321c615d529c1e76d63c802d8",
+      "row_count": 6,
+      "column_count": 2,
+      "operation_summary": "Immutable post-selection baseline version.",
+      "is_baseline": true
+    },
+    {
+      "version_id": "sess_20261130T135601Z_8c444955_v0002",
+      "parent_version_id": "sess_20261130T135601Z_8c444955_v0001_baseline",
+      "created_at_utc": "2026-11-30T13:56:01.269178+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261130T135601Z_8c444955_v0002.csv",
+      "sha256_checksum": "24a21efb03e7f0d96cd942749363d62d4c2ce18321c615d529c1e76d63c802d8",
+      "row_count": 6,
+      "column_count": 2,
+      "operation_summary": "No-op preparation snapshot.",
+      "is_baseline": false
+    }
+  ],
+  "row_count": 6,
+  "column_count": 2,
+  "variable_profiles": [
+    {
+      "name": "Advertising",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 6,
+      "non_null_count": 6,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 6,
+      "sample_values": [
+        5.0,
+        10.0,
+        15.0,
+        20.0,
+        25.0
+      ],
+      "top_categories": [],
+      "mean": 17.5,
+      "std": 9.3541,
+      "min_val": 5.0,
+      "q25": 11.25,
+      "median": 17.5,
+      "q75": 23.75,
+      "max_val": 30.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Sales",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 6,
+      "non_null_count": 6,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 6,
+      "sample_values": [
+        52.0,
+        99.0,
+        151.0,
+        203.0,
+        248.0
+      ],
+      "top_categories": [],
+      "mean": 175.8333,
+      "std": 93.5081,
+      "min_val": 52.0,
+      "q25": 112.0,
+      "median": 177.0,
+      "q75": 236.75,
+      "max_val": 302.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Advertising",
+      "Sales"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'replay_source.csv'.",
+      "timestamp_utc": "2026-11-30T13:56:01.199779+00:00"
+    },
+    {
+      "step": "user_approved_data_preparation",
+      "details": "[sess_20261130T135601Z_8c444955_v0001_baseline -> sess_20261130T135601Z_8c444955_v0002] No-op preparation snapshot.",
+      "timestamp_utc": "2026-11-30T13:56:01.269178+00:00"
+    }
+  ]
+}

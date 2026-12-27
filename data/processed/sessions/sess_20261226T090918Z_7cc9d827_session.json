@@ -1,0 +1,173 @@
+{
+  "session_id": "sess_20261226T090918Z_7cc9d827",
+  "created_at_utc": "2026-12-26T09:09:18.484672+00:00",
+  "updated_at_utc": "2026-12-26T09:09:18.602951+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "b4_integrity",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261226T090918Z_7cc9d827_b4_integrity",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://b4_integrity.csv",
+      "original_filename": "b4_integrity.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261226T090918Z_7cc9d827_b4_integrity.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261226T090918Z_7cc9d827_base.csv",
+      "retrieved_at_utc": "2026-12-26T09:09:18.484672+00:00",
+      "file_size_bytes": 74,
+      "sha256_checksum": "ea5c43d42c35e7b98fcc06267081bddf6a07ca5e80936fa92c695643e5f08284",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 6,
+      "column_count": 2,
+      "columns": [
+        "Year",
+        "Value"
+      ],
+      "column_dtypes": {
+        "Year": "int64",
+        "Value": "float64"
+      },
+      "missing_cell_count": 1,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'b4_integrity.csv'.",
+          "timestamp_utc": "2026-12-26T09:09:18.484672+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261226T090918Z_7cc9d827_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261226T090918Z_7cc9d827_working.csv",
+  "current_version_id": "sess_20261226T090918Z_7cc9d827_v0002",
+  "baseline_version_id": "sess_20261226T090918Z_7cc9d827_v0001_baseline",
+  "version_history": [
+    {
+      "version_id": "sess_20261226T090918Z_7cc9d827_v0001_baseline",
+      "parent_version_id": null,
+      "created_at_utc": "2026-12-26T09:09:18.556065+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261226T090918Z_7cc9d827_v0001_baseline.csv",
+      "sha256_checksum": "ea5c43d42c35e7b98fcc06267081bddf6a07ca5e80936fa92c695643e5f08284",
+      "row_count": 6,
+      "column_count": 2,
+      "operation_summary": "Immutable post-selection baseline version.",
+      "is_baseline": true
+    },
+    {
+      "version_id": "sess_20261226T090918Z_7cc9d827_v0002",
+      "parent_version_id": "sess_20261226T090918Z_7cc9d827_v0001_baseline",
+      "created_at_utc": "2026-12-26T09:09:18.585073+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261226T090918Z_7cc9d827_v0002.csv",
+      "sha256_checksum": "98c1aa483d795d9c5812d1bbc363e352cdf9fac41e65caec8a5a4dbbb4764cd3",
+      "row_count": 6,
+      "column_count": 2,
+      "operation_summary": "[Value] Imputed 1 cell(s) with mean=38.0000.",
+      "is_baseline": false
+    }
+  ],
+  "row_count": 6,
+  "column_count": 2,
+  "variable_profiles": [
+    {
+      "name": "Year",
+      "pandas_dtype": "int64",
+      "semantic_role": "temporal",
+      "total_rows": 6,
+      "non_null_count": 6,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 6,
+      "sample_values": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "top_categories": [],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": "2018",
+      "latest_timestamp": "2023",
+      "selected": true,
+      "exploration_notes": [
+        "Temporal coverage spans 2018 to 2023."
+      ]
+    },
+    {
+      "name": "Value",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 6,
+      "non_null_count": 6,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 6,
+      "sample_values": [
+        10.0,
+        38.0,
+        30.0,
+        40.0,
+        50.0
+      ],
+      "top_categories": [],
+      "mean": 38.0,
+      "std": 17.2047,
+      "min_val": 10.0,
+      "q25": 32.0,
+      "median": 39.0,
+      "q75": 47.5,
+      "max_val": 60.0,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Year",
+      "Value"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'b4_integrity.csv'.",
+      "timestamp_utc": "2026-12-26T09:09:18.484672+00:00"
+    },
+    {
+      "step": "user_approved_data_preparation",
+      "details": "[sess_20261226T090918Z_7cc9d827_v0001_baseline -> sess_20261226T090918Z_7cc9d827_v0002] [Value] Imputed 1 cell(s) with mean=38.0000.",
+      "timestamp_utc": "2026-12-26T09:09:18.585073+00:00"
+    }
+  ]
+}

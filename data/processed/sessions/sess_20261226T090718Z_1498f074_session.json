@@ -1,0 +1,227 @@
+{
+  "session_id": "sess_20261226T090718Z_1498f074",
+  "created_at_utc": "2026-12-26T09:07:18.062777+00:00",
+  "updated_at_utc": "2026-12-26T09:07:20.019514+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "perf_25k",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261226T090718Z_1498f074_perf_25k",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://perf_25k.csv",
+      "original_filename": "perf_25k.csv",
+      "original_format": "csv",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261226T090718Z_1498f074_perf_25k.csv",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261226T090718Z_1498f074_base.csv",
+      "retrieved_at_utc": "2026-12-26T09:07:18.062777+00:00",
+      "file_size_bytes": 742714,
+      "sha256_checksum": "c8e0ab65c1bae6d92b7760b8d9d982a25310dbb7a55075020a992ed276db643e",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 25000,
+      "column_count": 3,
+      "columns": [
+        "Row_ID",
+        "Category",
+        "Measurement"
+      ],
+      "column_dtypes": {
+        "Row_ID": "int64",
+        "Category": "str",
+        "Measurement": "float64"
+      },
+      "missing_cell_count": 950,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_csv",
+          "details": "Parsed local CSV 'perf_25k.csv'.",
+          "timestamp_utc": "2026-12-26T09:07:18.062777+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261226T090718Z_1498f074_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261226T090718Z_1498f074_working.csv",
+  "current_version_id": "sess_20261226T090718Z_1498f074_v0002",
+  "baseline_version_id": "sess_20261226T090718Z_1498f074_v0001_baseline",
+  "version_history": [
+    {
+      "version_id": "sess_20261226T090718Z_1498f074_v0001_baseline",
+      "parent_version_id": null,
+      "created_at_utc": "2026-12-26T09:07:18.466095+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261226T090718Z_1498f074_v0001_baseline.csv",
+      "sha256_checksum": "c8e0ab65c1bae6d92b7760b8d9d982a25310dbb7a55075020a992ed276db643e",
+      "row_count": 25000,
+      "column_count": 3,
+      "operation_summary": "Immutable post-selection baseline version.",
+      "is_baseline": true
+    },
+    {
+      "version_id": "sess_20261226T090718Z_1498f074_v0002",
+      "parent_version_id": "sess_20261226T090718Z_1498f074_v0001_baseline",
+      "created_at_utc": "2026-12-26T09:07:18.600075+00:00",
+      "table_path": "data\\processed\\sessions\\sess_20261226T090718Z_1498f074_v0002.csv",
+      "sha256_checksum": "a04b19ce9c84d68f3e57d8426ac60aca5aa3e5a9dbada58fadb2d395b15ac926",
+      "row_count": 25000,
+      "column_count": 3,
+      "operation_summary": "[Measurement] Imputed 950 cell(s) with median=100.0798.; [Measurement] Capped 301 outlier value(s) to bounds [61.8376, 138.4219].",
+      "is_baseline": false
+    }
+  ],
+  "row_count": 25000,
+  "column_count": 3,
+  "variable_profiles": [
+    {
+      "name": "Row_ID",
+      "pandas_dtype": "int64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 25000,
+      "non_null_count": 25000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 25000,
+      "sample_values": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "top_categories": [],
+      "mean": 12499.5,
+      "std": 7217.0227,
+      "min_val": 0.0,
+      "q25": 6249.75,
+      "median": 12499.5,
+      "q75": 18749.25,
+      "max_val": 24999.0,
+      "zero_count": 1,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Category",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 25000,
+      "non_null_count": 25000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 4,
+      "sample_values": [
+        "South",
+        "South",
+        "North",
+        "North",
+        "East"
+      ],
+      "top_categories": [
+        {
+          "value": "East",
+          "count": 6320,
+          "percentage": 25.28
+        },
+        {
+          "value": "South",
+          "count": 6272,
+          "percentage": 25.09
+        },
+        {
+          "value": "North",
+          "count": 6232,
+          "percentage": 24.93
+        },
+        {
+          "value": "West",
+          "count": 6176,
+          "percentage": 24.7
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Measurement",
+      "pandas_dtype": "float64",
+      "semantic_role": "numeric_continuous",
+      "total_rows": 25000,
+      "non_null_count": 25000,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 23752,
+      "sample_values": [
+        138.42188959677966,
+        84.40023840639256,
+        111.25676793709685,
+        114.1084707458682,
+        70.73447217019245
+      ],
+      "top_categories": [],
+      "mean": 100.2036,
+      "std": 14.6762,
+      "min_val": 61.8376,
+      "q25": 90.5567,
+      "median": 100.0798,
+      "q75": 109.7028,
+      "max_val": 138.4219,
+      "zero_count": 0,
+      "negative_count": 0,
+      "iqr_outlier_count": 0,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "Row_ID",
+      "Category",
+      "Measurement"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_csv",
+      "details": "Parsed local CSV 'perf_25k.csv'.",
+      "timestamp_utc": "2026-12-26T09:07:18.062777+00:00"
+    },
+    {
+      "step": "user_approved_data_preparation",
+      "details": "[sess_20261226T090718Z_1498f074_v0001_baseline -> sess_20261226T090718Z_1498f074_v0002] [Measurement] Imputed 950 cell(s) with median=100.0798.; [Measurement] Capped 301 outlier value(s) to bounds [61.8376, 138.4219].",
+      "timestamp_utc": "2026-12-26T09:07:18.600075+00:00"
+    }
+  ]
+}

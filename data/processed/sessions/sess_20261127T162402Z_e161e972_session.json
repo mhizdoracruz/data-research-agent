@@ -1,0 +1,688 @@
+{
+  "session_id": "sess_20261127T162402Z_e161e972",
+  "created_at_utc": "2026-11-27T16:24:02.445588+00:00",
+  "updated_at_utc": "2026-11-27T16:24:06.500579+00:00",
+  "source_mode": "local_upload",
+  "dataset_title": "csca",
+  "provenance_artifacts": [
+    {
+      "dataset_id": "20261127T162402Z_e161e972_csca",
+      "provider_key": "local_upload",
+      "warehouse_name": "User Local Upload",
+      "publisher": "User-Supplied Dataset",
+      "source_classification": "open_dataset_repository",
+      "license_info": "User-Supplied Local File",
+      "license_verification": "unverified_check_source",
+      "source_url": "file://csca.xlsx",
+      "original_filename": "csca.xlsx",
+      "original_format": "excel",
+      "raw_bytes_path": "data\\raw\\uploads\\original_bytes\\20261127T162402Z_e161e972_csca.xlsx",
+      "processed_table_path": "data\\processed\\sessions\\sess_20261127T162402Z_e161e972_base.csv",
+      "retrieved_at_utc": "2026-11-27T16:24:02.445588+00:00",
+      "file_size_bytes": 17636,
+      "sha256_checksum": "17a5378ae136a23c3e61e5dead79dc89b4b6d0518589b2d6f80de1640acbb194",
+      "checksum_verified": true,
+      "retrieval_status": "retrieved_ok",
+      "checksum_status": "sha256_verified_match",
+      "source_identity_status": "unverified_third_party_host",
+      "data_validation_status": "validated_tabular_structure",
+      "failure_reason": null,
+      "validation_notes": [],
+      "row_count": 52,
+      "column_count": 6,
+      "columns": [
+        "西安交通大学2027年国际学生招生目录(本科)\nXi'an Jiaotong University 2027 International Student Admission Program List (Bachelor）",
+        "Unnamed: 1",
+        "Unnamed: 2",
+        "Unnamed: 3",
+        "Unnamed: 4",
+        "Unnamed: 5"
+      ],
+      "column_dtypes": {
+        "西安交通大学2027年国际学生招生目录(本科)\nXi'an Jiaotong University 2027 International Student Admission Program List (Bachelor）": "str",
+        "Unnamed: 1": "str",
+        "Unnamed: 2": "str",
+        "Unnamed: 3": "object",
+        "Unnamed: 4": "str",
+        "Unnamed: 5": "str"
+      },
+      "missing_cell_count": 68,
+      "temporal_gap_count": 0,
+      "data_coverage": "",
+      "environmental_metadata": {},
+      "transformations": [
+        {
+          "step": "ingest_local_excel",
+          "details": "Parsed sheet '0' from 'csca.xlsx'.",
+          "timestamp_utc": "2026-11-27T16:24:02.445588+00:00"
+        }
+      ]
+    }
+  ],
+  "base_table_path": "data\\processed\\sessions\\sess_20261127T162402Z_e161e972_base.csv",
+  "working_table_path": "data\\processed\\sessions\\sess_20261127T162402Z_e161e972_working.csv",
+  "current_version_id": null,
+  "baseline_version_id": null,
+  "version_history": [],
+  "row_count": 52,
+  "column_count": 6,
+  "variable_profiles": [
+    {
+      "name": "西安交通大学2027年国际学生招生目录(本科)\nXi'an Jiaotong University 2027 International Student Admission Program List (Bachelor）",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 52,
+      "non_null_count": 29,
+      "missing_count": 23,
+      "missing_pct": 44.23,
+      "unique_count": 25,
+      "sample_values": [
+        "注：\n1. 请根据所申请专业的授课语言选择须考科目的测试语言。申请中文授课项目的学生，请选择CSCA测试科目中文语种试卷，申请英文授课项目的学生，请选择CSCA测试科目英文语种试卷。\n2. 申请汉语言（商务汉语）、汉语言文学专业，如提供有效期内HSK四级180分（含）以上成绩报告，可免考文科中文科目。\nNotes: \n1. Please select the test language for CSCA according to the program's teaching language. Applicants for Chinese-taught programs are required to select the Chinese language version of the CSCA. Applicants for English-taught programs are required to select the English language version of the CSCA. \n2. Applicants for Chinese Language (Business Chinese), Chinese Language and Literature who provide a valid HSK Level 4 score report of 180 or higher are exempt from Humanities Chinese",
+        "学院（部）名称\nSchools",
+        "机械工程学院\nSchool of Mechanical Engineering\nhttp://mec.xjtu.edu.cn/",
+        "能源与动力工程学院\nSchool of Energy and Power Engineering\nhttps://epe.xjtu.edu.cn/",
+        "电气工程学院\nSchool of Electrical Engineering\nhttps://ee.xjtu.edu.cn/English_Version1/home.htm"
+      ],
+      "top_categories": [
+        {
+          "value": "机械工程学院\nSchool of Mechanical Engineering\nhttp://mec.xjtu.edu.cn/",
+          "count": 2,
+          "percentage": 6.9
+        },
+        {
+          "value": "能源与动力工程学院\nSchool of Energy and Power Engineering\nhttps://epe.xjtu.edu.cn/",
+          "count": 2,
+          "percentage": 6.9
+        },
+        {
+          "value": "电气工程学院\nSchool of Electrical Engineering\nhttps://ee.xjtu.edu.cn/English_Version1/home.htm",
+          "count": 2,
+          "percentage": 6.9
+        },
+        {
+          "value": "材料科学与工程学院\nSchool of Materials Science and Engineering\nhttps://mse-en.xjtu.edu.cn/",
+          "count": 2,
+          "percentage": 6.9
+        },
+        {
+          "value": "注：\n1. 请根据所申请专业的授课语言选择须考科目的测试语言。申请中文授课项目的学生，请选择CSCA测试科目中文语种试卷，申请英文授课项目的学生，请选择CSCA测试科目英文语种试卷。\n2. 申请汉语言（商务汉语）、汉语言文学专业，如提供有效期内HSK四级180分（含）以上成绩报告，可免考文科中文科目。\nNotes: \n1. Please select the test language for CSCA according to the program's teaching language. Applicants for Chinese-taught programs are required to select the Chinese language version of the CSCA. Applicants for English-taught programs are required to select the English language version of the CSCA. \n2. Applicants for Chinese Language (Business Chinese), Chinese Language and Literature who provide a valid HSK Level 4 score report of 180 or higher are exempt from Humanities Chinese",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "学院（部）名称\nSchools",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "医学部\nHealth Science Center\nhttp://www.med.xjtu.edu.cn/Home/Home.htm",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "新能源科学与工程学院\nSchool of New Energy Science and Engineering\nhttps://epe.xjtu.edu.cn/",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "电信学部-计算机科学与技术学院\nFaculty of Electronic and Information Engineering-School of Computer Science and Technology\nhttp://www.cs.xjtu.edu.cn/",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "电信学部-电子科学与工程学院\nFaculty of Electronic and Information Engineering-School of Electronic Science and Engineering\nhttp://esteie.xjtu.edu.cn/index.htm",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "电信学部-信息与通信工程学院\nFaculty of Electronic and Information Engineering-School of Information and Communication Engineering\nhttps://dice.xjtu.edu.cn/",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "电信学部-软件学院\nFaculty of Electronic and Information Engineering-School of Software Engineering\nhttps://se.xjtu.edu.cn",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "仪器科学与技术学院\nSchool of Instrument Science and Technology\nhttps://ist.xjtu.edu.cn/",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "化学工程与技术学院\n School of Chemical Engineering and Technology\nhttps://clet.xjtu.edu.cn/english/Home.htm",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "生命科学与技术学院\n School of Life Science and Technology\nhttp://slst.xjtu.edu.cn/info/1143/1451.htm",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "化学学院 \nSchool of Chemistry\nhttps://chem.xjtu.edu.cn/",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "人居环境与建筑工程学院\nSchool of Human Settlements and Civil Engineering\nhttp://hsce-en.xjtu.edu.cn/",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "管理学院\nSchool of Management\nhttps://som.xjtu.edu.cn/en/index.htm",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "经济与金融学院\n​School of Economics and Finance\nhttp://sef.xjtu.edu.cn/",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "公共政策与管理学院\nSchool of Public Policy and Administration\nhttps://sppa.xjtu.edu.cn/en.htm",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "法学院\nSchool of Law\nhttps://fxy.xjtu.edu.cn/Home.htm",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "外国语学院\nSchool of Foreign Studies\nhttps://sfs.xjtu.edu.cn/en/",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "新闻与新媒体学院\nSchool of Journalism and New Media\nhttp://xmtxy.xjtu.edu.cn/Home.htm",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "人文社会科学学院\nSchool of Humanities and Social Science\nhttp://rwxy.xjtu.edu.cn/English.htm",
+          "count": 1,
+          "percentage": 3.45
+        },
+        {
+          "value": "国际教育学院\nSchool of  International Education\nhttps://sie.xjtu.edu.cn/en/index.htm",
+          "count": 1,
+          "percentage": 3.45
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": [
+        "High missingness (44.2%): consider imputation or exclusion."
+      ]
+    },
+    {
+      "name": "Unnamed: 1",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 52,
+      "non_null_count": 51,
+      "missing_count": 1,
+      "missing_pct": 1.92,
+      "unique_count": 48,
+      "sample_values": [
+        "招生专业名称\nPrograms",
+        "智能制造工程\nIntelligent Manufacturing Engineering",
+        "能源与动力工程\nEnergy and Power Engineering",
+        "电气工程及其自动化\nElectrical Engineering and Automation",
+        "材料科学与工程\nMaterials Science and Engineering"
+      ],
+      "top_categories": [
+        {
+          "value": "能源与动力工程\nEnergy and Power Engineering",
+          "count": 2,
+          "percentage": 3.92
+        },
+        {
+          "value": "电气工程及其自动化\nElectrical Engineering and Automation",
+          "count": 2,
+          "percentage": 3.92
+        },
+        {
+          "value": "材料科学与工程\nMaterials Science and Engineering",
+          "count": 2,
+          "percentage": 3.92
+        },
+        {
+          "value": "招生专业名称\nPrograms",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "智能制造工程\nIntelligent Manufacturing Engineering",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "临床医学\nMBBS",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "口腔医学\nBDS",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "机械工程 \nMechanical Engineering",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "环境工程\nEnvironmental Engineering",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "核工程与核技术\nNuclear Engineering and Technology",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "储能科学与工程\nEnergy Storage Science and Engineering",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "新能源科学与工程\nNew Energy Science and Engineering",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "计算机科学与技术\nComputer Science and Technology",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "电子科学与技术\nElectronic Science and Technology",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "信息工程\nInformation Engineering",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "软件工程\nSoftware Engineering",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "测控技术与仪器\nMeasurement and Control Technology and Instrument",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "测控技术与仪器（智能感知工程方向）\nMeasurement and Control Technology and Instrument (Intelligent Sensing Engineering)",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "化学工程与工艺\nChemical Engineering and Technology",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "过程装备与控制工程\nProcess Equipment and Control Engineering",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "生物医学工程\nBiomedical Engineering",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "生物技术\nBiotechnology",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "应用化学\nApplied Chemistry",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "化学 \nChemistry ",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "人居环境科学与技术（大数据与智慧城市方向）\nScience and Technology of Human Settlements (Big Data & Smart City)",
+          "count": 1,
+          "percentage": 1.96
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Unnamed: 2",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 52,
+      "non_null_count": 51,
+      "missing_count": 1,
+      "missing_pct": 1.92,
+      "unique_count": 3,
+      "sample_values": [
+        "授课语言\nTeaching Language",
+        "英文\nEnglish",
+        "英文\nEnglish",
+        "英文\nEnglish",
+        "英文\nEnglish"
+      ],
+      "top_categories": [
+        {
+          "value": "中文\nChinese",
+          "count": 44,
+          "percentage": 86.27
+        },
+        {
+          "value": "英文\nEnglish",
+          "count": 6,
+          "percentage": 11.76
+        },
+        {
+          "value": "授课语言\nTeaching Language",
+          "count": 1,
+          "percentage": 1.96
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Unnamed: 3",
+      "pandas_dtype": "object",
+      "semantic_role": "categorical",
+      "total_rows": 52,
+      "non_null_count": 51,
+      "missing_count": 1,
+      "missing_pct": 1.92,
+      "unique_count": 3,
+      "sample_values": [
+        "学制（年）\nBasic Study Duration(Y)",
+        4,
+        4,
+        4,
+        4
+      ],
+      "top_categories": [
+        {
+          "value": "4",
+          "count": 48,
+          "percentage": 94.12
+        },
+        {
+          "value": "6",
+          "count": 2,
+          "percentage": 3.92
+        },
+        {
+          "value": "学制（年）\nBasic Study Duration(Y)",
+          "count": 1,
+          "percentage": 1.96
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Unnamed: 4",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 52,
+      "non_null_count": 51,
+      "missing_count": 1,
+      "missing_pct": 1.92,
+      "unique_count": 14,
+      "sample_values": [
+        "授予学位名称及类型\nDegree Conferred",
+        "工学学士\n Bachelor of Engineering",
+        "工学学士\n Bachelor of Engineering",
+        "工学学士\n Bachelor of Engineering",
+        "工学学士\n Bachelor of Engineering"
+      ],
+      "top_categories": [
+        {
+          "value": "工学学士\nBachelor of Engineering",
+          "count": 21,
+          "percentage": 41.18
+        },
+        {
+          "value": "经济学学士\nBachelor of Economics",
+          "count": 6,
+          "percentage": 11.76
+        },
+        {
+          "value": "文学学士\nBachelor of Arts",
+          "count": 6,
+          "percentage": 11.76
+        },
+        {
+          "value": "工学学士\n Bachelor of Engineering",
+          "count": 4,
+          "percentage": 7.84
+        },
+        {
+          "value": "理学学士 \nBachelor of Science",
+          "count": 3,
+          "percentage": 5.88
+        },
+        {
+          "value": "管理学学士\nBachelor of Management",
+          "count": 2,
+          "percentage": 3.92
+        },
+        {
+          "value": "艺术学学士\nBachelor of Fine Arts",
+          "count": 2,
+          "percentage": 3.92
+        },
+        {
+          "value": "授予学位名称及类型\nDegree Conferred",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "医学学士\nBachelor of Medicine and \nBachelor of Surgery",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "医学学士\nBachelor of Dental Surgery",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "管理学学士\nBachelor of Management ",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "法学学士\nBachelor of Laws",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "哲学学士\nBachelor of Philosophy",
+          "count": 1,
+          "percentage": 1.96
+        },
+        {
+          "value": "法学学士\nBachelor of Law",
+          "count": 1,
+          "percentage": 1.96
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": []
+    },
+    {
+      "name": "Unnamed: 5",
+      "pandas_dtype": "str",
+      "semantic_role": "categorical",
+      "total_rows": 52,
+      "non_null_count": 11,
+      "missing_count": 41,
+      "missing_pct": 78.85,
+      "unique_count": 9,
+      "sample_values": [
+        "CSCA测试科目\nCSCA Test Subjects",
+        "数学、物理\nMathematics,Physics",
+        "数学、化学\nMathematics,Chemistry",
+        "理科中文、数学、化学 \nSTEM Chinese, Mathematics,Chemistry",
+        "理科中文、数学、物理\nSTEM Chinese, Mathematics,Physics"
+      ],
+      "top_categories": [
+        {
+          "value": "理科中文、数学、物理\nSTEM Chinese, Mathematics,Physics",
+          "count": 2,
+          "percentage": 18.18
+        },
+        {
+          "value": "理科中文、数学、化学\nSTEM Chinese, Mathematics,Chemistry",
+          "count": 2,
+          "percentage": 18.18
+        },
+        {
+          "value": "CSCA测试科目\nCSCA Test Subjects",
+          "count": 1,
+          "percentage": 9.09
+        },
+        {
+          "value": "数学、物理\nMathematics,Physics",
+          "count": 1,
+          "percentage": 9.09
+        },
+        {
+          "value": "数学、化学\nMathematics,Chemistry",
+          "count": 1,
+          "percentage": 9.09
+        },
+        {
+          "value": "理科中文、数学、化学 \nSTEM Chinese, Mathematics,Chemistry",
+          "count": 1,
+          "percentage": 9.09
+        },
+        {
+          "value": "理科中文、数学\nSTEM Chinese, Mathematics",
+          "count": 1,
+          "percentage": 9.09
+        },
+        {
+          "value": "理科/文科中文、数学\nSTEM/Humanities Chinese, Mathematics\n *文科中文/理科中文二选一\nChoose either Humanities Chinese or STEM Chinese",
+          "count": 1,
+          "percentage": 9.09
+        },
+        {
+          "value": "文科中文、数学\nHumanities Chinese, Mathematics",
+          "count": 1,
+          "percentage": 9.09
+        }
+      ],
+      "mean": null,
+      "std": null,
+      "min_val": null,
+      "q25": null,
+      "median": null,
+      "q75": null,
+      "max_val": null,
+      "zero_count": null,
+      "negative_count": null,
+      "iqr_outlier_count": null,
+      "earliest_timestamp": null,
+      "latest_timestamp": null,
+      "selected": true,
+      "exploration_notes": [
+        "High missingness (78.8%): consider imputation or exclusion."
+      ]
+    }
+  ],
+  "active_selection": {
+    "selected_columns": [
+      "西安交通大学2027年国际学生招生目录(本科)\nXi'an Jiaotong University 2027 International Student Admission Program List (Bachelor）",
+      "Unnamed: 1",
+      "Unnamed: 2",
+      "Unnamed: 3",
+      "Unnamed: 4",
+      "Unnamed: 5"
+    ],
+    "category_filters": {},
+    "min_year": null,
+    "max_year": null
+  },
+  "transformations": [
+    {
+      "step": "ingest_local_excel",
+      "details": "Parsed sheet '0' from 'csca.xlsx'.",
+      "timestamp_utc": "2026-11-27T16:24:02.445588+00:00"
+    }
+  ]
+}

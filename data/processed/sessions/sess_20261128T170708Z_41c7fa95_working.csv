@@ -1,0 +1,488 @@
+census_year,state_fips_code,age,sex,race_general,marital_status
+2000,Texas,54,Male,White,Married/spouse present
+2000,Florida,44,Male,Two major races,Married/spouse present
+2000,Florida,58,Female,White,Married/spouse present
+2000,New York,28,Male,White,Separated
+2000,New York,37,Male,Black,Never married/single
+2000,New York,40,Female,Black,Married/spouse present
+2000,New York,24,Female,Chinese,Married/spouse present
+2000,New York,23,Female,Chinese,Never married/single
+2000,New York,16,Female,Other Asian or Pacific Islander,Never married/single
+2000,California,48,Female,Two major races,Married/spouse present
+2000,California,58,Female,Chinese,Widowed
+2000,California,18,Female,Other,Married/spouse present
+2000,California,45,Female,Other,Married/spouse present
+2000,California,58,Male,Other,Divorced
+2000,California,35,Female,Chinese,Married/spouse present
+2000,California,16,Male,White,Never married/single
+2000,California,60,Female,Other,Married/spouse present
+2000,California,49,Female,Other,Married/spouse present
+2000,California,52,Female,White,Married/spouse present
+2000,Illinois,62,Female,White,Married/spouse present
+2000,Illinois,50,Female,White,Married/spouse present
+2000,Illinois,15,Male,White,Never married/single
+2000,New Jersey,38,Female,White,Married/spouse present
+2000,Ohio,15,Female,White,Never married/single
+2000,Ohio,21,Female,Two major races,Married/spouse present
+2000,Oklahoma,15,Male,White,Never married/single
+2000,Texas,27,Female,White,Divorced
+2000,Texas,15,Female,White,Never married/single
+2000,Texas,17,Female,Other,Never married/single
+2000,Texas,49,Male,Black,Married/spouse absent
+2000,Texas,37,Female,White,Married/spouse present
+2000,Texas,52,Female,White,Widowed
+2000,Connecticut,16,Male,White,Never married/single
+2000,Massachusetts,18,Female,Other,Never married/single
+2000,Massachusetts,15,Male,White,Never married/single
+2000,Massachusetts,31,Female,White,Married/spouse present
+2000,Oregon,61,Male,White,Married/spouse present
+2000,Arizona,67,Female,White,Widowed
+2000,Michigan,15,Female,White,Never married/single
+2000,Minnesota,46,Male,White,Never married/single
+2000,Minnesota,81,Female,White,Widowed
+2000,Minnesota,16,Male,White,Never married/single
+2000,North Carolina,30,Male,Black,Never married/single
+2000,Washington,39,Male,American Indian or Alaska Native,Never married/single
+2000,Washington,18,Male,White,Never married/single
+2000,West Virginia,87,Male,White,Widowed
+2000,Indiana,35,Male,Black,Never married/single
+2000,Indiana,26,Female,White,Married/spouse present
+2000,Louisiana,44,Male,Black,Married/spouse absent
+2000,Louisiana,54,Male,Black,Married/spouse present
+2000,Mississippi,45,Female,Black,Married/spouse present
+2000,Missouri,17,Female,White,Never married/single
+2000,Pennsylvania,15,Male,Other,Never married/single
+2000,New Jersey,17,Female,White,Never married/single
+2000,Texas,36,Male,Black,Never married/single
+2000,Colorado,48,Male,White,Divorced
+2000,Michigan,16,Female,White,Never married/single
+2000,Kansas,21,Female,White,Never married/single
+2000,New York,19,Male,Black,Never married/single
+2000,Michigan,18,Male,White,Never married/single
+2000,North Carolina,18,Male,White,Never married/single
+2000,California,26,Female,White,Married/spouse present
+2000,Illinois,78,Female,White,Married/spouse present
+2000,Mississippi,32,Female,Black,Never married/single
+2000,Maryland,54,Male,Black,Never married/single
+2000,New York,16,Male,White,Never married/single
+2000,Florida,18,Male,White,Never married/single
+2000,New York,17,Female,Black,Never married/single
+2000,New York,17,Male,Black,Never married/single
+2000,Pennsylvania,24,Male,White,Never married/single
+2000,Pennsylvania,29,Female,White,Married/spouse present
+2000,Georgia,38,Female,White,Married/spouse present
+2000,Alabama,73,Female,Black,Divorced
+2000,Illinois,56,Female,White,Married/spouse present
+2000,Kentucky,30,Female,White,Married/spouse present
+2000,California,24,Male,Other,Never married/single
+2000,Connecticut,56,Female,Black,Never married/single
+2000,North Carolina,24,Male,White,Never married/single
+2000,Florida,17,Female,White,Never married/single
+2000,Kentucky,60,Male,Black,Widowed
+2000,New York,21,Female,White,Never married/single
+2000,California,20,Male,Other,Never married/single
+2000,New Jersey,70,Female,Black,Married/spouse present
+2000,Oklahoma,52,Female,White,Married/spouse present
+2000,California,60,Female,White,Married/spouse present
+2000,New Jersey,46,Female,Black,Divorced
+2000,Texas,21,Female,White,Never married/single
+2000,Florida,69,Female,White,Married/spouse present
+2000,Florida,69,Female,White,Divorced
+2000,Florida,21,Male,Black,Never married/single
+2000,Ohio,69,Female,White,Married/spouse present
+2000,Washington,23,Female,White,Never married/single
+2000,Illinois,20,Female,White,Married/spouse present
+2000,South Carolina,40,Male,White,Divorced
+2000,Indiana,20,Female,White,Never married/single
+2000,California,52,Female,White,Divorced
+2000,Texas,70,Male,White,Widowed
+2000,California,19,Female,White,Never married/single
+2000,Florida,25,Male,White,Never married/single
+2000,Florida,66,Female,White,Married/spouse present
+2000,Louisiana,31,Male,White,Married/spouse present
+2000,Wisconsin,21,Male,White,Never married/single
+2000,Illinois,51,Male,White,Married/spouse present
+2000,Indiana,29,Male,White,Married/spouse present
+2000,Pennsylvania,36,Male,Black,Married/spouse absent
+2000,Pennsylvania,61,Female,White,Never married/single
+2000,Florida,18,Female,White,Never married/single
+2000,Georgia,57,Female,White,Married/spouse present
+2000,Illinois,21,Female,White,Never married/single
+2000,Texas,64,Female,White,Married/spouse present
+2000,Indiana,85,Male,Black,Widowed
+2000,Louisiana,93,Female,White,Widowed
+2000,North Carolina,60,Female,White,Married/spouse present
+2000,Florida,67,Male,Black,Widowed
+2000,Virginia,68,Female,White,Divorced
+2000,New York,82,Female,White,Widowed
+2000,New Jersey,38,Male,White,Divorced
+2000,South Carolina,52,Male,White,Married/spouse present
+2000,Tennessee,22,Female,White,Married/spouse present
+2000,Indiana,40,Female,White,Divorced
+2000,Delaware,85,Female,White,Widowed
+2000,Pennsylvania,68,Male,White,Widowed
+2000,Pennsylvania,41,Female,White,Married/spouse present
+2000,Missouri,81,Female,White,Widowed
+2000,California,21,Female,Other,Married/spouse absent
+2000,Maryland,40,Female,Black,Married/spouse present
+2000,Pennsylvania,32,Female,White,Never married/single
+2000,California,77,Male,White,Married/spouse present
+2000,New York,29,Male,Black,Never married/single
+2000,California,65,Female,White,Married/spouse present
+2000,California,22,Female,White,Never married/single
+2000,Ohio,24,Female,White,Married/spouse present
+2000,Texas,45,Female,Black,Married/spouse present
+2000,California,75,Female,White,Never married/single
+2000,California,37,Female,Other Asian or Pacific Islander,Separated
+2000,Ohio,75,Female,White,Widowed
+2000,Georgia,39,Male,White,Never married/single
+2000,New Mexico,70,Male,Other,Married/spouse present
+2000,Maine,39,Male,White,Never married/single
+2000,Alabama,60,Female,Black,Divorced
+2000,Indiana,76,Female,White,Widowed
+2000,Washington,39,Female,White,Never married/single
+2000,Florida,60,Female,White,Married/spouse present
+2000,Missouri,70,Male,White,Married/spouse present
+2000,Florida,28,Female,White,Married/spouse present
+2000,Ohio,27,Male,Other Asian or Pacific Islander,Never married/single
+2000,Louisiana,54,Male,Black,Divorced
+2000,Massachusetts,23,Male,White,Never married/single
+2000,Ohio,65,Male,White,Divorced
+2000,Tennessee,34,Female,White,Married/spouse present
+2000,Tennessee,27,Male,White,Never married/single
+2000,Florida,20,Female,White,Never married/single
+2000,Illinois,87,Female,White,Married/spouse absent
+2000,Texas,20,Female,White,Never married/single
+2000,Colorado,35,Male,Other,Married/spouse absent
+2000,Louisiana,71,Male,Black,Widowed
+2000,Washington,30,Male,White,Married/spouse present
+2000,Maryland,29,Female,White,Married/spouse present
+2000,New Jersey,73,Male,White,Married/spouse present
+2000,Arizona,27,Male,White,Married/spouse present
+2000,Missouri,44,Female,White,Divorced
+2000,California,22,Male,White,Never married/single
+2000,New York,46,Female,Black,Married/spouse present
+2000,Iowa,61,Female,White,Divorced
+2000,New York,27,Female,White,Married/spouse present
+2000,Pennsylvania,76,Male,White,Married/spouse present
+2000,Florida,58,Female,White,Widowed
+2000,New Hampshire,57,Male,White,Married/spouse present
+2000,California,28,Female,White,Married/spouse present
+2000,Texas,36,Female,White,Married/spouse present
+2000,Utah,29,Female,White,Never married/single
+2000,Georgia,28,Female,Black,Married/spouse absent
+2000,South Carolina,42,Female,Black,Married/spouse present
+2000,Tennessee,18,Female,White,Never married/single
+2000,Washington,64,Male,Other Asian or Pacific Islander,Widowed
+2000,Pennsylvania,18,Male,White,Never married/single
+2000,Virginia,60,Male,Black,Widowed
+2000,Alabama,43,Female,Other,Married/spouse present
+2000,New York,83,Male,White,Widowed
+2000,Missouri,30,Male,White,Married/spouse present
+2000,Indiana,70,Female,White,Widowed
+2000,New York,35,Female,White,Married/spouse present
+2000,Ohio,21,Female,White,Never married/single
+2000,Texas,35,Male,White,Married/spouse present
+2000,Washington,27,Male,Other,Married/spouse present
+2000,Pennsylvania,25,Female,White,Never married/single
+2000,Florida,44,Female,White,Married/spouse present
+2000,Missouri,81,Male,White,Married/spouse present
+2000,Georgia,30,Male,Black,Never married/single
+2000,New York,46,Female,White,Divorced
+2000,Minnesota,35,Female,White,Married/spouse present
+2000,Minnesota,69,Female,White,Widowed
+2000,District of Columbia,16,Male,White,Never married/single
+2000,New York,72,Female,White,Widowed
+2000,New York,36,Male,White,Never married/single
+2000,California,46,Female,White,Married/spouse present
+2000,Virginia,36,Male,White,Married/spouse present
+2000,California,24,Female,White,Married/spouse present
+2000,Michigan,71,Male,White,Married/spouse present
+2000,Maryland,25,Male,Black,Married/spouse absent
+2000,Ohio,50,Female,Black,Widowed
+2000,Georgia,67,Male,Two major races,Married/spouse present
+2000,Virginia,47,Male,White,Married/spouse present
+2000,New York,36,Female,Black,Married/spouse present
+2000,Florida,20,Male,Black,Never married/single
+2000,Florida,31,Male,White,Married/spouse present
+2000,California,72,Male,Chinese,Married/spouse present
+2000,Texas,45,Female,White,Married/spouse present
+2000,Michigan,31,Female,American Indian or Alaska Native,Married/spouse present
+2000,Wisconsin,29,Female,White,Married/spouse present
+2000,Iowa,48,Male,White,Married/spouse present
+2000,Georgia,45,Female,Black,Divorced
+2000,Pennsylvania,32,Female,White,Married/spouse present
+2000,Georgia,59,Female,Black,Widowed
+2000,Louisiana,71,Male,White,Never married/single
+2000,New York,32,Female,White,Married/spouse present
+2000,Illinois,39,Male,White,Married/spouse absent
+2000,Ohio,29,Male,White,Married/spouse present
+2000,Ohio,37,Male,White,Never married/single
+2000,Hawaii,49,Female,Other Asian or Pacific Islander,Married/spouse present
+2000,Maryland,51,Male,Two major races,Never married/single
+2000,Massachusetts,82,Female,White,Widowed
+2000,Florida,33,Female,White,Never married/single
+2000,New Jersey,54,Female,Black,Married/spouse present
+2000,Nevada,28,Male,Other Asian or Pacific Islander,Never married/single
+2000,South Carolina,26,Female,White,Married/spouse present
+2000,Idaho,60,Male,White,Married/spouse present
+2000,Georgia,40,Male,Black,Married/spouse present
+2000,Ohio,40,Male,White,Married/spouse present
+2000,Kentucky,66,Female,White,Married/spouse present
+2000,Illinois,40,Female,White,Married/spouse present
+2000,New Jersey,55,Female,White,Married/spouse present
+2000,Kentucky,29,Male,White,Married/spouse present
+2000,Oregon,31,Male,White,Never married/single
+2000,Louisiana,37,Female,White,Married/spouse present
+2000,Pennsylvania,41,Male,White,Married/spouse present
+2000,South Carolina,60,Male,White,Married/spouse present
+2000,Florida,26,Male,Other,Married/spouse present
+2000,New Jersey,25,Male,Two major races,Never married/single
+2000,New York,40,Female,Two major races,Divorced
+2000,California,26,Female,White,Never married/single
+2000,New Jersey,32,Female,Black,Never married/single
+2000,Georgia,40,Male,Black,Married/spouse absent
+2000,Tennessee,26,Male,White,Separated
+2000,Mississippi,46,Female,White,Married/spouse present
+2000,Mississippi,31,Male,White,Never married/single
+2000,California,20,Male,White,Divorced
+2000,Texas,39,Male,Black,Married/spouse present
+2000,Colorado,30,Female,American Indian or Alaska Native,Never married/single
+2000,South Carolina,78,Male,White,Married/spouse present
+2000,Florida,43,Female,White,Married/spouse present
+2000,California,40,Female,White,Married/spouse present
+2000,Texas,29,Male,White,Never married/single
+2000,Pennsylvania,32,Female,Black,Never married/single
+2000,California,43,Female,White,Married/spouse present
+2000,Illinois,23,Female,White,Never married/single
+2000,North Carolina,25,Male,Black,Married/spouse present
+2000,Indiana,57,Female,White,Married/spouse absent
+2000,Louisiana,49,Male,White,Married/spouse present
+2000,California,41,Male,Other Asian or Pacific Islander,Married/spouse present
+2000,Illinois,35,Female,Black,Divorced
+2000,District of Columbia,27,Female,White,Never married/single
+2000,Arizona,53,Female,White,Married/spouse absent
+2000,Arizona,60,Female,White,Widowed
+2000,Texas,46,Male,White,Married/spouse present
+2000,Florida,80,Female,White,Widowed
+2000,Florida,62,Female,White,Divorced
+2000,California,22,Female,Other Asian or Pacific Islander,Never married/single
+2000,California,58,Female,White,Married/spouse present
+2000,Massachusetts,39,Female,White,Married/spouse present
+2000,Minnesota,42,Female,White,Never married/single
+2000,Wisconsin,30,Male,White,Never married/single
+2000,California,47,Female,White,Never married/single
+2000,Illinois,62,Male,White,Divorced
+2000,Minnesota,26,Female,White,Married/spouse present
+2000,Connecticut,32,Female,White,Married/spouse present
+2000,Florida,47,Male,White,Married/spouse present
+2000,Wisconsin,63,Male,White,Divorced
+2000,Hawaii,54,Female,Chinese,Married/spouse present
+2000,Florida,52,Male,White,Married/spouse present
+2000,Georgia,27,Male,Black,Never married/single
+2000,Florida,55,Male,White,Married/spouse present
+2000,California,46,Male,White,Married/spouse present
+2000,California,31,Male,Other,Married/spouse present
+2000,New Jersey,46,Female,Black,Married/spouse present
+2000,New Jersey,35,Male,Black,Married/spouse present
+2000,Texas,23,Male,White,Married/spouse present
+2000,Iowa,47,Male,White,Married/spouse present
+2000,Montana,29,Male,White,Married/spouse present
+2000,Indiana,33,Male,White,Divorced
+2000,New Jersey,31,Female,White,Divorced
+2000,Florida,51,Female,White,Divorced
+2000,Michigan,48,Male,White,Married/spouse present
+2000,New York,33,Male,White,Never married/single
+2000,Massachusetts,24,Female,White,Never married/single
+2000,New York,47,Male,White,Married/spouse present
+2000,Texas,63,Male,White,Married/spouse present
+2000,California,30,Female,White,Married/spouse present
+2000,Wisconsin,78,Male,White,Never married/single
+2000,Illinois,41,Female,White,Divorced
+2000,Indiana,73,Female,White,Never married/single
+2000,Wisconsin,31,Male,White,Married/spouse present
+2000,Indiana,37,Male,Other Asian or Pacific Islander,Married/spouse present
+2000,Florida,54,Female,Black,Married/spouse present
+2000,California,40,Female,Black,Married/spouse present
+2000,Kansas,25,Male,White,Never married/single
+2000,Nebraska,38,Male,Two major races,Never married/single
+2000,Ohio,33,Female,White,Married/spouse present
+2000,Texas,35,Male,White,Divorced
+2000,Illinois,37,Male,Other,Married/spouse present
+2000,California,79,Female,White,Widowed
+2000,Kansas,24,Male,White,Never married/single
+2000,Washington,71,Male,White,Married/spouse present
+2000,Rhode Island,39,Male,White,Never married/single
+2000,Minnesota,54,Male,White,Married/spouse present
+2000,Illinois,49,Male,White,Married/spouse present
+2000,Ohio,56,Male,White,Married/spouse present
+2000,Maryland,40,Male,White,Never married/single
+2000,New Mexico,46,Male,White,Divorced
+2000,Rhode Island,30,Female,White,Never married/single
+2000,Ohio,53,Female,White,Divorced
+2000,California,52,Male,White,Married/spouse present
+2000,Illinois,47,Male,White,Divorced
+2000,Arizona,48,Male,Japanese,Married/spouse present
+2000,Indiana,29,Female,White,Married/spouse present
+2000,Texas,46,Female,White,Never married/single
+2000,Minnesota,37,Female,White,Never married/single
+2000,Georgia,37,Female,White,Married/spouse present
+2000,Ohio,52,Male,White,Married/spouse present
+2000,Alabama,40,Male,White,Married/spouse present
+2000,Florida,47,Female,White,Married/spouse present
+2000,Virginia,60,Male,Black,Married/spouse absent
+2000,Wisconsin,40,Male,White,Divorced
+2000,Florida,47,Male,White,Never married/single
+2000,Maryland,69,Male,White,Married/spouse present
+2000,Illinois,39,Male,White,Married/spouse present
+2000,Oklahoma,45,Female,White,Married/spouse present
+2000,Washington,49,Male,White,Never married/single
+2000,Connecticut,52,Male,White,Divorced
+2000,Massachusetts,48,Female,White,Married/spouse present
+2000,California,80,Male,White,Married/spouse present
+2000,Illinois,34,Female,White,Married/spouse present
+2000,Missouri,41,Female,Black,Never married/single
+2000,New York,81,Male,White,Widowed
+2000,Texas,44,Male,White,Divorced
+2000,Wisconsin,61,Male,White,Married/spouse present
+2000,New York,49,Male,White,Married/spouse present
+2000,Georgia,53,Female,White,Divorced
+2000,California,41,Male,Black,Never married/single
+2000,Oklahoma,48,Male,White,Married/spouse present
+2000,Maryland,32,Female,White,Married/spouse present
+2000,Massachusetts,36,Male,White,Married/spouse present
+2000,North Carolina,35,Male,White,Married/spouse present
+2000,Massachusetts,75,Female,White,Married/spouse present
+2000,Ohio,57,Male,White,Married/spouse present
+2000,Illinois,48,Male,White,Never married/single
+2000,New York,54,Female,White,Married/spouse present
+2000,Tennessee,40,Male,White,Married/spouse present
+2000,Pennsylvania,43,Male,White,Married/spouse present
+2000,Pennsylvania,42,Male,White,Married/spouse present
+2000,Michigan,40,Male,Two major races,Never married/single
+2000,South Carolina,53,Male,White,Married/spouse present
+2000,Oklahoma,49,Male,White,Never married/single
+2000,Utah,36,Male,White,Married/spouse present
+2000,California,41,Male,White,Married/spouse present
+2000,Michigan,35,Male,White,Married/spouse present
+2000,Michigan,46,Male,White,Married/spouse present
+2000,Michigan,44,Male,White,Married/spouse present
+2000,Kentucky,37,Male,Black,Married/spouse absent
+2000,Pennsylvania,38,Male,White,Married/spouse present
+2000,Louisiana,74,Male,White,Married/spouse present
+2000,New York,61,Female,White,Divorced
+2000,Georgia,52,Male,White,Married/spouse present
+2000,California,60,Male,White,Married/spouse present
+2000,California,62,Male,White,Married/spouse present
+2000,New York,34,Male,White,Married/spouse present
+2000,New York,63,Male,White,Married/spouse present
+2000,California,58,Male,White,Married/spouse present
+2000,Tennessee,73,Male,White,Married/spouse present
+2000,Texas,43,Male,White,Never married/single
+2000,Texas,45,Male,White,Divorced
+2000,Texas,45,Male,White,Married/spouse present
+2000,California,45,Male,Other Asian or Pacific Islander,Married/spouse present
+2000,New Jersey,40,Male,Other Asian or Pacific Islander,Married/spouse present
+2000,Colorado,46,Male,White,Married/spouse present
+2000,Kentucky,57,Male,White,Married/spouse present
+2000,Florida,6,Female,White,Never married/single
+2000,Florida,8,Male,White,Never married/single
+2000,Florida,1,Male,White,Never married/single
+2000,Florida,2,Male,White,Never married/single
+2000,Florida,12,Male,White,Never married/single
+2000,Florida,8,Female,White,Never married/single
+2000,New York,1,Male,White,Never married/single
+2000,New York,2,Female,Chinese,Never married/single
+2000,New York,7,Male,White,Never married/single
+2000,New York,1,Female,White,Never married/single
+2000,New York,14,Male,White,Never married/single
+2000,New York,6,Female,White,Never married/single
+2000,New York,2,Male,Two major races,Never married/single
+2000,New York,10,Female,Black,Never married/single
+2000,New York,2,Male,White,Never married/single
+2000,New York,10,Female,White,Never married/single
+2000,Wyoming,12,Female,White,Never married/single
+2000,Alabama,7,Male,White,Never married/single
+2000,California,3,Female,White,Never married/single
+2000,California,6,Male,Other Asian or Pacific Islander,Never married/single
+2000,California,5,Male,Chinese,Never married/single
+2000,California,13,Male,Two major races,Never married/single
+2000,California,4,Male,Two major races,Never married/single
+2000,California,7,Male,Other,Never married/single
+2000,California,8,Male,White,Never married/single
+2000,California,6,Male,White,Never married/single
+2000,California,4,Male,Black,Never married/single
+2000,Maryland,2,Female,White,Never married/single
+2000,Maryland,6,Male,White,Never married/single
+2000,New Jersey,14,Female,Other,Never married/single
+2000,Ohio,6,Male,White,Never married/single
+2000,Ohio,11,Female,Black,Never married/single
+2000,Ohio,12,Male,Black,Never married/single
+2000,Ohio,10,Female,White,Never married/single
+2000,Ohio,2,Male,White,Never married/single
+2000,Ohio,12,Male,White,Never married/single
+2000,Oklahoma,4,Male,Other,Never married/single
+2000,Texas,14,Female,White,Never married/single
+2000,Texas,5,Male,White,Never married/single
+2000,Texas,0,Male,Black,Never married/single
+2000,Texas,4,Male,Black,Never married/single
+2000,Texas,6,Female,Black,Never married/single
+2000,Texas,5,Male,Black,Never married/single
+2000,Texas,4,Female,White,Never married/single
+2000,Texas,14,Male,White,Never married/single
+2000,Texas,12,Female,Other,Never married/single
+2000,Texas,12,Male,White,Never married/single
+2000,Iowa,6,Female,White,Never married/single
+2000,Iowa,10,Female,White,Never married/single
+2000,Massachusetts,8,Female,Black,Never married/single
+2000,Nevada,6,Male,White,Never married/single
+2000,Nevada,5,Female,Two major races,Never married/single
+2000,Nevada,11,Female,White,Never married/single
+2000,New Mexico,12,Female,White,Never married/single
+2000,Oregon,9,Female,White,Never married/single
+2000,Oregon,2,Female,White,Never married/single
+2000,Oregon,7,Female,Other,Never married/single
+2000,Oregon,10,Male,White,Never married/single
+2000,Arizona,9,Female,White,Never married/single
+2000,Arizona,10,Male,White,Never married/single
+2000,Delaware,8,Female,White,Never married/single
+2000,Georgia,13,Male,White,Never married/single
+2000,Georgia,10,Female,White,Never married/single
+2000,Georgia,4,Male,White,Never married/single
+2000,Georgia,5,Male,Black,Never married/single
+2000,Michigan,13,Male,White,Never married/single
+2000,Michigan,1,Female,White,Never married/single
+2000,Michigan,6,Male,White,Never married/single
+2000,Michigan,2,Female,White,Never married/single
+2000,Minnesota,2,Male,White,Never married/single
+2000,New Hampshire,10,Female,White,Never married/single
+2000,New Hampshire,10,Male,White,Never married/single
+2000,North Carolina,8,Female,Two major races,Never married/single
+2000,North Carolina,4,Male,White,Never married/single
+2000,South Carolina,5,Female,White,Never married/single
+2000,South Carolina,4,Female,White,Never married/single
+2000,South Carolina,7,Male,Two major races,Never married/single
+2000,Washington,2,Female,Other Asian or Pacific Islander,Never married/single
+2000,Washington,4,Male,Other,Never married/single
+2000,Wisconsin,10,Male,White,Never married/single
+2000,Wisconsin,9,Female,White,Never married/single
+2000,Arkansas,6,Female,Black,Never married/single
+2000,Indiana,5,Female,Other,Never married/single
+2000,Indiana,8,Male,White,Never married/single
+2000,Indiana,9,Male,White,Never married/single
+2000,Indiana,7,Male,White,Never married/single
+2000,Louisiana,10,Male,Black,Never married/single
+2000,Louisiana,4,Male,White,Never married/single
+2000,Mississippi,3,Male,Black,Never married/single
+2000,Missouri,3,Male,White,Never married/single
+2000,Missouri,12,Male,White,Never married/single
+2000,Missouri,10,Male,White,Never married/single
+2000,Pennsylvania,5,Female,White,Never married/single
+2000,Pennsylvania,3,Male,White,Never married/single
+2000,Pennsylvania,1,Male,White,Never married/single
+2000,Pennsylvania,9,Female,White,Never married/single
+2000,Pennsylvania,10,Female,Black,Never married/single
+2000,Pennsylvania,13,Male,White,Never married/single
+2000,Pennsylvania,6,Female,White,Never married/single
+2000,Virginia,5,Male,White,Never married/single
+2000,Virginia,12,Male,White,Never married/single

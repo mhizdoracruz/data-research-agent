@@ -1,0 +1,47 @@
+# AI model integration
+google-genai
+
+# Environment configuration
+python-dotenv
+
+# Online research and dataset discovery
+tavily-python
+requests
+
+# Data processing
+pandas
+numpy
+
+# Statistical analysis
+scipy
+statsmodels
+scikit-learn
+
+# Visualisation
+matplotlib
+seaborn
+plotly
+
+# Excel file support
+openpyxl
+xlrd
+
+# Report export (Word & PDF)
+python-docx
+fpdf2
+
+# Data validation
+pydantic
+
+# Web application
+streamlit
+
+#FastApi
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+html5lib
+sqlalchemy>=2.1
+alembic>=1.14
+psycopg[binary]>=3.2
+argon2-cffi>=25.1
