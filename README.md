@@ -1,4 +1,4 @@
-# Autonomous Data Research & Econometric Analysis Agent
+# Statyra Research Agent
 
 An autonomous quantitative research system built with **Python**, **Google Gemini**, **Tavily Search**, **SciPy/Pandas**, and **Streamlit**. Given a natural-language research question (and an optional local dataset), the agent plans a multi-stage workflow, discovers or ingests time-indexed datasets, enforces strict temporal and statistical quality audits, runs econometric diagnostics, generates high-DPI charts, and synthesizes a grounded executive report in **Markdown** and **Microsoft Word (`.docx`)**.
 
